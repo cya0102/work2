@@ -38,6 +38,19 @@ parser.add_argument("--initializer_range", type=float, default=0.02, help="initi
 # training/evaluation parameters
 parser.add_argument("--gama", type=float, default=10.0, help="gama for bce loss(relation loss)")
 parser.add_argument("--beta", type=float, default=10.0, help="beta for bf-loss(fore loss)")
+
+# Module 1 (GDD-OT) parameters
+parser.add_argument("--tau_ot", type=float, default=0.5, help="temperature scaling for native cosine similarity S")
+parser.add_argument("--ot_rho", type=float, default=0.3, help="quantile ratio rho for adaptive dustbin threshold z")
+parser.add_argument("--ot_eps", type=float, default=0.2, help="entropy regularization epsilon in Log-Sinkhorn")
+parser.add_argument("--sinkhorn_iters", type=int, default=5, help="number of Log-domain Sinkhorn iterations T")
+parser.add_argument("--aca_sigmas", type=str, default="1,2,4", help="comma-separated Gaussian smoothing sigmas")
+parser.add_argument("--mu_ot", type=float, default=0.3, help="foreground-background transport margin mu_ot")
+parser.add_argument("--tau_nce", type=float, default=0.07, help="temperature tau_nce for foreground-text InfoNCE")
+parser.add_argument("--neg_sim_thresh", type=float, default=0.5, help="centered GloVe cosine threshold for clean negatives")
+parser.add_argument("--lambda_ot", type=float, default=1.0, help="loss weight lambda_ot for L_dustbin")
+parser.add_argument("--lambda_fg", type=float, default=0.5, help="loss weight lambda_fg for L_fg-NCE")
+
 parser.add_argument("--threshold", type=float, default=0.6, help="threshold for case discrimination")
 parser.add_argument("--gpu_idx", type=str, default="0", help="GPU index")
 parser.add_argument("--seed", type=int, default=12345, help="random seed")
@@ -132,13 +145,26 @@ if configs.mode.lower() == 'train':
             query_mask = (torch.zeros_like(word_ids) != word_ids).float().to(device)# Anything other than 0 is true; otherwise, it is false because index 0 points to [PAD].
             video_mask = convert_length_to_mask(vfeat_lens,max_len=configs.max_pos_len).to(device)
 
-            ce_loss, bce_loss, bf_loss = model(word_ids, char_ids, vfeats, video_mask, query_mask, s_labels, e_labels, f_labels, h_labels, is_train=True)
-            tbwriter.add_scalar('Train_l/boundary_loss', ce_loss, global_step)
-            tbwriter.add_scalar('Train_l/relation_loss', bce_loss, global_step)
-            tbwriter.add_scalar('Train_l/fore_loss', bf_loss, global_step)
-            total_loss = ce_loss + configs.gama* bce_loss + configs.beta* bf_loss
+            ce_loss, bce_loss, bf_loss, dustbin_loss, fg_nce_loss = model(
+                word_ids, char_ids, vfeats, video_mask, query_mask,
+                s_labels, e_labels, f_labels, h_labels, is_train=True
+            )
+            tbwriter.add_scalar('Train_l/boundary_loss', ce_loss.item(), global_step)
+            tbwriter.add_scalar('Train_l/relation_loss', bce_loss.item(), global_step)
+            tbwriter.add_scalar('Train_l/fore_loss', bf_loss.item(), global_step)
+            tbwriter.add_scalar('Train_l/dustbin_ot_loss', dustbin_loss.item(), global_step)
+            tbwriter.add_scalar('Train_l/fg_nce_loss', fg_nce_loss.item(), global_step)
+            tbwriter.add_scalar('Train_l/dustbin_bias', model.gdd_ot.dustbin_bias.item(), global_step)
 
-            tbwriter.add_scalar('Train_l/loss Total', total_loss, global_step)
+            total_loss = (
+                ce_loss
+                + configs.gama * bce_loss
+                + configs.beta * bf_loss
+                + configs.lambda_ot * dustbin_loss
+                + configs.lambda_fg * fg_nce_loss
+            )
+
+            tbwriter.add_scalar('Train_l/loss Total', total_loss.item(), global_step)
             # compute and apply gradients
             optimizer.zero_grad()
             total_loss.backward()

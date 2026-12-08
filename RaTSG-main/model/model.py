@@ -1,15 +1,24 @@
 import torch
 import torch.nn as nn
 from transformers import AdamW, get_linear_schedule_with_warmup
-from model.model_components import FusionModule, QueryEncoder,TrainablePositionalEncoding, FeatureEncoder,WeightedPool,DynamicRNN,BCE_loss,Back_forward_ground_loss, VisualProjection, CQAttention
+from model.model_components import (
+    ForegroundSigmoidBranch, QueryEncoder, TrainablePositionalEncoding,
+    FeatureEncoder, WeightedPool, DynamicRNN, BCE_loss,
+    Back_forward_ground_loss, VisualProjection, CQAttention
+)
+from model.gdd_ot import (
+    GaussianDualDustbinOT, DualDustbinOTLoss,
+    ForegroundInfoNCELoss, sample_clean_negative_indices
+)
 
 def build_optimizer_and_scheduler(model, configs):
     no_decay = ['bias', 'layer_norm', 'LayerNorm']  # no decay for parameters of layer norm and bias
   
     optimizer_grouped_parameters = [
-        {'params': [p for n, p in model.named_parameters() if not any(nd in n for nd in no_decay)],
+        {'params': [p for n, p in model.named_parameters() if p.requires_grad and not any(nd in n for nd in no_decay)],
          'weight_decay': 0.01},
-        {'params': [p for n, p in model.named_parameters() if any(nd in n for nd in no_decay)], 'weight_decay': 0.0}]
+        {'params': [p for n, p in model.named_parameters() if p.requires_grad and any(nd in n for nd in no_decay)],
+         'weight_decay': 0.0}]
      
     optimizer = AdamW(optimizer_grouped_parameters, lr=configs.init_lr)
     scheduler = get_linear_schedule_with_warmup(optimizer, configs.num_train_steps * configs.warmup_proportion,
@@ -39,7 +48,6 @@ class RaTSG(nn.Module):
 
         #text-video fusion
         self.cq_attention = CQAttention(dim=configs.dim, drop_rate=configs.drop_rate)
-        self.fc = nn.Linear(configs.dim, configs.dim)# no using
 
 
         #self-attention pooling
@@ -57,8 +65,25 @@ class RaTSG(nn.Module):
         #score-genneration
         self.score_metrics = nn.Linear(configs.dim , 1)
 
-        #binary_mask_gennerator
-        self.feature_fusion = FusionModule(configs.dim)
+        # 模块一：GDD-OT 前景聚合器（取代原 FusionModule 的 Softmax 池化支路）
+        self.feature_fusion = ForegroundSigmoidBranch(configs.dim)
+        sigmas = [float(s) for s in configs.aca_sigmas.split(",")] if isinstance(configs.aca_sigmas, str) else configs.aca_sigmas
+        self.gdd_ot = GaussianDualDustbinOT(
+            tau_ot=configs.tau_ot,
+            rho=configs.ot_rho,
+            eps_ot=configs.ot_eps,
+            sinkhorn_iters=configs.sinkhorn_iters,
+            sigmas=sigmas,
+        )
+        self.ot_loss_fn = DualDustbinOTLoss(margin_mu=configs.mu_ot)
+        self.fg_nce_loss_fn = ForegroundInfoNCELoss(tau_nce=configs.tau_nce)
+
+        # 预计算冻结 GloVe 词向量全局均值 Buffer，用于批内干净负样本余弦过滤
+        if word_vectors is not None:
+            glove_mean = torch.tensor(word_vectors, dtype=torch.float32).mean(dim=0, keepdim=True)
+        else:
+            glove_mean = torch.zeros((1, configs.word_dim), dtype=torch.float32)
+        self.register_buffer("glove_mean", glove_mean)
         
          #Predictor-layer
         self.start_lstm = DynamicRNN(dim=configs.dim)
@@ -94,125 +119,111 @@ class RaTSG(nn.Module):
                 m.reset_parameters()
         self.apply(init_weights)
 
-    def forward(self, word_ids, char_ids, video_features, v_mask, q_mask, loc_starts = None, loc_ends = None, f_labels = None, h_labels = None, return_signal = False, is_train=False):
-        #encoding text query to [B,Lq,d]
-        raw_query_features = self.word_char_encoder(word_ids, char_ids)
-        #encoding video to [B,Lv,d]
-        raw_video_features = self.video_affine(video_features)
-        #position-embedding
-        add_pos_query_features = self.query_pos_embed(raw_query_features)
-        add_pos_video_features = self.video_pos_embed(raw_video_features)
-        #encoding-highlevel
-        query_features = self.feature_encoder(add_pos_query_features, q_mask)
-        video_features = self.feature_encoder(add_pos_video_features, v_mask)
+    def _forward_single_branch(self, v0, q0, h_q, v_mask, q_mask):
+        """对给定 (V_0, Q_0) 对执行跨模态交互、GDD-OT 前景提纯与下游边界预测。"""
+        # 1. 跨模态交互特征 V_q: (B, Lv, d)
+        vq = self.cq_attention(v0, q0, v_mask, q_mask)
 
-        #fusion text-video
-        pos_features = self.cq_attention(video_features, query_features, v_mask, q_mask)
+        # 2. 模块一 GDD-OT 前景聚合：以纯净 v_fg 取代原 pos_clip_feature / neg_clip_feature
+        ot_out = self.gdd_ot(v0=v0, q0=q0, vq=vq, h_q=h_q, v_mask=v_mask, q_mask=q_mask)
+        fg_video_feat = ot_out["v_fg"]  # (B, d)
 
-        #sentence genneration, maybe a mean pooling is enough
-        sentence_feature = self.sentence_gennerator(query_features,q_mask)
-        
-        #background - forground - modual
-        pos_sigmoid_scores, pos_softmax_scores = self.feature_fusion(pos_features, sentence_feature,v_mask)
+        # 3. 帧级 Sigmoid 前景门控（单独嵌入模块一时沿用基线，后续接入模块二时由 FD-DST 接管）
+        sigmoid_scores = self.feature_fusion(vq, h_q, v_mask)  # (B, Lv)
+        enh_features = vq * sigmoid_scores.unsqueeze(2)
+        bf_max_score, _ = torch.max(sigmoid_scores, dim=1)
 
-        #clip feature
-        pos_clip_feature = torch.sum(pos_features * pos_softmax_scores.unsqueeze(2),dim=1) # B,L,C
+        # 4. 全局关系信号与边界解码
+        signal_feature = self.signal_gennerator(torch.cat([h_q, fg_video_feat], dim=-1))  # (B, d)
+        score_logit = self.score_metrics(signal_feature).squeeze(1)                        # (B,)
+        score_max = 1.0 - bf_max_score                                                     # (B,)
 
-        #increase forground
-        pos_features = pos_features * pos_sigmoid_scores.unsqueeze(2)
-        pos_bf_max_score, _ = torch.max(pos_sigmoid_scores,dim=1)
-
-        #signal genneration
-        pos_signal_feature = self.signal_gennerator(torch.cat([sentence_feature, pos_clip_feature],dim=-1))
-        
-        # pos_signal_feature = pos_clip_feature
-        pos_score = self.score_metrics(pos_signal_feature).squeeze(1) # no sigmoid
-        pos_score_max = 1. - pos_bf_max_score #with sigmoid
-
-
-        #concat the signal at first token, and throughout Transformer encoders
         B = v_mask.shape[0]
-        
-        pos_sp_token = pos_signal_feature.clone()
-        pos_v2t_features_with_signal = torch.cat([pos_sp_token.unsqueeze(1), pos_features],dim=1)
+        v2t_with_signal = torch.cat([signal_feature.unsqueeze(1), enh_features], dim=1)    # (B, Lv+1, d)
+        extend_vmask = torch.cat([torch.ones((B, 1), device=v_mask.device, dtype=v_mask.dtype), v_mask], dim=1)
 
-        extend_vmask = torch.cat([torch.ones((B,1)).to(v_mask.device), v_mask],dim=1)
-       
-        #predict
-        start_features = self.start_lstm(pos_v2t_features_with_signal, extend_vmask)  # (batch_size, seq_len, dim) 
-        end_features = self.end_lstm(start_features, extend_vmask) #
-        pos_start_logits_nomasked = self.start_layer(torch.cat([start_features, pos_v2t_features_with_signal], dim=2)) 
-        pos_start_logits = mask_logits(pos_start_logits_nomasked.squeeze(2), mask=extend_vmask)
-        pos_end_logits_nomasked = self.end_layer(torch.cat([end_features, pos_v2t_features_with_signal], dim=2))
-        pos_end_logits = mask_logits(pos_end_logits_nomasked.squeeze(2), mask=extend_vmask)
+        start_features = self.start_lstm(v2t_with_signal, extend_vmask)
+        end_features = self.end_lstm(start_features, extend_vmask)
+        start_logits = mask_logits(
+            self.start_layer(torch.cat([start_features, v2t_with_signal], dim=2)).squeeze(2),
+            mask=extend_vmask,
+        )
+        end_logits = mask_logits(
+            self.end_layer(torch.cat([end_features, v2t_with_signal], dim=2)).squeeze(2),
+            mask=extend_vmask,
+        )
+        return start_logits, end_logits, score_logit, score_max, sigmoid_scores, signal_feature, ot_out
 
-        #ce-loss/bce-loss/bf-loss
-        # neg sample in train stage
+    def forward(
+        self, word_ids, char_ids, video_features, v_mask, q_mask,
+        loc_starts=None, loc_ends=None, f_labels=None, h_labels=None,
+        return_signal=False, return_gdd_stats=False, is_train=False
+    ):
+        # 原生前端编码 -> Q_0: (B, Lq, d), V_0: (B, Lv, d), h_Q: (B, d)
+        raw_query_features = self.word_char_encoder(word_ids, char_ids)
+        raw_video_features = self.video_affine(video_features)
+        q0 = self.feature_encoder(self.query_pos_embed(raw_query_features), q_mask)
+        v0 = self.feature_encoder(self.video_pos_embed(raw_video_features), v_mask)
+        h_q = self.sentence_gennerator(q0, q_mask)
+
+        # 正样本前向 (B)
+        (
+            pos_start_logits, pos_end_logits, pos_score,
+            pos_score_max, pos_sigmoid_scores, pos_signal_feature, pos_ot
+        ) = self._forward_single_branch(v0, q0, h_q, v_mask, q_mask)
+
         if is_train:
-            neg_video_features = torch.cat([video_features[1:], video_features[0:1]], dim=0)
-            neg_v_mask = torch.cat([v_mask[1:], v_mask[0:1]], dim=0)
+            # 基于冻结中心化 GloVe 句余弦相似度与同视频过滤构造 B 个干净负样本
+            neg_idx = sample_clean_negative_indices(
+                word_ids=word_ids,
+                q_mask=q_mask,
+                word_emb_module=self.word_char_encoder.word_emb,
+                raw_vfeats=video_features,
+                v_mask=v_mask,
+                glove_mean=self.glove_mean,
+                neg_sim_thresh=self.configs.neg_sim_thresh,
+            )
+            neg_v0 = v0[neg_idx]
+            neg_v_mask = v_mask[neg_idx]
 
-            #fusion text-video
-            neg_features = self.cq_attention(neg_video_features, query_features, neg_v_mask, q_mask)
-           
-            #background - forground - modual
-            neg_sigmoid_scores, neg_softmax_scores = self.feature_fusion(neg_features, sentence_feature,neg_v_mask)
+            (
+                neg_start_logits, neg_end_logits, neg_score,
+                neg_score_max, neg_sigmoid_scores, _, neg_ot
+            ) = self._forward_single_branch(neg_v0, q0, h_q, neg_v_mask, q_mask)
 
-            neg_clip_feature = torch.sum(neg_features * neg_softmax_scores.unsqueeze(2),dim=1) # B,L,C
+            # 1. 基线三项基础损失 L_ce, L_bce, L_bf (2B)
+            start_logits = torch.cat([pos_start_logits, neg_start_logits], dim=0)
+            end_logits = torch.cat([pos_end_logits, neg_end_logits], dim=0)
+            ce_loss = self.ce_loss(start_logits, loc_starts) + self.ce_loss(end_logits, loc_ends)
 
-            neg_features = neg_features * neg_sigmoid_scores.unsqueeze(2)
+            score_after = torch.cat([pos_score, neg_score], dim=0)
+            bce_loss = self.bce_loss(score_after, f_labels, weight=1.0)
 
-            neg_bf_max_score, _ = torch.max(neg_sigmoid_scores,dim=1)
+            h_scores = torch.cat([pos_sigmoid_scores, neg_sigmoid_scores], dim=0)
+            neg_h_labels = torch.zeros_like(h_labels, device=h_labels.device)
+            all_h_labels = torch.cat([h_labels, neg_h_labels], dim=0)
+            all_v_mask = torch.cat([v_mask, neg_v_mask], dim=0)
+            bf_loss = self.bf_loss(h_scores, all_h_labels, all_v_mask, weight=2.0)
 
-            neg_signal_feature = self.signal_gennerator(torch.cat([sentence_feature,neg_clip_feature],dim=-1))
+            # 2. 模块一新增两项协同监督损失 L_dustbin 与 L_fg-NCE (公式 92, 96)
+            dustbin_loss = self.ot_loss_fn(
+                pos_m_fg_tilde=pos_ot["m_fg_tilde"],
+                pos_m_unmatched_q=pos_ot["m_unmatched_q_bar"],
+                pos_h_labels=h_labels,
+                pos_v_mask=v_mask,
+                neg_m_dust_bar=neg_ot["m_dust_bar"],
+                neg_m_unmatched_q=neg_ot["m_unmatched_q_bar"],
+            )
+            fg_nce_loss = self.fg_nce_loss_fn(pos_ot["v_fg_0"], h_q)
 
-            neg_score = self.score_metrics(neg_signal_feature).squeeze(1) 
+            return ce_loss, bce_loss, bf_loss, dustbin_loss, fg_nce_loss
 
-            neg_score_max = 1. - neg_bf_max_score
-
-            #concat the signal at first token, and throughout Transformer encoders
-            neg_sp_token = neg_signal_feature.clone()
-            neg_v2t_features_with_signal = torch.cat([neg_sp_token.unsqueeze(1), neg_features],dim=1)
-            extend_neg_vmask = torch.cat([torch.ones((B,1)).to(neg_v_mask.device), neg_v_mask],dim=1)
-
-            #predict
-            neg_start_features = self.start_lstm(neg_v2t_features_with_signal, extend_neg_vmask)  # (batch_size, seq_len, dim) 
-            neg_end_features = self.end_lstm(neg_start_features, extend_neg_vmask) 
-            neg_start_logits_nomasked = self.start_layer(torch.cat([neg_start_features, neg_v2t_features_with_signal], dim=2))
-            neg_start_logits = mask_logits(neg_start_logits_nomasked.squeeze(2), mask=extend_neg_vmask)
-            neg_end_logits_nomasked = self.end_layer(torch.cat([neg_end_features, neg_v2t_features_with_signal], dim=2))
-            neg_end_logits = mask_logits(neg_end_logits_nomasked.squeeze(2), mask=extend_neg_vmask)
-
-            #compute ce-loss
-            start_logits = torch.cat([pos_start_logits, neg_start_logits],dim=0)
-            end_logits = torch.cat([pos_end_logits, neg_end_logits],dim=0)
-            start_loss = self.ce_loss(start_logits, loc_starts)
-            end_loss = self.ce_loss(end_logits, loc_ends)
-            ce_loss = start_loss + end_loss
-
-            #compute bce-loss
-            score_after = torch.cat([pos_score,neg_score],dim=0)
-            score_after_max = torch.cat([pos_score_max,neg_score_max],dim=0)
-            sa_bce_loss =  self.bce_loss(score_after, f_labels, weight=1.0)
-            bce_loss = sa_bce_loss
-
-            #compute back_forwad_loss
-            h_scores = torch.cat([pos_sigmoid_scores,neg_sigmoid_scores],dim=0)
-            neg_h_labels = torch.zeros_like(h_labels,device=h_labels.device)
-            h_labels = torch.cat([h_labels,neg_h_labels],dim=0)
-            all_v_mask = torch.cat([v_mask,neg_v_mask],dim=0)
-            bf_loss = self.bf_loss(h_scores,h_labels,all_v_mask,weight=2.0)
-
-            return ce_loss, bce_loss, bf_loss
-
-       
-        score_after = (self.sigmoid(pos_score) + pos_score_max)/2
-
-
+        # 推理阶段：默认返回签名与原版 model_eval 完全一致；开启 return_gdd_stats 时额外返回吸收槽统计字典
+        score_after = (self.sigmoid(pos_score) + pos_score_max) / 2.0
         if return_signal:
             return pos_signal_feature
-
-        
+        if return_gdd_stats:
+            return self.softmax(pos_start_logits), self.softmax(pos_end_logits), score_after, pos_ot
         return self.softmax(pos_start_logits), self.softmax(pos_end_logits), score_after
     
 

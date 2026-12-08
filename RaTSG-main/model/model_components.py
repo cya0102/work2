@@ -252,6 +252,25 @@ class FusionModule(nn.Module):
         scores3 = self.softmax(logits3)
         return scores2, scores3
 
+
+#####################################
+class ForegroundSigmoidBranch(nn.Module):
+    """单独嵌入模块一 (GDD-OT) 时使用：仅保留原 FusionModule 的帧级 Sigmoid 前景分支，
+    原无约束 Softmax 视频池化分支 (fc2 -> fc4 -> scores3) 由 GDD-OT 的 m_aca 完全接管。"""
+    def __init__(self, dim):
+        super(ForegroundSigmoidBranch, self).__init__()
+        self.fc1 = nn.Linear(dim * 2, dim)
+        self.fc3 = nn.Linear(dim, 1)
+        self.sigmoid = nn.Sigmoid()
+
+    def forward(self, video_features, sentence_feature, v_mask):
+        sentence_feature = sentence_feature[:, None, :].expand_as(video_features)
+        fusion_feature = torch.cat([video_features, sentence_feature], dim=-1)
+        logits2 = self.fc3(self.fc1(fusion_feature)).squeeze(2)
+        logits2 = mask_logits(logits2, v_mask)
+        scores2 = self.sigmoid(logits2)
+        return scores2
+
 #####################################
 class DepthwiseSeparableConvBlock(nn.Module):
     def __init__(self, dim, kernel_size, drop_rate, num_layers=4):

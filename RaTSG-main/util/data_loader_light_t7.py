@@ -94,6 +94,7 @@ def test_collate_fn(data, max_pos_length, max_desc_length):
 def get_train_loader(dataset, video_features, configs):
     train_set = Dataset(dataset=dataset, video_features=video_features)
     train_loader = torch.utils.data.DataLoader(dataset=train_set, batch_size=configs.batch_size, shuffle=True,
+                                                drop_last=True,
                                                 collate_fn= lambda data: train_collate_fn(data, max_pos_length = configs.max_pos_len, max_desc_length= configs.max_desc_len))
     
     return train_loader
