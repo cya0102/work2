@@ -1,0 +1,750 @@
+Epoch 1, Step 2338:
+Rank@1, IoU_ans=0.3: 50.35	Rank@1, IoU_ans=0.5: 42.07	Rank@1, IoU_ans=0.7: 37.17	mean IoU_ans: 45.79
+Noanswer Accuracy Rate: 64.84
+Hasanswer Accuracy Rate: 81.53
+ACC Rate: 73.19
+Epoch 2, Step 4676:
+Rank@1, IoU_ans=0.3: 50.65	Rank@1, IoU_ans=0.5: 41.68	Rank@1, IoU_ans=0.7: 36.48	mean IoU_ans: 45.77
+Noanswer Accuracy Rate: 62.64
+Hasanswer Accuracy Rate: 87.73
+ACC Rate: 75.19
+Epoch 3, Step 7014:
+Rank@1, IoU_ans=0.3: 53.22	Rank@1, IoU_ans=0.5: 44.42	Rank@1, IoU_ans=0.7: 39.20	mean IoU_ans: 48.17
+Noanswer Accuracy Rate: 67.44
+Hasanswer Accuracy Rate: 84.91
+ACC Rate: 76.17
+Epoch 4, Step 9352:
+Rank@1, IoU_ans=0.3: 52.94	Rank@1, IoU_ans=0.5: 43.93	Rank@1, IoU_ans=0.7: 38.46	mean IoU_ans: 47.61
+Noanswer Accuracy Rate: 64.53
+Hasanswer Accuracy Rate: 89.33
+ACC Rate: 76.93
+Epoch 5, Step 11690:
+Rank@1, IoU_ans=0.3: 53.76	Rank@1, IoU_ans=0.5: 44.97	Rank@1, IoU_ans=0.7: 39.53	mean IoU_ans: 48.28
+Noanswer Accuracy Rate: 65.93
+Hasanswer Accuracy Rate: 87.23
+ACC Rate: 76.58
+Epoch 6, Step 14028:
+Rank@1, IoU_ans=0.3: 54.28	Rank@1, IoU_ans=0.5: 45.95	Rank@1, IoU_ans=0.7: 40.71	mean IoU_ans: 49.02
+Noanswer Accuracy Rate: 68.07
+Hasanswer Accuracy Rate: 88.80
+ACC Rate: 78.44
+Epoch 7, Step 16366:
+Rank@1, IoU_ans=0.3: 52.82	Rank@1, IoU_ans=0.5: 44.20	Rank@1, IoU_ans=0.7: 38.62	mean IoU_ans: 47.33
+Noanswer Accuracy Rate: 62.86
+Hasanswer Accuracy Rate: 90.69
+ACC Rate: 76.77
+Epoch 8, Step 18704:
+Rank@1, IoU_ans=0.3: 54.49	Rank@1, IoU_ans=0.5: 45.91	Rank@1, IoU_ans=0.7: 40.27	mean IoU_ans: 48.82
+Noanswer Accuracy Rate: 65.48
+Hasanswer Accuracy Rate: 90.16
+ACC Rate: 77.82
+Epoch 9, Step 21042:
+Rank@1, IoU_ans=0.3: 54.72	Rank@1, IoU_ans=0.5: 46.46	Rank@1, IoU_ans=0.7: 41.06	mean IoU_ans: 49.29
+Noanswer Accuracy Rate: 67.79
+Hasanswer Accuracy Rate: 88.15
+ACC Rate: 77.97
+Epoch 10, Step 23380:
+Rank@1, IoU_ans=0.3: 53.57	Rank@1, IoU_ans=0.5: 44.52	Rank@1, IoU_ans=0.7: 38.45	mean IoU_ans: 47.42
+Noanswer Accuracy Rate: 60.87
+Hasanswer Accuracy Rate: 92.33
+ACC Rate: 76.60
+Epoch 11, Step 25718:
+Rank@1, IoU_ans=0.3: 55.52	Rank@1, IoU_ans=0.5: 47.09	Rank@1, IoU_ans=0.7: 41.30	mean IoU_ans: 49.79
+Noanswer Accuracy Rate: 67.05
+Hasanswer Accuracy Rate: 89.68
+ACC Rate: 78.36
+Epoch 12, Step 28056:
+Rank@1, IoU_ans=0.3: 54.51	Rank@1, IoU_ans=0.5: 46.20	Rank@1, IoU_ans=0.7: 40.28	mean IoU_ans: 48.59
+Noanswer Accuracy Rate: 63.59
+Hasanswer Accuracy Rate: 92.12
+ACC Rate: 77.85
+Epoch 13, Step 30394:
+Rank@1, IoU_ans=0.3: 56.37	Rank@1, IoU_ans=0.5: 47.77	Rank@1, IoU_ans=0.7: 41.86	mean IoU_ans: 50.50
+Noanswer Accuracy Rate: 67.99
+Hasanswer Accuracy Rate: 88.28
+ACC Rate: 78.14
+Epoch 14, Step 32732:
+Rank@1, IoU_ans=0.3: 56.35	Rank@1, IoU_ans=0.5: 48.07	Rank@1, IoU_ans=0.7: 42.16	mean IoU_ans: 50.48
+Noanswer Accuracy Rate: 67.52
+Hasanswer Accuracy Rate: 89.47
+ACC Rate: 78.49
+Epoch 15, Step 35070:
+Rank@1, IoU_ans=0.3: 55.03	Rank@1, IoU_ans=0.5: 47.24	Rank@1, IoU_ans=0.7: 41.48	mean IoU_ans: 49.26
+Noanswer Accuracy Rate: 65.77
+Hasanswer Accuracy Rate: 91.00
+ACC Rate: 78.38
+Epoch 16, Step 37408:
+Rank@1, IoU_ans=0.3: 57.73	Rank@1, IoU_ans=0.5: 49.33	Rank@1, IoU_ans=0.7: 43.14	mean IoU_ans: 51.63
+Noanswer Accuracy Rate: 68.41
+Hasanswer Accuracy Rate: 89.37
+ACC Rate: 78.89
+Epoch 17, Step 39746:
+Rank@1, IoU_ans=0.3: 56.75	Rank@1, IoU_ans=0.5: 48.30	Rank@1, IoU_ans=0.7: 41.94	mean IoU_ans: 50.37
+Noanswer Accuracy Rate: 65.15
+Hasanswer Accuracy Rate: 91.78
+ACC Rate: 78.46
+Epoch 18, Step 42084:
+Rank@1, IoU_ans=0.3: 57.25	Rank@1, IoU_ans=0.5: 49.07	Rank@1, IoU_ans=0.7: 43.04	mean IoU_ans: 51.27
+Noanswer Accuracy Rate: 68.95
+Hasanswer Accuracy Rate: 88.82
+ACC Rate: 78.89
+Epoch 19, Step 44422:
+Rank@1, IoU_ans=0.3: 58.03	Rank@1, IoU_ans=0.5: 49.41	Rank@1, IoU_ans=0.7: 42.90	mean IoU_ans: 51.40
+Noanswer Accuracy Rate: 66.42
+Hasanswer Accuracy Rate: 90.99
+ACC Rate: 78.70
+Epoch 20, Step 46760:
+Rank@1, IoU_ans=0.3: 57.44	Rank@1, IoU_ans=0.5: 48.87	Rank@1, IoU_ans=0.7: 42.54	mean IoU_ans: 50.96
+Noanswer Accuracy Rate: 65.96
+Hasanswer Accuracy Rate: 91.13
+ACC Rate: 78.55
+Epoch 21, Step 49098:
+Rank@1, IoU_ans=0.3: 58.64	Rank@1, IoU_ans=0.5: 50.15	Rank@1, IoU_ans=0.7: 43.35	mean IoU_ans: 51.83
+Noanswer Accuracy Rate: 66.43
+Hasanswer Accuracy Rate: 91.00
+ACC Rate: 78.71
+Epoch 22, Step 51436:
+Rank@1, IoU_ans=0.3: 58.10	Rank@1, IoU_ans=0.5: 50.15	Rank@1, IoU_ans=0.7: 43.86	mean IoU_ans: 51.79
+Noanswer Accuracy Rate: 68.44
+Hasanswer Accuracy Rate: 89.54
+ACC Rate: 78.99
+Epoch 23, Step 53774:
+Rank@1, IoU_ans=0.3: 58.35	Rank@1, IoU_ans=0.5: 50.33	Rank@1, IoU_ans=0.7: 43.94	mean IoU_ans: 52.06
+Noanswer Accuracy Rate: 68.33
+Hasanswer Accuracy Rate: 89.73
+ACC Rate: 79.03
+Epoch 24, Step 56112:
+Rank@1, IoU_ans=0.3: 58.73	Rank@1, IoU_ans=0.5: 50.42	Rank@1, IoU_ans=0.7: 43.75	mean IoU_ans: 52.19
+Noanswer Accuracy Rate: 67.84
+Hasanswer Accuracy Rate: 89.81
+ACC Rate: 78.83
+Epoch 25, Step 58450:
+Rank@1, IoU_ans=0.3: 58.16	Rank@1, IoU_ans=0.5: 49.64	Rank@1, IoU_ans=0.7: 42.88	mean IoU_ans: 51.49
+Noanswer Accuracy Rate: 65.94
+Hasanswer Accuracy Rate: 90.97
+ACC Rate: 78.45
+Epoch 26, Step 60788:
+Rank@1, IoU_ans=0.3: 59.11	Rank@1, IoU_ans=0.5: 50.98	Rank@1, IoU_ans=0.7: 44.48	mean IoU_ans: 52.72
+Noanswer Accuracy Rate: 69.87
+Hasanswer Accuracy Rate: 88.29
+ACC Rate: 79.08
+Epoch 27, Step 63126:
+Rank@1, IoU_ans=0.3: 59.55	Rank@1, IoU_ans=0.5: 51.95	Rank@1, IoU_ans=0.7: 45.62	mean IoU_ans: 53.39
+Noanswer Accuracy Rate: 72.28
+Hasanswer Accuracy Rate: 86.82
+ACC Rate: 79.55
+Epoch 28, Step 65464:
+Rank@1, IoU_ans=0.3: 58.41	Rank@1, IoU_ans=0.5: 50.33	Rank@1, IoU_ans=0.7: 43.65	mean IoU_ans: 51.76
+Noanswer Accuracy Rate: 66.65
+Hasanswer Accuracy Rate: 91.35
+ACC Rate: 79.00
+Epoch 29, Step 67802:
+Rank@1, IoU_ans=0.3: 59.19	Rank@1, IoU_ans=0.5: 51.39	Rank@1, IoU_ans=0.7: 44.98	mean IoU_ans: 52.91
+Noanswer Accuracy Rate: 70.37
+Hasanswer Accuracy Rate: 88.63
+ACC Rate: 79.50
+Epoch 30, Step 70140:
+Rank@1, IoU_ans=0.3: 59.91	Rank@1, IoU_ans=0.5: 52.01	Rank@1, IoU_ans=0.7: 45.35	mean IoU_ans: 53.19
+Noanswer Accuracy Rate: 69.32
+Hasanswer Accuracy Rate: 89.69
+ACC Rate: 79.50
+Epoch 31, Step 72478:
+Rank@1, IoU_ans=0.3: 59.34	Rank@1, IoU_ans=0.5: 51.43	Rank@1, IoU_ans=0.7: 44.66	mean IoU_ans: 52.72
+Noanswer Accuracy Rate: 68.32
+Hasanswer Accuracy Rate: 90.80
+ACC Rate: 79.56
+Epoch 32, Step 74816:
+Rank@1, IoU_ans=0.3: 59.21	Rank@1, IoU_ans=0.5: 51.17	Rank@1, IoU_ans=0.7: 44.26	mean IoU_ans: 52.40
+Noanswer Accuracy Rate: 67.28
+Hasanswer Accuracy Rate: 90.76
+ACC Rate: 79.02
+Epoch 33, Step 77154:
+Rank@1, IoU_ans=0.3: 60.23	Rank@1, IoU_ans=0.5: 52.28	Rank@1, IoU_ans=0.7: 45.36	mean IoU_ans: 53.33
+Noanswer Accuracy Rate: 69.26
+Hasanswer Accuracy Rate: 89.65
+ACC Rate: 79.46
+Epoch 34, Step 79492:
+Rank@1, IoU_ans=0.3: 59.69	Rank@1, IoU_ans=0.5: 51.68	Rank@1, IoU_ans=0.7: 45.14	mean IoU_ans: 52.98
+Noanswer Accuracy Rate: 68.94
+Hasanswer Accuracy Rate: 89.61
+ACC Rate: 79.27
+Epoch 35, Step 81830:
+Rank@1, IoU_ans=0.3: 59.70	Rank@1, IoU_ans=0.5: 51.97	Rank@1, IoU_ans=0.7: 45.38	mean IoU_ans: 53.27
+Noanswer Accuracy Rate: 70.44
+Hasanswer Accuracy Rate: 88.91
+ACC Rate: 79.67
+Epoch 36, Step 84168:
+Rank@1, IoU_ans=0.3: 59.54	Rank@1, IoU_ans=0.5: 52.16	Rank@1, IoU_ans=0.7: 45.25	mean IoU_ans: 52.87
+Noanswer Accuracy Rate: 68.31
+Hasanswer Accuracy Rate: 90.07
+ACC Rate: 79.19
+Epoch 37, Step 86506:
+Rank@1, IoU_ans=0.3: 59.42	Rank@1, IoU_ans=0.5: 51.47	Rank@1, IoU_ans=0.7: 44.88	mean IoU_ans: 52.92
+Noanswer Accuracy Rate: 68.72
+Hasanswer Accuracy Rate: 89.99
+ACC Rate: 79.36
+Epoch 38, Step 88844:
+Rank@1, IoU_ans=0.3: 58.99	Rank@1, IoU_ans=0.5: 51.31	Rank@1, IoU_ans=0.7: 44.52	mean IoU_ans: 52.45
+Noanswer Accuracy Rate: 67.55
+Hasanswer Accuracy Rate: 90.68
+ACC Rate: 79.11
+Epoch 39, Step 91182:
+Rank@1, IoU_ans=0.3: 58.57	Rank@1, IoU_ans=0.5: 50.59	Rank@1, IoU_ans=0.7: 43.79	mean IoU_ans: 51.85
+Noanswer Accuracy Rate: 66.20
+Hasanswer Accuracy Rate: 90.97
+ACC Rate: 78.59
+Epoch 40, Step 93520:
+Rank@1, IoU_ans=0.3: 59.41	Rank@1, IoU_ans=0.5: 51.74	Rank@1, IoU_ans=0.7: 44.98	mean IoU_ans: 52.91
+Noanswer Accuracy Rate: 69.47
+Hasanswer Accuracy Rate: 89.38
+ACC Rate: 79.43
+Epoch 41, Step 95858:
+Rank@1, IoU_ans=0.3: 59.22	Rank@1, IoU_ans=0.5: 51.62	Rank@1, IoU_ans=0.7: 44.80	mean IoU_ans: 52.63
+Noanswer Accuracy Rate: 67.77
+Hasanswer Accuracy Rate: 90.66
+ACC Rate: 79.21
+Epoch 42, Step 98196:
+Rank@1, IoU_ans=0.3: 59.25	Rank@1, IoU_ans=0.5: 51.22	Rank@1, IoU_ans=0.7: 44.14	mean IoU_ans: 52.17
+Noanswer Accuracy Rate: 65.60
+Hasanswer Accuracy Rate: 91.19
+ACC Rate: 78.39
+Epoch 43, Step 100534:
+Rank@1, IoU_ans=0.3: 59.31	Rank@1, IoU_ans=0.5: 51.78	Rank@1, IoU_ans=0.7: 45.19	mean IoU_ans: 52.86
+Noanswer Accuracy Rate: 69.36
+Hasanswer Accuracy Rate: 89.93
+ACC Rate: 79.64
+Epoch 44, Step 102872:
+Rank@1, IoU_ans=0.3: 59.97	Rank@1, IoU_ans=0.5: 52.11	Rank@1, IoU_ans=0.7: 45.34	mean IoU_ans: 53.11
+Noanswer Accuracy Rate: 68.07
+Hasanswer Accuracy Rate: 90.37
+ACC Rate: 79.22
+Epoch 45, Step 105210:
+Rank@1, IoU_ans=0.3: 58.68	Rank@1, IoU_ans=0.5: 51.09	Rank@1, IoU_ans=0.7: 44.40	mean IoU_ans: 52.11
+Noanswer Accuracy Rate: 66.72
+Hasanswer Accuracy Rate: 90.83
+ACC Rate: 78.77
+Epoch 46, Step 107548:
+Rank@1, IoU_ans=0.3: 59.43	Rank@1, IoU_ans=0.5: 51.82	Rank@1, IoU_ans=0.7: 45.43	mean IoU_ans: 52.98
+Noanswer Accuracy Rate: 69.25
+Hasanswer Accuracy Rate: 89.97
+ACC Rate: 79.61
+Epoch 47, Step 109886:
+Rank@1, IoU_ans=0.3: 59.95	Rank@1, IoU_ans=0.5: 52.41	Rank@1, IoU_ans=0.7: 45.68	mean IoU_ans: 53.36
+Noanswer Accuracy Rate: 70.11
+Hasanswer Accuracy Rate: 88.89
+ACC Rate: 79.50
+Epoch 48, Step 112224:
+Rank@1, IoU_ans=0.3: 59.59	Rank@1, IoU_ans=0.5: 51.98	Rank@1, IoU_ans=0.7: 44.94	mean IoU_ans: 52.71
+Noanswer Accuracy Rate: 67.18
+Hasanswer Accuracy Rate: 90.65
+ACC Rate: 78.91
+Epoch 49, Step 114562:
+Rank@1, IoU_ans=0.3: 60.02	Rank@1, IoU_ans=0.5: 52.33	Rank@1, IoU_ans=0.7: 45.40	mean IoU_ans: 53.26
+Noanswer Accuracy Rate: 68.73
+Hasanswer Accuracy Rate: 90.14
+ACC Rate: 79.44
+Epoch 50, Step 116900:
+Rank@1, IoU_ans=0.3: 59.40	Rank@1, IoU_ans=0.5: 51.67	Rank@1, IoU_ans=0.7: 44.98	mean IoU_ans: 52.77
+Noanswer Accuracy Rate: 68.06
+Hasanswer Accuracy Rate: 90.20
+ACC Rate: 79.13
+Epoch 51, Step 119238:
+Rank@1, IoU_ans=0.3: 60.30	Rank@1, IoU_ans=0.5: 52.70	Rank@1, IoU_ans=0.7: 45.58	mean IoU_ans: 53.43
+Noanswer Accuracy Rate: 69.25
+Hasanswer Accuracy Rate: 89.80
+ACC Rate: 79.52
+Epoch 52, Step 121576:
+Rank@1, IoU_ans=0.3: 61.27	Rank@1, IoU_ans=0.5: 53.72	Rank@1, IoU_ans=0.7: 46.87	mean IoU_ans: 54.49
+Noanswer Accuracy Rate: 71.76
+Hasanswer Accuracy Rate: 87.81
+ACC Rate: 79.79
+Epoch 53, Step 123914:
+Rank@1, IoU_ans=0.3: 60.49	Rank@1, IoU_ans=0.5: 52.66	Rank@1, IoU_ans=0.7: 45.92	mean IoU_ans: 53.65
+Noanswer Accuracy Rate: 69.36
+Hasanswer Accuracy Rate: 89.84
+ACC Rate: 79.60
+Epoch 54, Step 126252:
+Rank@1, IoU_ans=0.3: 59.61	Rank@1, IoU_ans=0.5: 52.00	Rank@1, IoU_ans=0.7: 45.30	mean IoU_ans: 52.95
+Noanswer Accuracy Rate: 67.93
+Hasanswer Accuracy Rate: 90.88
+ACC Rate: 79.41
+Epoch 55, Step 128590:
+Rank@1, IoU_ans=0.3: 60.46	Rank@1, IoU_ans=0.5: 53.26	Rank@1, IoU_ans=0.7: 46.88	mean IoU_ans: 54.29
+Noanswer Accuracy Rate: 72.37
+Hasanswer Accuracy Rate: 87.64
+ACC Rate: 80.01
+Epoch 56, Step 130928:
+Rank@1, IoU_ans=0.3: 61.19	Rank@1, IoU_ans=0.5: 53.75	Rank@1, IoU_ans=0.7: 47.00	mean IoU_ans: 54.50
+Noanswer Accuracy Rate: 72.16
+Hasanswer Accuracy Rate: 87.33
+ACC Rate: 79.75
+Epoch 57, Step 133266:
+Rank@1, IoU_ans=0.3: 60.57	Rank@1, IoU_ans=0.5: 53.08	Rank@1, IoU_ans=0.7: 46.39	mean IoU_ans: 54.11
+Noanswer Accuracy Rate: 71.73
+Hasanswer Accuracy Rate: 87.60
+ACC Rate: 79.67
+Epoch 58, Step 135604:
+Rank@1, IoU_ans=0.3: 61.21	Rank@1, IoU_ans=0.5: 53.80	Rank@1, IoU_ans=0.7: 47.13	mean IoU_ans: 54.56
+Noanswer Accuracy Rate: 71.81
+Hasanswer Accuracy Rate: 88.17
+ACC Rate: 79.99
+Epoch 59, Step 137942:
+Rank@1, IoU_ans=0.3: 59.50	Rank@1, IoU_ans=0.5: 51.79	Rank@1, IoU_ans=0.7: 44.97	mean IoU_ans: 52.77
+Noanswer Accuracy Rate: 67.65
+Hasanswer Accuracy Rate: 90.56
+ACC Rate: 79.11
+Epoch 60, Step 140280:
+Rank@1, IoU_ans=0.3: 59.77	Rank@1, IoU_ans=0.5: 52.60	Rank@1, IoU_ans=0.7: 46.11	mean IoU_ans: 53.37
+Noanswer Accuracy Rate: 70.55
+Hasanswer Accuracy Rate: 89.46
+ACC Rate: 80.01
+Epoch 61, Step 142618:
+Rank@1, IoU_ans=0.3: 61.28	Rank@1, IoU_ans=0.5: 53.55	Rank@1, IoU_ans=0.7: 46.32	mean IoU_ans: 54.15
+Noanswer Accuracy Rate: 70.16
+Hasanswer Accuracy Rate: 88.91
+ACC Rate: 79.53
+Epoch 62, Step 144956:
+Rank@1, IoU_ans=0.3: 59.26	Rank@1, IoU_ans=0.5: 51.71	Rank@1, IoU_ans=0.7: 45.14	mean IoU_ans: 52.85
+Noanswer Accuracy Rate: 69.65
+Hasanswer Accuracy Rate: 89.92
+ACC Rate: 79.79
+Epoch 63, Step 147294:
+Rank@1, IoU_ans=0.3: 61.67	Rank@1, IoU_ans=0.5: 54.48	Rank@1, IoU_ans=0.7: 47.79	mean IoU_ans: 55.19
+Noanswer Accuracy Rate: 74.00
+Hasanswer Accuracy Rate: 86.55
+ACC Rate: 80.28
+Epoch 64, Step 149632:
+Rank@1, IoU_ans=0.3: 60.93	Rank@1, IoU_ans=0.5: 53.61	Rank@1, IoU_ans=0.7: 46.97	mean IoU_ans: 54.38
+Noanswer Accuracy Rate: 71.67
+Hasanswer Accuracy Rate: 87.64
+ACC Rate: 79.65
+Epoch 65, Step 151970:
+Rank@1, IoU_ans=0.3: 60.97	Rank@1, IoU_ans=0.5: 53.77	Rank@1, IoU_ans=0.7: 46.89	mean IoU_ans: 54.36
+Noanswer Accuracy Rate: 71.57
+Hasanswer Accuracy Rate: 87.75
+ACC Rate: 79.66
+Epoch 66, Step 154308:
+Rank@1, IoU_ans=0.3: 60.85	Rank@1, IoU_ans=0.5: 53.28	Rank@1, IoU_ans=0.7: 46.23	mean IoU_ans: 53.85
+Noanswer Accuracy Rate: 70.15
+Hasanswer Accuracy Rate: 89.00
+ACC Rate: 79.58
+Epoch 67, Step 156646:
+Rank@1, IoU_ans=0.3: 60.80	Rank@1, IoU_ans=0.5: 53.64	Rank@1, IoU_ans=0.7: 46.96	mean IoU_ans: 54.38
+Noanswer Accuracy Rate: 71.83
+Hasanswer Accuracy Rate: 88.48
+ACC Rate: 80.15
+Epoch 68, Step 158984:
+Rank@1, IoU_ans=0.3: 61.89	Rank@1, IoU_ans=0.5: 54.63	Rank@1, IoU_ans=0.7: 47.86	mean IoU_ans: 55.34
+Noanswer Accuracy Rate: 74.90
+Hasanswer Accuracy Rate: 85.11
+ACC Rate: 80.01
+Epoch 69, Step 161322:
+Rank@1, IoU_ans=0.3: 60.35	Rank@1, IoU_ans=0.5: 52.95	Rank@1, IoU_ans=0.7: 46.21	mean IoU_ans: 53.69
+Noanswer Accuracy Rate: 70.10
+Hasanswer Accuracy Rate: 89.29
+ACC Rate: 79.69
+Epoch 70, Step 163660:
+Rank@1, IoU_ans=0.3: 61.01	Rank@1, IoU_ans=0.5: 53.83	Rank@1, IoU_ans=0.7: 47.10	mean IoU_ans: 54.41
+Noanswer Accuracy Rate: 72.08
+Hasanswer Accuracy Rate: 87.80
+ACC Rate: 79.94
+Epoch 71, Step 165998:
+Rank@1, IoU_ans=0.3: 59.49	Rank@1, IoU_ans=0.5: 52.02	Rank@1, IoU_ans=0.7: 45.35	mean IoU_ans: 52.87
+Noanswer Accuracy Rate: 68.15
+Hasanswer Accuracy Rate: 90.84
+ACC Rate: 79.49
+Epoch 72, Step 168336:
+Rank@1, IoU_ans=0.3: 60.68	Rank@1, IoU_ans=0.5: 53.66	Rank@1, IoU_ans=0.7: 46.81	mean IoU_ans: 54.19
+Noanswer Accuracy Rate: 71.54
+Hasanswer Accuracy Rate: 88.59
+ACC Rate: 80.07
+Epoch 73, Step 170674:
+Rank@1, IoU_ans=0.3: 61.62	Rank@1, IoU_ans=0.5: 54.65	Rank@1, IoU_ans=0.7: 47.95	mean IoU_ans: 55.13
+Noanswer Accuracy Rate: 73.73
+Hasanswer Accuracy Rate: 86.56
+ACC Rate: 80.14
+Epoch 74, Step 173012:
+Rank@1, IoU_ans=0.3: 61.57	Rank@1, IoU_ans=0.5: 54.27	Rank@1, IoU_ans=0.7: 47.48	mean IoU_ans: 54.96
+Noanswer Accuracy Rate: 72.74
+Hasanswer Accuracy Rate: 87.60
+ACC Rate: 80.17
+Epoch 75, Step 175350:
+Rank@1, IoU_ans=0.3: 60.95	Rank@1, IoU_ans=0.5: 53.69	Rank@1, IoU_ans=0.7: 47.08	mean IoU_ans: 54.61
+Noanswer Accuracy Rate: 72.63
+Hasanswer Accuracy Rate: 87.34
+ACC Rate: 79.98
+Epoch 76, Step 177688:
+Rank@1, IoU_ans=0.3: 60.87	Rank@1, IoU_ans=0.5: 53.48	Rank@1, IoU_ans=0.7: 46.58	mean IoU_ans: 54.22
+Noanswer Accuracy Rate: 70.78
+Hasanswer Accuracy Rate: 89.19
+ACC Rate: 79.99
+Epoch 77, Step 180026:
+Rank@1, IoU_ans=0.3: 61.62	Rank@1, IoU_ans=0.5: 53.91	Rank@1, IoU_ans=0.7: 46.77	mean IoU_ans: 54.66
+Noanswer Accuracy Rate: 71.75
+Hasanswer Accuracy Rate: 88.41
+ACC Rate: 80.08
+Epoch 78, Step 182364:
+Rank@1, IoU_ans=0.3: 60.86	Rank@1, IoU_ans=0.5: 53.78	Rank@1, IoU_ans=0.7: 46.94	mean IoU_ans: 54.20
+Noanswer Accuracy Rate: 71.35
+Hasanswer Accuracy Rate: 88.45
+ACC Rate: 79.90
+Epoch 79, Step 184702:
+Rank@1, IoU_ans=0.3: 60.84	Rank@1, IoU_ans=0.5: 53.52	Rank@1, IoU_ans=0.7: 46.45	mean IoU_ans: 53.94
+Noanswer Accuracy Rate: 69.75
+Hasanswer Accuracy Rate: 89.87
+ACC Rate: 79.81
+Epoch 80, Step 187040:
+Rank@1, IoU_ans=0.3: 62.30	Rank@1, IoU_ans=0.5: 55.50	Rank@1, IoU_ans=0.7: 48.87	mean IoU_ans: 55.93
+Noanswer Accuracy Rate: 75.48
+Hasanswer Accuracy Rate: 85.27
+ACC Rate: 80.37
+Epoch 81, Step 189378:
+Rank@1, IoU_ans=0.3: 60.81	Rank@1, IoU_ans=0.5: 53.38	Rank@1, IoU_ans=0.7: 46.42	mean IoU_ans: 54.05
+Noanswer Accuracy Rate: 70.16
+Hasanswer Accuracy Rate: 89.60
+ACC Rate: 79.88
+Epoch 82, Step 191716:
+Rank@1, IoU_ans=0.3: 61.45	Rank@1, IoU_ans=0.5: 53.98	Rank@1, IoU_ans=0.7: 47.28	mean IoU_ans: 54.78
+Noanswer Accuracy Rate: 72.39
+Hasanswer Accuracy Rate: 87.48
+ACC Rate: 79.93
+Epoch 83, Step 194054:
+Rank@1, IoU_ans=0.3: 60.95	Rank@1, IoU_ans=0.5: 53.62	Rank@1, IoU_ans=0.7: 47.07	mean IoU_ans: 54.40
+Noanswer Accuracy Rate: 72.35
+Hasanswer Accuracy Rate: 87.73
+ACC Rate: 80.04
+Epoch 84, Step 196392:
+Rank@1, IoU_ans=0.3: 60.34	Rank@1, IoU_ans=0.5: 53.24	Rank@1, IoU_ans=0.7: 46.84	mean IoU_ans: 53.99
+Noanswer Accuracy Rate: 71.65
+Hasanswer Accuracy Rate: 87.88
+ACC Rate: 79.76
+Epoch 85, Step 198730:
+Rank@1, IoU_ans=0.3: 60.85	Rank@1, IoU_ans=0.5: 53.78	Rank@1, IoU_ans=0.7: 47.16	mean IoU_ans: 54.36
+Noanswer Accuracy Rate: 72.56
+Hasanswer Accuracy Rate: 87.74
+ACC Rate: 80.15
+Epoch 86, Step 201068:
+Rank@1, IoU_ans=0.3: 61.48	Rank@1, IoU_ans=0.5: 54.03	Rank@1, IoU_ans=0.7: 47.12	mean IoU_ans: 54.68
+Noanswer Accuracy Rate: 71.44
+Hasanswer Accuracy Rate: 88.43
+ACC Rate: 79.93
+Epoch 87, Step 203406:
+Rank@1, IoU_ans=0.3: 61.49	Rank@1, IoU_ans=0.5: 54.10	Rank@1, IoU_ans=0.7: 47.37	mean IoU_ans: 54.72
+Noanswer Accuracy Rate: 72.30
+Hasanswer Accuracy Rate: 88.17
+ACC Rate: 80.24
+Epoch 88, Step 205744:
+Rank@1, IoU_ans=0.3: 61.37	Rank@1, IoU_ans=0.5: 53.99	Rank@1, IoU_ans=0.7: 46.95	mean IoU_ans: 54.41
+Noanswer Accuracy Rate: 70.45
+Hasanswer Accuracy Rate: 88.83
+ACC Rate: 79.64
+Epoch 89, Step 208082:
+Rank@1, IoU_ans=0.3: 62.06	Rank@1, IoU_ans=0.5: 54.79	Rank@1, IoU_ans=0.7: 47.88	mean IoU_ans: 55.28
+Noanswer Accuracy Rate: 73.28
+Hasanswer Accuracy Rate: 87.12
+ACC Rate: 80.20
+Epoch 90, Step 210420:
+Rank@1, IoU_ans=0.3: 62.23	Rank@1, IoU_ans=0.5: 54.99	Rank@1, IoU_ans=0.7: 48.21	mean IoU_ans: 55.62
+Noanswer Accuracy Rate: 74.95
+Hasanswer Accuracy Rate: 86.03
+ACC Rate: 80.49
+Epoch 91, Step 212758:
+Rank@1, IoU_ans=0.3: 61.63	Rank@1, IoU_ans=0.5: 54.72	Rank@1, IoU_ans=0.7: 48.34	mean IoU_ans: 55.37
+Noanswer Accuracy Rate: 75.97
+Hasanswer Accuracy Rate: 83.74
+ACC Rate: 79.86
+Epoch 92, Step 215096:
+Rank@1, IoU_ans=0.3: 61.84	Rank@1, IoU_ans=0.5: 54.82	Rank@1, IoU_ans=0.7: 47.80	mean IoU_ans: 55.08
+Noanswer Accuracy Rate: 72.53
+Hasanswer Accuracy Rate: 88.11
+ACC Rate: 80.32
+Epoch 93, Step 217434:
+Rank@1, IoU_ans=0.3: 61.43	Rank@1, IoU_ans=0.5: 54.14	Rank@1, IoU_ans=0.7: 47.26	mean IoU_ans: 54.74
+Noanswer Accuracy Rate: 72.32
+Hasanswer Accuracy Rate: 88.01
+ACC Rate: 80.17
+Epoch 94, Step 219772:
+Rank@1, IoU_ans=0.3: 60.73	Rank@1, IoU_ans=0.5: 53.34	Rank@1, IoU_ans=0.7: 46.32	mean IoU_ans: 53.93
+Noanswer Accuracy Rate: 69.99
+Hasanswer Accuracy Rate: 89.74
+ACC Rate: 79.86
+Epoch 95, Step 222110:
+Rank@1, IoU_ans=0.3: 60.80	Rank@1, IoU_ans=0.5: 53.75	Rank@1, IoU_ans=0.7: 46.92	mean IoU_ans: 54.21
+Noanswer Accuracy Rate: 71.43
+Hasanswer Accuracy Rate: 87.48
+ACC Rate: 79.45
+Epoch 96, Step 224448:
+Rank@1, IoU_ans=0.3: 62.29	Rank@1, IoU_ans=0.5: 54.82	Rank@1, IoU_ans=0.7: 47.75	mean IoU_ans: 55.35
+Noanswer Accuracy Rate: 72.67
+Hasanswer Accuracy Rate: 87.68
+ACC Rate: 80.17
+Epoch 97, Step 226786:
+Rank@1, IoU_ans=0.3: 62.20	Rank@1, IoU_ans=0.5: 55.18	Rank@1, IoU_ans=0.7: 48.49	mean IoU_ans: 55.67
+Noanswer Accuracy Rate: 74.69
+Hasanswer Accuracy Rate: 86.20
+ACC Rate: 80.45
+Epoch 98, Step 229124:
+Rank@1, IoU_ans=0.3: 61.37	Rank@1, IoU_ans=0.5: 54.02	Rank@1, IoU_ans=0.7: 47.36	mean IoU_ans: 54.70
+Noanswer Accuracy Rate: 72.17
+Hasanswer Accuracy Rate: 88.08
+ACC Rate: 80.13
+Epoch 99, Step 231462:
+Rank@1, IoU_ans=0.3: 60.85	Rank@1, IoU_ans=0.5: 53.77	Rank@1, IoU_ans=0.7: 46.95	mean IoU_ans: 54.23
+Noanswer Accuracy Rate: 71.26
+Hasanswer Accuracy Rate: 88.20
+ACC Rate: 79.73
+Epoch 100, Step 233800:
+Rank@1, IoU_ans=0.3: 61.57	Rank@1, IoU_ans=0.5: 54.58	Rank@1, IoU_ans=0.7: 47.70	mean IoU_ans: 55.02
+Noanswer Accuracy Rate: 73.48
+Hasanswer Accuracy Rate: 87.18
+ACC Rate: 80.33
+Epoch 101, Step 236138:
+Rank@1, IoU_ans=0.3: 61.56	Rank@1, IoU_ans=0.5: 54.52	Rank@1, IoU_ans=0.7: 47.57	mean IoU_ans: 54.86
+Noanswer Accuracy Rate: 73.02
+Hasanswer Accuracy Rate: 86.96
+ACC Rate: 79.99
+Epoch 102, Step 238476:
+Rank@1, IoU_ans=0.3: 62.21	Rank@1, IoU_ans=0.5: 55.16	Rank@1, IoU_ans=0.7: 48.51	mean IoU_ans: 55.65
+Noanswer Accuracy Rate: 74.34
+Hasanswer Accuracy Rate: 86.28
+ACC Rate: 80.31
+Epoch 103, Step 240814:
+Rank@1, IoU_ans=0.3: 62.34	Rank@1, IoU_ans=0.5: 55.37	Rank@1, IoU_ans=0.7: 48.47	mean IoU_ans: 55.70
+Noanswer Accuracy Rate: 74.41
+Hasanswer Accuracy Rate: 86.66
+ACC Rate: 80.54
+Epoch 104, Step 243152:
+Rank@1, IoU_ans=0.3: 60.59	Rank@1, IoU_ans=0.5: 53.54	Rank@1, IoU_ans=0.7: 46.64	mean IoU_ans: 53.91
+Noanswer Accuracy Rate: 70.91
+Hasanswer Accuracy Rate: 88.20
+ACC Rate: 79.56
+Epoch 105, Step 245490:
+Rank@1, IoU_ans=0.3: 61.52	Rank@1, IoU_ans=0.5: 54.42	Rank@1, IoU_ans=0.7: 47.57	mean IoU_ans: 54.86
+Noanswer Accuracy Rate: 73.00
+Hasanswer Accuracy Rate: 86.90
+ACC Rate: 79.95
+Epoch 106, Step 247828:
+Rank@1, IoU_ans=0.3: 62.07	Rank@1, IoU_ans=0.5: 55.28	Rank@1, IoU_ans=0.7: 48.74	mean IoU_ans: 55.70
+Noanswer Accuracy Rate: 76.38
+Hasanswer Accuracy Rate: 84.36
+ACC Rate: 80.37
+Epoch 107, Step 250166:
+Rank@1, IoU_ans=0.3: 62.85	Rank@1, IoU_ans=0.5: 55.58	Rank@1, IoU_ans=0.7: 48.93	mean IoU_ans: 56.14
+Noanswer Accuracy Rate: 75.56
+Hasanswer Accuracy Rate: 85.02
+ACC Rate: 80.29
+Epoch 108, Step 252504:
+Rank@1, IoU_ans=0.3: 61.12	Rank@1, IoU_ans=0.5: 54.15	Rank@1, IoU_ans=0.7: 47.41	mean IoU_ans: 54.67
+Noanswer Accuracy Rate: 72.60
+Hasanswer Accuracy Rate: 87.65
+ACC Rate: 80.13
+Epoch 109, Step 254842:
+Rank@1, IoU_ans=0.3: 61.38	Rank@1, IoU_ans=0.5: 54.66	Rank@1, IoU_ans=0.7: 48.04	mean IoU_ans: 54.99
+Noanswer Accuracy Rate: 74.46
+Hasanswer Accuracy Rate: 85.53
+ACC Rate: 80.00
+Epoch 110, Step 257180:
+Rank@1, IoU_ans=0.3: 62.60	Rank@1, IoU_ans=0.5: 55.85	Rank@1, IoU_ans=0.7: 49.16	mean IoU_ans: 56.23
+Noanswer Accuracy Rate: 77.03
+Hasanswer Accuracy Rate: 83.35
+ACC Rate: 80.19
+Epoch 111, Step 259518:
+Rank@1, IoU_ans=0.3: 61.95	Rank@1, IoU_ans=0.5: 54.75	Rank@1, IoU_ans=0.7: 48.17	mean IoU_ans: 55.35
+Noanswer Accuracy Rate: 74.04
+Hasanswer Accuracy Rate: 86.38
+ACC Rate: 80.21
+Epoch 112, Step 261856:
+Rank@1, IoU_ans=0.3: 61.90	Rank@1, IoU_ans=0.5: 54.65	Rank@1, IoU_ans=0.7: 47.95	mean IoU_ans: 55.18
+Noanswer Accuracy Rate: 73.20
+Hasanswer Accuracy Rate: 86.96
+ACC Rate: 80.08
+Epoch 113, Step 264194:
+Rank@1, IoU_ans=0.3: 61.87	Rank@1, IoU_ans=0.5: 54.84	Rank@1, IoU_ans=0.7: 48.17	mean IoU_ans: 55.31
+Noanswer Accuracy Rate: 74.51
+Hasanswer Accuracy Rate: 86.07
+ACC Rate: 80.29
+Epoch 114, Step 266532:
+Rank@1, IoU_ans=0.3: 62.34	Rank@1, IoU_ans=0.5: 55.56	Rank@1, IoU_ans=0.7: 49.02	mean IoU_ans: 55.88
+Noanswer Accuracy Rate: 76.60
+Hasanswer Accuracy Rate: 83.68
+ACC Rate: 80.14
+Epoch 115, Step 268870:
+Rank@1, IoU_ans=0.3: 62.37	Rank@1, IoU_ans=0.5: 55.16	Rank@1, IoU_ans=0.7: 48.36	mean IoU_ans: 55.62
+Noanswer Accuracy Rate: 74.53
+Hasanswer Accuracy Rate: 85.73
+ACC Rate: 80.13
+Epoch 116, Step 271208:
+Rank@1, IoU_ans=0.3: 62.43	Rank@1, IoU_ans=0.5: 55.22	Rank@1, IoU_ans=0.7: 48.30	mean IoU_ans: 55.64
+Noanswer Accuracy Rate: 74.13
+Hasanswer Accuracy Rate: 86.48
+ACC Rate: 80.31
+Epoch 117, Step 273546:
+Rank@1, IoU_ans=0.3: 62.06	Rank@1, IoU_ans=0.5: 55.26	Rank@1, IoU_ans=0.7: 48.67	mean IoU_ans: 55.59
+Noanswer Accuracy Rate: 75.14
+Hasanswer Accuracy Rate: 85.04
+ACC Rate: 80.09
+Epoch 118, Step 275884:
+Rank@1, IoU_ans=0.3: 61.56	Rank@1, IoU_ans=0.5: 54.67	Rank@1, IoU_ans=0.7: 47.85	mean IoU_ans: 54.95
+Noanswer Accuracy Rate: 73.49
+Hasanswer Accuracy Rate: 86.74
+ACC Rate: 80.12
+Epoch 119, Step 278222:
+Rank@1, IoU_ans=0.3: 62.68	Rank@1, IoU_ans=0.5: 55.59	Rank@1, IoU_ans=0.7: 48.95	mean IoU_ans: 56.05
+Noanswer Accuracy Rate: 76.60
+Hasanswer Accuracy Rate: 83.90
+ACC Rate: 80.25
+Epoch 120, Step 280560:
+Rank@1, IoU_ans=0.3: 61.93	Rank@1, IoU_ans=0.5: 54.88	Rank@1, IoU_ans=0.7: 48.16	mean IoU_ans: 55.21
+Noanswer Accuracy Rate: 74.66
+Hasanswer Accuracy Rate: 85.45
+ACC Rate: 80.06
+Epoch 121, Step 282898:
+Rank@1, IoU_ans=0.3: 62.46	Rank@1, IoU_ans=0.5: 55.22	Rank@1, IoU_ans=0.7: 48.26	mean IoU_ans: 55.59
+Noanswer Accuracy Rate: 74.60
+Hasanswer Accuracy Rate: 85.91
+ACC Rate: 80.25
+Epoch 122, Step 285236:
+Rank@1, IoU_ans=0.3: 62.55	Rank@1, IoU_ans=0.5: 55.88	Rank@1, IoU_ans=0.7: 49.18	mean IoU_ans: 56.17
+Noanswer Accuracy Rate: 76.78
+Hasanswer Accuracy Rate: 83.86
+ACC Rate: 80.32
+Epoch 123, Step 287574:
+Rank@1, IoU_ans=0.3: 62.60	Rank@1, IoU_ans=0.5: 55.76	Rank@1, IoU_ans=0.7: 49.19	mean IoU_ans: 56.12
+Noanswer Accuracy Rate: 76.78
+Hasanswer Accuracy Rate: 83.66
+ACC Rate: 80.22
+Epoch 124, Step 289912:
+Rank@1, IoU_ans=0.3: 62.12	Rank@1, IoU_ans=0.5: 55.01	Rank@1, IoU_ans=0.7: 48.27	mean IoU_ans: 55.47
+Noanswer Accuracy Rate: 74.89
+Hasanswer Accuracy Rate: 85.88
+ACC Rate: 80.39
+Epoch 125, Step 292250:
+Rank@1, IoU_ans=0.3: 61.96	Rank@1, IoU_ans=0.5: 54.87	Rank@1, IoU_ans=0.7: 48.13	mean IoU_ans: 55.36
+Noanswer Accuracy Rate: 74.80
+Hasanswer Accuracy Rate: 85.96
+ACC Rate: 80.38
+Epoch 126, Step 294588:
+Rank@1, IoU_ans=0.3: 62.26	Rank@1, IoU_ans=0.5: 55.54	Rank@1, IoU_ans=0.7: 48.82	mean IoU_ans: 55.77
+Noanswer Accuracy Rate: 76.24
+Hasanswer Accuracy Rate: 84.56
+ACC Rate: 80.40
+Epoch 127, Step 296926:
+Rank@1, IoU_ans=0.3: 62.41	Rank@1, IoU_ans=0.5: 55.54	Rank@1, IoU_ans=0.7: 48.89	mean IoU_ans: 55.88
+Noanswer Accuracy Rate: 76.19
+Hasanswer Accuracy Rate: 84.90
+ACC Rate: 80.54
+Epoch 128, Step 299264:
+Rank@1, IoU_ans=0.3: 61.87	Rank@1, IoU_ans=0.5: 55.06	Rank@1, IoU_ans=0.7: 48.24	mean IoU_ans: 55.28
+Noanswer Accuracy Rate: 75.13
+Hasanswer Accuracy Rate: 85.58
+ACC Rate: 80.35
+Epoch 129, Step 301602:
+Rank@1, IoU_ans=0.3: 62.50	Rank@1, IoU_ans=0.5: 55.82	Rank@1, IoU_ans=0.7: 49.15	mean IoU_ans: 56.10
+Noanswer Accuracy Rate: 76.86
+Hasanswer Accuracy Rate: 83.83
+ACC Rate: 80.35
+Epoch 130, Step 303940:
+Rank@1, IoU_ans=0.3: 62.30	Rank@1, IoU_ans=0.5: 55.46	Rank@1, IoU_ans=0.7: 48.93	mean IoU_ans: 55.78
+Noanswer Accuracy Rate: 76.28
+Hasanswer Accuracy Rate: 84.38
+ACC Rate: 80.33
+Epoch 131, Step 306278:
+Rank@1, IoU_ans=0.3: 61.94	Rank@1, IoU_ans=0.5: 55.18	Rank@1, IoU_ans=0.7: 48.63	mean IoU_ans: 55.56
+Noanswer Accuracy Rate: 76.02
+Hasanswer Accuracy Rate: 84.67
+ACC Rate: 80.35
+Epoch 132, Step 308616:
+Rank@1, IoU_ans=0.3: 62.20	Rank@1, IoU_ans=0.5: 55.36	Rank@1, IoU_ans=0.7: 48.63	mean IoU_ans: 55.61
+Noanswer Accuracy Rate: 76.05
+Hasanswer Accuracy Rate: 84.70
+ACC Rate: 80.38
+Epoch 133, Step 310954:
+Rank@1, IoU_ans=0.3: 62.70	Rank@1, IoU_ans=0.5: 55.95	Rank@1, IoU_ans=0.7: 49.45	mean IoU_ans: 56.28
+Noanswer Accuracy Rate: 77.69
+Hasanswer Accuracy Rate: 83.24
+ACC Rate: 80.47
+Epoch 134, Step 313292:
+Rank@1, IoU_ans=0.3: 62.59	Rank@1, IoU_ans=0.5: 55.74	Rank@1, IoU_ans=0.7: 49.08	mean IoU_ans: 56.08
+Noanswer Accuracy Rate: 76.89
+Hasanswer Accuracy Rate: 84.03
+ACC Rate: 80.46
+Epoch 135, Step 315630:
+Rank@1, IoU_ans=0.3: 62.68	Rank@1, IoU_ans=0.5: 55.89	Rank@1, IoU_ans=0.7: 49.28	mean IoU_ans: 56.15
+Noanswer Accuracy Rate: 77.49
+Hasanswer Accuracy Rate: 83.77
+ACC Rate: 80.63
+Epoch 136, Step 317968:
+Rank@1, IoU_ans=0.3: 62.48	Rank@1, IoU_ans=0.5: 55.84	Rank@1, IoU_ans=0.7: 49.40	mean IoU_ans: 56.11
+Noanswer Accuracy Rate: 77.73
+Hasanswer Accuracy Rate: 83.15
+ACC Rate: 80.44
+Epoch 137, Step 320306:
+Rank@1, IoU_ans=0.3: 63.15	Rank@1, IoU_ans=0.5: 56.44	Rank@1, IoU_ans=0.7: 49.91	mean IoU_ans: 56.69
+Noanswer Accuracy Rate: 78.63
+Hasanswer Accuracy Rate: 82.38
+ACC Rate: 80.50
+Epoch 138, Step 322644:
+Rank@1, IoU_ans=0.3: 62.49	Rank@1, IoU_ans=0.5: 55.65	Rank@1, IoU_ans=0.7: 49.23	mean IoU_ans: 56.01
+Noanswer Accuracy Rate: 77.68
+Hasanswer Accuracy Rate: 82.83
+ACC Rate: 80.26
+Epoch 139, Step 324982:
+Rank@1, IoU_ans=0.3: 62.07	Rank@1, IoU_ans=0.5: 55.31	Rank@1, IoU_ans=0.7: 48.81	mean IoU_ans: 55.65
+Noanswer Accuracy Rate: 76.73
+Hasanswer Accuracy Rate: 84.08
+ACC Rate: 80.40
+Epoch 140, Step 327320:
+Rank@1, IoU_ans=0.3: 62.35	Rank@1, IoU_ans=0.5: 55.66	Rank@1, IoU_ans=0.7: 49.15	mean IoU_ans: 55.96
+Noanswer Accuracy Rate: 77.16
+Hasanswer Accuracy Rate: 83.47
+ACC Rate: 80.31
+Epoch 141, Step 329658:
+Rank@1, IoU_ans=0.3: 62.61	Rank@1, IoU_ans=0.5: 55.97	Rank@1, IoU_ans=0.7: 49.43	mean IoU_ans: 56.22
+Noanswer Accuracy Rate: 77.96
+Hasanswer Accuracy Rate: 83.04
+ACC Rate: 80.50
+Epoch 142, Step 331996:
+Rank@1, IoU_ans=0.3: 62.42	Rank@1, IoU_ans=0.5: 55.99	Rank@1, IoU_ans=0.7: 49.68	mean IoU_ans: 56.19
+Noanswer Accuracy Rate: 78.54
+Hasanswer Accuracy Rate: 81.81
+ACC Rate: 80.17
+Epoch 143, Step 334334:
+Rank@1, IoU_ans=0.3: 62.51	Rank@1, IoU_ans=0.5: 55.93	Rank@1, IoU_ans=0.7: 49.28	mean IoU_ans: 56.10
+Noanswer Accuracy Rate: 77.76
+Hasanswer Accuracy Rate: 83.02
+ACC Rate: 80.39
+Epoch 144, Step 336672:
+Rank@1, IoU_ans=0.3: 62.53	Rank@1, IoU_ans=0.5: 56.10	Rank@1, IoU_ans=0.7: 49.57	mean IoU_ans: 56.27
+Noanswer Accuracy Rate: 78.60
+Hasanswer Accuracy Rate: 82.20
+ACC Rate: 80.40
+Epoch 145, Step 339010:
+Rank@1, IoU_ans=0.3: 62.43	Rank@1, IoU_ans=0.5: 55.86	Rank@1, IoU_ans=0.7: 49.36	mean IoU_ans: 56.11
+Noanswer Accuracy Rate: 78.06
+Hasanswer Accuracy Rate: 82.49
+ACC Rate: 80.28
+Epoch 146, Step 341348:
+Rank@1, IoU_ans=0.3: 62.54	Rank@1, IoU_ans=0.5: 55.99	Rank@1, IoU_ans=0.7: 49.55	mean IoU_ans: 56.27
+Noanswer Accuracy Rate: 78.73
+Hasanswer Accuracy Rate: 81.94
+ACC Rate: 80.33
+Epoch 147, Step 343686:
+Rank@1, IoU_ans=0.3: 62.44	Rank@1, IoU_ans=0.5: 55.94	Rank@1, IoU_ans=0.7: 49.45	mean IoU_ans: 56.14
+Noanswer Accuracy Rate: 78.37
+Hasanswer Accuracy Rate: 82.23
+ACC Rate: 80.30
+Epoch 148, Step 346024:
+Rank@1, IoU_ans=0.3: 62.49	Rank@1, IoU_ans=0.5: 56.03	Rank@1, IoU_ans=0.7: 49.52	mean IoU_ans: 56.21
+Noanswer Accuracy Rate: 78.65
+Hasanswer Accuracy Rate: 81.79
+ACC Rate: 80.22
+Epoch 149, Step 348362:
+Rank@1, IoU_ans=0.3: 62.63	Rank@1, IoU_ans=0.5: 56.09	Rank@1, IoU_ans=0.7: 49.67	mean IoU_ans: 56.30
+Noanswer Accuracy Rate: 78.78
+Hasanswer Accuracy Rate: 81.71
+ACC Rate: 80.25
+Epoch 150, Step 350700:
+Rank@1, IoU_ans=0.3: 62.63	Rank@1, IoU_ans=0.5: 56.07	Rank@1, IoU_ans=0.7: 49.60	mean IoU_ans: 56.26
+Noanswer Accuracy Rate: 78.58
+Hasanswer Accuracy Rate: 81.94
+ACC Rate: 80.26

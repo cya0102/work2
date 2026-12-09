@@ -52,3 +52,4 @@ temp/
 # ========== Big Files ==========
 *.t7
 
+*.tfevents.*
