@@ -1,0 +1,900 @@
+Epoch 1, Step 2338:
+Rank@1, IoU_ans=0.3: 49.13	Rank@1, IoU_ans=0.5: 42.22	Rank@1, IoU_ans=0.7: 37.83	mean IoU_ans: 44.95
+Noanswer Accuracy Rate: 66.11
+Hasanswer Accuracy Rate: 68.89
+ACC Rate: 67.50
+Health | PosOnly-mIoU: 31.67 | AUROC(comb/srel/smax/dust/cos): 0.7434/0.7457/0.7204/0.5157/0.6201 | m_dust(Pos/Neg): 0.951/0.952
+Epoch 2, Step 4676:
+Rank@1, IoU_ans=0.3: 54.16	Rank@1, IoU_ans=0.5: 46.18	Rank@1, IoU_ans=0.7: 41.29	mean IoU_ans: 49.48
+Noanswer Accuracy Rate: 72.19
+Hasanswer Accuracy Rate: 76.53
+ACC Rate: 74.36
+Health | PosOnly-mIoU: 33.03 | AUROC(comb/srel/smax/dust/cos): 0.8196/0.8271/0.7892/0.5844/0.6148 | m_dust(Pos/Neg): 0.936/0.944
+Epoch 3, Step 7014:
+Rank@1, IoU_ans=0.3: 53.57	Rank@1, IoU_ans=0.5: 44.68	Rank@1, IoU_ans=0.7: 39.25	mean IoU_ans: 48.26
+Noanswer Accuracy Rate: 66.27
+Hasanswer Accuracy Rate: 86.40
+ACC Rate: 76.34
+Health | PosOnly-mIoU: 33.81 | AUROC(comb/srel/smax/dust/cos): 0.8432/0.8528/0.8145/0.5920/0.6216 | m_dust(Pos/Neg): 0.934/0.943
+Epoch 4, Step 9352:
+Rank@1, IoU_ans=0.3: 54.99	Rank@1, IoU_ans=0.5: 46.36	Rank@1, IoU_ans=0.7: 40.77	mean IoU_ans: 49.44
+Noanswer Accuracy Rate: 67.32
+Hasanswer Accuracy Rate: 87.28
+ACC Rate: 77.30
+Health | PosOnly-mIoU: 34.91 | AUROC(comb/srel/smax/dust/cos): 0.8489/0.8642/0.7953/0.5939/0.6313 | m_dust(Pos/Neg): 0.932/0.940
+Epoch 5, Step 11690:
+Rank@1, IoU_ans=0.3: 58.31	Rank@1, IoU_ans=0.5: 50.15	Rank@1, IoU_ans=0.7: 44.60	mean IoU_ans: 52.60
+Noanswer Accuracy Rate: 73.68
+Hasanswer Accuracy Rate: 82.68
+ACC Rate: 78.18
+Health | PosOnly-mIoU: 36.33 | AUROC(comb/srel/smax/dust/cos): 0.8552/0.8689/0.8032/0.6120/0.6279 | m_dust(Pos/Neg): 0.920/0.933
+Epoch 6, Step 14028:
+Rank@1, IoU_ans=0.3: 58.60	Rank@1, IoU_ans=0.5: 50.23	Rank@1, IoU_ans=0.7: 44.27	mean IoU_ans: 52.58
+Noanswer Accuracy Rate: 72.03
+Hasanswer Accuracy Rate: 85.02
+ACC Rate: 78.53
+Health | PosOnly-mIoU: 37.30 | AUROC(comb/srel/smax/dust/cos): 0.8593/0.8764/0.7853/0.6247/0.6363 | m_dust(Pos/Neg): 0.923/0.936
+Epoch 7, Step 16366:
+Rank@1, IoU_ans=0.3: 56.72	Rank@1, IoU_ans=0.5: 48.31	Rank@1, IoU_ans=0.7: 42.47	mean IoU_ans: 50.97
+Noanswer Accuracy Rate: 68.81
+Hasanswer Accuracy Rate: 88.40
+ACC Rate: 78.60
+Health | PosOnly-mIoU: 36.53 | AUROC(comb/srel/smax/dust/cos): 0.8650/0.8783/0.8240/0.6287/0.6490 | m_dust(Pos/Neg): 0.922/0.936
+Epoch 8, Step 18704:
+Rank@1, IoU_ans=0.3: 57.45	Rank@1, IoU_ans=0.5: 49.01	Rank@1, IoU_ans=0.7: 42.90	mean IoU_ans: 51.47
+Noanswer Accuracy Rate: 68.90
+Hasanswer Accuracy Rate: 89.54
+ACC Rate: 79.22
+Health | PosOnly-mIoU: 36.79 | AUROC(comb/srel/smax/dust/cos): 0.8700/0.8847/0.8232/0.6289/0.6553 | m_dust(Pos/Neg): 0.919/0.934
+Epoch 9, Step 21042:
+Rank@1, IoU_ans=0.3: 59.68	Rank@1, IoU_ans=0.5: 51.57	Rank@1, IoU_ans=0.7: 45.65	mean IoU_ans: 53.72
+Noanswer Accuracy Rate: 74.42
+Hasanswer Accuracy Rate: 84.64
+ACC Rate: 79.53
+Health | PosOnly-mIoU: 37.50 | AUROC(comb/srel/smax/dust/cos): 0.8686/0.8850/0.8095/0.6211/0.6451 | m_dust(Pos/Neg): 0.930/0.940
+Epoch 10, Step 23380:
+Rank@1, IoU_ans=0.3: 59.25	Rank@1, IoU_ans=0.5: 50.62	Rank@1, IoU_ans=0.7: 44.43	mean IoU_ans: 52.86
+Noanswer Accuracy Rate: 71.28
+Hasanswer Accuracy Rate: 87.50
+ACC Rate: 79.39
+Health | PosOnly-mIoU: 38.13 | AUROC(comb/srel/smax/dust/cos): 0.8664/0.8845/0.8175/0.6416/0.6873 | m_dust(Pos/Neg): 0.920/0.933
+Epoch 11, Step 25718:
+Rank@1, IoU_ans=0.3: 58.93	Rank@1, IoU_ans=0.5: 50.77	Rank@1, IoU_ans=0.7: 44.85	mean IoU_ans: 52.97
+Noanswer Accuracy Rate: 72.43
+Hasanswer Accuracy Rate: 86.56
+ACC Rate: 79.49
+Health | PosOnly-mIoU: 37.40 | AUROC(comb/srel/smax/dust/cos): 0.8676/0.8876/0.8047/0.6279/0.6512 | m_dust(Pos/Neg): 0.926/0.938
+Epoch 12, Step 28056:
+Rank@1, IoU_ans=0.3: 59.39	Rank@1, IoU_ans=0.5: 51.00	Rank@1, IoU_ans=0.7: 45.05	mean IoU_ans: 53.39
+Noanswer Accuracy Rate: 73.47
+Hasanswer Accuracy Rate: 86.31
+ACC Rate: 79.89
+Health | PosOnly-mIoU: 37.22 | AUROC(comb/srel/smax/dust/cos): 0.8682/0.8882/0.8056/0.6407/0.6570 | m_dust(Pos/Neg): 0.922/0.934
+Epoch 13, Step 30394:
+Rank@1, IoU_ans=0.3: 60.56	Rank@1, IoU_ans=0.5: 52.15	Rank@1, IoU_ans=0.7: 45.93	mean IoU_ans: 54.35
+Noanswer Accuracy Rate: 74.32
+Hasanswer Accuracy Rate: 85.27
+ACC Rate: 79.80
+Health | PosOnly-mIoU: 38.75 | AUROC(comb/srel/smax/dust/cos): 0.8704/0.8887/0.8146/0.6478/0.6802 | m_dust(Pos/Neg): 0.919/0.934
+Epoch 14, Step 32732:
+Rank@1, IoU_ans=0.3: 59.48	Rank@1, IoU_ans=0.5: 51.57	Rank@1, IoU_ans=0.7: 45.44	mean IoU_ans: 53.63
+Noanswer Accuracy Rate: 73.22
+Hasanswer Accuracy Rate: 87.24
+ACC Rate: 80.23
+Health | PosOnly-mIoU: 37.75 | AUROC(comb/srel/smax/dust/cos): 0.8729/0.8893/0.8178/0.6401/0.6771 | m_dust(Pos/Neg): 0.919/0.934
+Epoch 15, Step 35070:
+Rank@1, IoU_ans=0.3: 61.57	Rank@1, IoU_ans=0.5: 53.81	Rank@1, IoU_ans=0.7: 47.19	mean IoU_ans: 54.95
+Noanswer Accuracy Rate: 74.41
+Hasanswer Accuracy Rate: 85.94
+ACC Rate: 80.17
+Health | PosOnly-mIoU: 39.24 | AUROC(comb/srel/smax/dust/cos): 0.8698/0.8931/0.7934/0.6294/0.6605 | m_dust(Pos/Neg): 0.929/0.940
+Epoch 16, Step 37408:
+Rank@1, IoU_ans=0.3: 60.61	Rank@1, IoU_ans=0.5: 52.53	Rank@1, IoU_ans=0.7: 46.39	mean IoU_ans: 54.41
+Noanswer Accuracy Rate: 73.84
+Hasanswer Accuracy Rate: 86.75
+ACC Rate: 80.29
+Health | PosOnly-mIoU: 38.98 | AUROC(comb/srel/smax/dust/cos): 0.8727/0.8904/0.8158/0.6586/0.6981 | m_dust(Pos/Neg): 0.910/0.928
+Epoch 17, Step 39746:
+Rank@1, IoU_ans=0.3: 60.67	Rank@1, IoU_ans=0.5: 52.57	Rank@1, IoU_ans=0.7: 46.42	mean IoU_ans: 54.54
+Noanswer Accuracy Rate: 74.78
+Hasanswer Accuracy Rate: 86.49
+ACC Rate: 80.64
+Health | PosOnly-mIoU: 38.37 | AUROC(comb/srel/smax/dust/cos): 0.8797/0.8939/0.8430/0.6568/0.6868 | m_dust(Pos/Neg): 0.918/0.934
+Epoch 18, Step 42084:
+Rank@1, IoU_ans=0.3: 61.34	Rank@1, IoU_ans=0.5: 53.85	Rank@1, IoU_ans=0.7: 47.44	mean IoU_ans: 55.11
+Noanswer Accuracy Rate: 75.42
+Hasanswer Accuracy Rate: 85.95
+ACC Rate: 80.68
+Health | PosOnly-mIoU: 38.58 | AUROC(comb/srel/smax/dust/cos): 0.8763/0.8935/0.8136/0.6491/0.6660 | m_dust(Pos/Neg): 0.918/0.934
+Epoch 19, Step 44422:
+Rank@1, IoU_ans=0.3: 60.93	Rank@1, IoU_ans=0.5: 53.22	Rank@1, IoU_ans=0.7: 47.11	mean IoU_ans: 54.90
+Noanswer Accuracy Rate: 75.41
+Hasanswer Accuracy Rate: 86.01
+ACC Rate: 80.71
+Health | PosOnly-mIoU: 38.15 | AUROC(comb/srel/smax/dust/cos): 0.8739/0.8939/0.8187/0.6474/0.7094 | m_dust(Pos/Neg): 0.929/0.942
+Epoch 20, Step 46760:
+Rank@1, IoU_ans=0.3: 60.76	Rank@1, IoU_ans=0.5: 52.95	Rank@1, IoU_ans=0.7: 46.51	mean IoU_ans: 54.58
+Noanswer Accuracy Rate: 73.78
+Hasanswer Accuracy Rate: 87.36
+ACC Rate: 80.57
+Health | PosOnly-mIoU: 39.11 | AUROC(comb/srel/smax/dust/cos): 0.8797/0.8936/0.8319/0.6525/0.6926 | m_dust(Pos/Neg): 0.920/0.936
+Epoch 21, Step 49098:
+Rank@1, IoU_ans=0.3: 61.36	Rank@1, IoU_ans=0.5: 53.43	Rank@1, IoU_ans=0.7: 46.63	mean IoU_ans: 54.68
+Noanswer Accuracy Rate: 72.80
+Hasanswer Accuracy Rate: 87.64
+ACC Rate: 80.22
+Health | PosOnly-mIoU: 39.89 | AUROC(comb/srel/smax/dust/cos): 0.8724/0.8936/0.8039/0.6456/0.6733 | m_dust(Pos/Neg): 0.924/0.938
+Epoch 22, Step 51436:
+Rank@1, IoU_ans=0.3: 60.92	Rank@1, IoU_ans=0.5: 53.45	Rank@1, IoU_ans=0.7: 47.22	mean IoU_ans: 54.79
+Noanswer Accuracy Rate: 75.13
+Hasanswer Accuracy Rate: 85.65
+ACC Rate: 80.39
+Health | PosOnly-mIoU: 38.49 | AUROC(comb/srel/smax/dust/cos): 0.8702/0.8926/0.8008/0.6649/0.6808 | m_dust(Pos/Neg): 0.922/0.938
+Epoch 23, Step 53774:
+Rank@1, IoU_ans=0.3: 61.59	Rank@1, IoU_ans=0.5: 53.46	Rank@1, IoU_ans=0.7: 46.93	mean IoU_ans: 55.04
+Noanswer Accuracy Rate: 74.78
+Hasanswer Accuracy Rate: 86.92
+ACC Rate: 80.85
+Health | PosOnly-mIoU: 39.07 | AUROC(comb/srel/smax/dust/cos): 0.8771/0.8960/0.8249/0.6508/0.6899 | m_dust(Pos/Neg): 0.926/0.940
+Epoch 24, Step 56112:
+Rank@1, IoU_ans=0.3: 61.56	Rank@1, IoU_ans=0.5: 53.81	Rank@1, IoU_ans=0.7: 47.24	mean IoU_ans: 55.15
+Noanswer Accuracy Rate: 74.94
+Hasanswer Accuracy Rate: 86.28
+ACC Rate: 80.61
+Health | PosOnly-mIoU: 39.27 | AUROC(comb/srel/smax/dust/cos): 0.8724/0.8953/0.8086/0.6517/0.6674 | m_dust(Pos/Neg): 0.923/0.938
+Epoch 25, Step 58450:
+Rank@1, IoU_ans=0.3: 61.21	Rank@1, IoU_ans=0.5: 52.85	Rank@1, IoU_ans=0.7: 46.18	mean IoU_ans: 54.59
+Noanswer Accuracy Rate: 72.55
+Hasanswer Accuracy Rate: 88.98
+ACC Rate: 80.77
+Health | PosOnly-mIoU: 39.98 | AUROC(comb/srel/smax/dust/cos): 0.8782/0.8983/0.8125/0.6660/0.6904 | m_dust(Pos/Neg): 0.920/0.936
+Epoch 26, Step 60788:
+Rank@1, IoU_ans=0.3: 61.93	Rank@1, IoU_ans=0.5: 54.38	Rank@1, IoU_ans=0.7: 48.09	mean IoU_ans: 55.78
+Noanswer Accuracy Rate: 77.10
+Hasanswer Accuracy Rate: 84.54
+ACC Rate: 80.82
+Health | PosOnly-mIoU: 39.05 | AUROC(comb/srel/smax/dust/cos): 0.8748/0.8951/0.8214/0.6530/0.6713 | m_dust(Pos/Neg): 0.923/0.938
+Epoch 27, Step 63126:
+Rank@1, IoU_ans=0.3: 61.66	Rank@1, IoU_ans=0.5: 53.88	Rank@1, IoU_ans=0.7: 47.75	mean IoU_ans: 55.54
+Noanswer Accuracy Rate: 76.20
+Hasanswer Accuracy Rate: 85.27
+ACC Rate: 80.73
+Health | PosOnly-mIoU: 39.02 | AUROC(comb/srel/smax/dust/cos): 0.8732/0.8970/0.8013/0.6744/0.6805 | m_dust(Pos/Neg): 0.913/0.932
+Epoch 28, Step 65464:
+Rank@1, IoU_ans=0.3: 62.23	Rank@1, IoU_ans=0.5: 54.73	Rank@1, IoU_ans=0.7: 48.42	mean IoU_ans: 56.03
+Noanswer Accuracy Rate: 77.55
+Hasanswer Accuracy Rate: 84.38
+ACC Rate: 80.97
+Health | PosOnly-mIoU: 38.91 | AUROC(comb/srel/smax/dust/cos): 0.8768/0.8968/0.8260/0.6722/0.7026 | m_dust(Pos/Neg): 0.922/0.939
+Epoch 29, Step 67802:
+Rank@1, IoU_ans=0.3: 62.29	Rank@1, IoU_ans=0.5: 54.81	Rank@1, IoU_ans=0.7: 48.45	mean IoU_ans: 56.10
+Noanswer Accuracy Rate: 77.98
+Hasanswer Accuracy Rate: 83.71
+ACC Rate: 80.84
+Health | PosOnly-mIoU: 38.88 | AUROC(comb/srel/smax/dust/cos): 0.8755/0.8957/0.8196/0.6776/0.6862 | m_dust(Pos/Neg): 0.919/0.936
+Epoch 30, Step 70140:
+Rank@1, IoU_ans=0.3: 63.72	Rank@1, IoU_ans=0.5: 56.04	Rank@1, IoU_ans=0.7: 49.57	mean IoU_ans: 57.22
+Noanswer Accuracy Rate: 79.04
+Hasanswer Accuracy Rate: 83.14
+ACC Rate: 81.09
+Health | PosOnly-mIoU: 40.54 | AUROC(comb/srel/smax/dust/cos): 0.8798/0.8992/0.8217/0.6877/0.6880 | m_dust(Pos/Neg): 0.915/0.934
+Epoch 31, Step 72478:
+Rank@1, IoU_ans=0.3: 61.37	Rank@1, IoU_ans=0.5: 53.47	Rank@1, IoU_ans=0.7: 46.74	mean IoU_ans: 54.65
+Noanswer Accuracy Rate: 72.18
+Hasanswer Accuracy Rate: 89.56
+ACC Rate: 80.87
+Health | PosOnly-mIoU: 40.04 | AUROC(comb/srel/smax/dust/cos): 0.8809/0.8991/0.8207/0.6889/0.6732 | m_dust(Pos/Neg): 0.914/0.933
+Epoch 32, Step 74816:
+Rank@1, IoU_ans=0.3: 62.20	Rank@1, IoU_ans=0.5: 54.08	Rank@1, IoU_ans=0.7: 47.32	mean IoU_ans: 55.44
+Noanswer Accuracy Rate: 74.25
+Hasanswer Accuracy Rate: 88.11
+ACC Rate: 81.18
+Health | PosOnly-mIoU: 39.99 | AUROC(comb/srel/smax/dust/cos): 0.8792/0.8996/0.8272/0.6952/0.6810 | m_dust(Pos/Neg): 0.917/0.937
+Epoch 33, Step 77154:
+Rank@1, IoU_ans=0.3: 62.79	Rank@1, IoU_ans=0.5: 54.98	Rank@1, IoU_ans=0.7: 48.19	mean IoU_ans: 56.13
+Noanswer Accuracy Rate: 75.61
+Hasanswer Accuracy Rate: 86.75
+ACC Rate: 81.18
+Health | PosOnly-mIoU: 40.51 | AUROC(comb/srel/smax/dust/cos): 0.8788/0.9000/0.8066/0.6666/0.6812 | m_dust(Pos/Neg): 0.918/0.935
+Epoch 34, Step 79492:
+Rank@1, IoU_ans=0.3: 62.62	Rank@1, IoU_ans=0.5: 54.82	Rank@1, IoU_ans=0.7: 48.32	mean IoU_ans: 56.19
+Noanswer Accuracy Rate: 77.13
+Hasanswer Accuracy Rate: 85.91
+ACC Rate: 81.52
+Health | PosOnly-mIoU: 39.53 | AUROC(comb/srel/smax/dust/cos): 0.8815/0.9006/0.8245/0.6880/0.6746 | m_dust(Pos/Neg): 0.915/0.935
+Epoch 35, Step 81830:
+Rank@1, IoU_ans=0.3: 63.33	Rank@1, IoU_ans=0.5: 55.78	Rank@1, IoU_ans=0.7: 49.52	mean IoU_ans: 57.03
+Noanswer Accuracy Rate: 79.27
+Hasanswer Accuracy Rate: 82.46
+ACC Rate: 80.86
+Health | PosOnly-mIoU: 40.06 | AUROC(comb/srel/smax/dust/cos): 0.8741/0.8984/0.7973/0.6919/0.6919 | m_dust(Pos/Neg): 0.912/0.933
+Epoch 36, Step 84168:
+Rank@1, IoU_ans=0.3: 63.01	Rank@1, IoU_ans=0.5: 55.85	Rank@1, IoU_ans=0.7: 49.17	mean IoU_ans: 56.58
+Noanswer Accuracy Rate: 77.51
+Hasanswer Accuracy Rate: 85.14
+ACC Rate: 81.33
+Health | PosOnly-mIoU: 39.58 | AUROC(comb/srel/smax/dust/cos): 0.8766/0.9008/0.8170/0.6875/0.6805 | m_dust(Pos/Neg): 0.912/0.932
+Epoch 37, Step 86506:
+Rank@1, IoU_ans=0.3: 62.07	Rank@1, IoU_ans=0.5: 54.36	Rank@1, IoU_ans=0.7: 48.15	mean IoU_ans: 55.96
+Noanswer Accuracy Rate: 76.82
+Hasanswer Accuracy Rate: 85.75
+ACC Rate: 81.29
+Health | PosOnly-mIoU: 39.35 | AUROC(comb/srel/smax/dust/cos): 0.8808/0.8983/0.8377/0.6984/0.7078 | m_dust(Pos/Neg): 0.912/0.934
+Epoch 38, Step 88844:
+Rank@1, IoU_ans=0.3: 61.33	Rank@1, IoU_ans=0.5: 53.64	Rank@1, IoU_ans=0.7: 46.96	mean IoU_ans: 54.74
+Noanswer Accuracy Rate: 72.68
+Hasanswer Accuracy Rate: 88.69
+ACC Rate: 80.68
+Health | PosOnly-mIoU: 39.89 | AUROC(comb/srel/smax/dust/cos): 0.8767/0.8991/0.8146/0.7049/0.6852 | m_dust(Pos/Neg): 0.909/0.931
+Epoch 39, Step 91182:
+Rank@1, IoU_ans=0.3: 61.81	Rank@1, IoU_ans=0.5: 54.29	Rank@1, IoU_ans=0.7: 47.82	mean IoU_ans: 55.48
+Noanswer Accuracy Rate: 74.85
+Hasanswer Accuracy Rate: 87.19
+ACC Rate: 81.02
+Health | PosOnly-mIoU: 39.72 | AUROC(comb/srel/smax/dust/cos): 0.8740/0.8981/0.8127/0.6898/0.6820 | m_dust(Pos/Neg): 0.914/0.934
+Epoch 40, Step 93520:
+Rank@1, IoU_ans=0.3: 63.08	Rank@1, IoU_ans=0.5: 55.56	Rank@1, IoU_ans=0.7: 48.79	mean IoU_ans: 56.58
+Noanswer Accuracy Rate: 76.58
+Hasanswer Accuracy Rate: 85.92
+ACC Rate: 81.25
+Health | PosOnly-mIoU: 40.77 | AUROC(comb/srel/smax/dust/cos): 0.8821/0.8999/0.8266/0.7036/0.6844 | m_dust(Pos/Neg): 0.909/0.933
+Epoch 41, Step 95858:
+Rank@1, IoU_ans=0.3: 62.14	Rank@1, IoU_ans=0.5: 54.63	Rank@1, IoU_ans=0.7: 47.86	mean IoU_ans: 55.61
+Noanswer Accuracy Rate: 74.59
+Hasanswer Accuracy Rate: 87.65
+ACC Rate: 81.12
+Health | PosOnly-mIoU: 40.04 | AUROC(comb/srel/smax/dust/cos): 0.8785/0.8999/0.8087/0.6741/0.6862 | m_dust(Pos/Neg): 0.920/0.937
+Epoch 42, Step 98196:
+Rank@1, IoU_ans=0.3: 62.31	Rank@1, IoU_ans=0.5: 55.01	Rank@1, IoU_ans=0.7: 48.49	mean IoU_ans: 55.95
+Noanswer Accuracy Rate: 76.27
+Hasanswer Accuracy Rate: 86.73
+ACC Rate: 81.50
+Health | PosOnly-mIoU: 39.50 | AUROC(comb/srel/smax/dust/cos): 0.8797/0.8999/0.8297/0.7053/0.6984 | m_dust(Pos/Neg): 0.913/0.935
+Epoch 43, Step 100534:
+Rank@1, IoU_ans=0.3: 62.60	Rank@1, IoU_ans=0.5: 55.25	Rank@1, IoU_ans=0.7: 48.59	mean IoU_ans: 56.20
+Noanswer Accuracy Rate: 76.20
+Hasanswer Accuracy Rate: 86.20
+ACC Rate: 81.20
+Health | PosOnly-mIoU: 40.16 | AUROC(comb/srel/smax/dust/cos): 0.8811/0.9004/0.8240/0.6998/0.6952 | m_dust(Pos/Neg): 0.912/0.933
+Epoch 44, Step 102872:
+Rank@1, IoU_ans=0.3: 63.54	Rank@1, IoU_ans=0.5: 56.37	Rank@1, IoU_ans=0.7: 49.95	mean IoU_ans: 57.23
+Noanswer Accuracy Rate: 79.17
+Hasanswer Accuracy Rate: 83.39
+ACC Rate: 81.28
+Health | PosOnly-mIoU: 40.39 | AUROC(comb/srel/smax/dust/cos): 0.8783/0.8994/0.8101/0.6934/0.6904 | m_dust(Pos/Neg): 0.909/0.930
+Epoch 45, Step 105210:
+Rank@1, IoU_ans=0.3: 62.53	Rank@1, IoU_ans=0.5: 54.78	Rank@1, IoU_ans=0.7: 48.09	mean IoU_ans: 55.85
+Noanswer Accuracy Rate: 74.40
+Hasanswer Accuracy Rate: 87.71
+ACC Rate: 81.06
+Health | PosOnly-mIoU: 40.81 | AUROC(comb/srel/smax/dust/cos): 0.8757/0.9003/0.8026/0.7024/0.6936 | m_dust(Pos/Neg): 0.912/0.933
+Epoch 46, Step 107548:
+Rank@1, IoU_ans=0.3: 63.80	Rank@1, IoU_ans=0.5: 56.56	Rank@1, IoU_ans=0.7: 50.27	mean IoU_ans: 57.58
+Noanswer Accuracy Rate: 80.51
+Hasanswer Accuracy Rate: 82.52
+ACC Rate: 81.51
+Health | PosOnly-mIoU: 39.97 | AUROC(comb/srel/smax/dust/cos): 0.8824/0.9014/0.8296/0.7059/0.7061 | m_dust(Pos/Neg): 0.910/0.933
+Epoch 47, Step 109886:
+Rank@1, IoU_ans=0.3: 63.19	Rank@1, IoU_ans=0.5: 55.55	Rank@1, IoU_ans=0.7: 48.94	mean IoU_ans: 56.64
+Noanswer Accuracy Rate: 77.36
+Hasanswer Accuracy Rate: 85.45
+ACC Rate: 81.40
+Health | PosOnly-mIoU: 40.16 | AUROC(comb/srel/smax/dust/cos): 0.8788/0.9008/0.8166/0.7053/0.6977 | m_dust(Pos/Neg): 0.910/0.932
+Epoch 48, Step 112224:
+Rank@1, IoU_ans=0.3: 64.55	Rank@1, IoU_ans=0.5: 57.09	Rank@1, IoU_ans=0.7: 50.17	mean IoU_ans: 57.80
+Noanswer Accuracy Rate: 79.00
+Hasanswer Accuracy Rate: 84.24
+ACC Rate: 81.62
+Health | PosOnly-mIoU: 41.30 | AUROC(comb/srel/smax/dust/cos): 0.8819/0.9013/0.8279/0.6945/0.7059 | m_dust(Pos/Neg): 0.920/0.938
+Epoch 49, Step 114562:
+Rank@1, IoU_ans=0.3: 62.76	Rank@1, IoU_ans=0.5: 55.42	Rank@1, IoU_ans=0.7: 49.13	mean IoU_ans: 56.49
+Noanswer Accuracy Rate: 78.46
+Hasanswer Accuracy Rate: 83.44
+ACC Rate: 80.95
+Health | PosOnly-mIoU: 39.50 | AUROC(comb/srel/smax/dust/cos): 0.8748/0.8985/0.8092/0.7039/0.6928 | m_dust(Pos/Neg): 0.908/0.931
+Epoch 50, Step 116900:
+Rank@1, IoU_ans=0.3: 63.20	Rank@1, IoU_ans=0.5: 55.92	Rank@1, IoU_ans=0.7: 49.55	mean IoU_ans: 56.99
+Noanswer Accuracy Rate: 79.30
+Hasanswer Accuracy Rate: 82.90
+ACC Rate: 81.10
+Health | PosOnly-mIoU: 39.43 | AUROC(comb/srel/smax/dust/cos): 0.8790/0.9001/0.8306/0.7140/0.7100 | m_dust(Pos/Neg): 0.905/0.930
+Epoch 51, Step 119238:
+Rank@1, IoU_ans=0.3: 63.89	Rank@1, IoU_ans=0.5: 56.42	Rank@1, IoU_ans=0.7: 49.74	mean IoU_ans: 57.41
+Noanswer Accuracy Rate: 79.25
+Hasanswer Accuracy Rate: 83.52
+ACC Rate: 81.39
+Health | PosOnly-mIoU: 40.71 | AUROC(comb/srel/smax/dust/cos): 0.8819/0.9005/0.8302/0.6964/0.6919 | m_dust(Pos/Neg): 0.914/0.935
+Epoch 52, Step 121576:
+Rank@1, IoU_ans=0.3: 64.53	Rank@1, IoU_ans=0.5: 57.05	Rank@1, IoU_ans=0.7: 50.38	mean IoU_ans: 57.94
+Noanswer Accuracy Rate: 79.74
+Hasanswer Accuracy Rate: 83.84
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 41.26 | AUROC(comb/srel/smax/dust/cos): 0.8846/0.9014/0.8325/0.7160/0.7119 | m_dust(Pos/Neg): 0.905/0.930
+Epoch 53, Step 123914:
+Rank@1, IoU_ans=0.3: 63.95	Rank@1, IoU_ans=0.5: 56.74	Rank@1, IoU_ans=0.7: 50.66	mean IoU_ans: 57.76
+Noanswer Accuracy Rate: 81.15
+Hasanswer Accuracy Rate: 82.19
+ACC Rate: 81.67
+Health | PosOnly-mIoU: 39.69 | AUROC(comb/srel/smax/dust/cos): 0.8833/0.9004/0.8339/0.7105/0.7234 | m_dust(Pos/Neg): 0.917/0.937
+Epoch 54, Step 126252:
+Rank@1, IoU_ans=0.3: 64.11	Rank@1, IoU_ans=0.5: 56.88	Rank@1, IoU_ans=0.7: 50.49	mean IoU_ans: 57.82
+Noanswer Accuracy Rate: 80.29
+Hasanswer Accuracy Rate: 82.35
+ACC Rate: 81.32
+Health | PosOnly-mIoU: 40.67 | AUROC(comb/srel/smax/dust/cos): 0.8797/0.9007/0.8234/0.7217/0.7138 | m_dust(Pos/Neg): 0.904/0.929
+Epoch 55, Step 128590:
+Rank@1, IoU_ans=0.3: 64.01	Rank@1, IoU_ans=0.5: 56.65	Rank@1, IoU_ans=0.7: 50.03	mean IoU_ans: 57.49
+Noanswer Accuracy Rate: 78.61
+Hasanswer Accuracy Rate: 84.61
+ACC Rate: 81.61
+Health | PosOnly-mIoU: 41.10 | AUROC(comb/srel/smax/dust/cos): 0.8798/0.9018/0.8236/0.7258/0.7215 | m_dust(Pos/Neg): 0.909/0.934
+Epoch 56, Step 130928:
+Rank@1, IoU_ans=0.3: 63.69	Rank@1, IoU_ans=0.5: 56.56	Rank@1, IoU_ans=0.7: 49.82	mean IoU_ans: 57.24
+Noanswer Accuracy Rate: 78.14
+Hasanswer Accuracy Rate: 85.34
+ACC Rate: 81.74
+Health | PosOnly-mIoU: 40.63 | AUROC(comb/srel/smax/dust/cos): 0.8811/0.9011/0.8181/0.7148/0.6941 | m_dust(Pos/Neg): 0.913/0.935
+Epoch 57, Step 133266:
+Rank@1, IoU_ans=0.3: 62.73	Rank@1, IoU_ans=0.5: 55.28	Rank@1, IoU_ans=0.7: 48.90	mean IoU_ans: 56.45
+Noanswer Accuracy Rate: 77.10
+Hasanswer Accuracy Rate: 85.67
+ACC Rate: 81.39
+Health | PosOnly-mIoU: 40.06 | AUROC(comb/srel/smax/dust/cos): 0.8808/0.9011/0.8238/0.7135/0.7087 | m_dust(Pos/Neg): 0.903/0.928
+Epoch 58, Step 135604:
+Rank@1, IoU_ans=0.3: 62.78	Rank@1, IoU_ans=0.5: 55.67	Rank@1, IoU_ans=0.7: 49.32	mean IoU_ans: 56.57
+Noanswer Accuracy Rate: 78.29
+Hasanswer Accuracy Rate: 85.12
+ACC Rate: 81.70
+Health | PosOnly-mIoU: 39.21 | AUROC(comb/srel/smax/dust/cos): 0.8818/0.9013/0.8337/0.7246/0.7188 | m_dust(Pos/Neg): 0.902/0.929
+Epoch 59, Step 137942:
+Rank@1, IoU_ans=0.3: 63.96	Rank@1, IoU_ans=0.5: 56.71	Rank@1, IoU_ans=0.7: 50.03	mean IoU_ans: 57.55
+Noanswer Accuracy Rate: 79.25
+Hasanswer Accuracy Rate: 83.91
+ACC Rate: 81.58
+Health | PosOnly-mIoU: 40.91 | AUROC(comb/srel/smax/dust/cos): 0.8838/0.9010/0.8393/0.7234/0.7131 | m_dust(Pos/Neg): 0.908/0.933
+Epoch 60, Step 140280:
+Rank@1, IoU_ans=0.3: 63.74	Rank@1, IoU_ans=0.5: 56.38	Rank@1, IoU_ans=0.7: 49.76	mean IoU_ans: 57.24
+Noanswer Accuracy Rate: 78.10
+Hasanswer Accuracy Rate: 85.67
+ACC Rate: 81.89
+Health | PosOnly-mIoU: 40.87 | AUROC(comb/srel/smax/dust/cos): 0.8848/0.9013/0.8319/0.7081/0.7015 | m_dust(Pos/Neg): 0.911/0.934
+Epoch 61, Step 142618:
+Rank@1, IoU_ans=0.3: 64.01	Rank@1, IoU_ans=0.5: 56.98	Rank@1, IoU_ans=0.7: 50.33	mean IoU_ans: 57.52
+Noanswer Accuracy Rate: 79.51
+Hasanswer Accuracy Rate: 84.00
+ACC Rate: 81.76
+Health | PosOnly-mIoU: 40.25 | AUROC(comb/srel/smax/dust/cos): 0.8822/0.9033/0.8256/0.7181/0.6960 | m_dust(Pos/Neg): 0.909/0.933
+Epoch 62, Step 144956:
+Rank@1, IoU_ans=0.3: 62.92	Rank@1, IoU_ans=0.5: 55.20	Rank@1, IoU_ans=0.7: 48.62	mean IoU_ans: 56.55
+Noanswer Accuracy Rate: 77.32
+Hasanswer Accuracy Rate: 86.18
+ACC Rate: 81.75
+Health | PosOnly-mIoU: 39.91 | AUROC(comb/srel/smax/dust/cos): 0.8826/0.9021/0.8359/0.7195/0.7275 | m_dust(Pos/Neg): 0.912/0.935
+Epoch 63, Step 147294:
+Rank@1, IoU_ans=0.3: 63.90	Rank@1, IoU_ans=0.5: 56.99	Rank@1, IoU_ans=0.7: 50.56	mean IoU_ans: 57.62
+Noanswer Accuracy Rate: 79.59
+Hasanswer Accuracy Rate: 83.56
+ACC Rate: 81.58
+Health | PosOnly-mIoU: 40.82 | AUROC(comb/srel/smax/dust/cos): 0.8784/0.9010/0.8152/0.7259/0.7223 | m_dust(Pos/Neg): 0.909/0.933
+Epoch 64, Step 149632:
+Rank@1, IoU_ans=0.3: 64.36	Rank@1, IoU_ans=0.5: 57.56	Rank@1, IoU_ans=0.7: 51.13	mean IoU_ans: 58.19
+Noanswer Accuracy Rate: 82.10
+Hasanswer Accuracy Rate: 80.50
+ACC Rate: 81.30
+Health | PosOnly-mIoU: 40.29 | AUROC(comb/srel/smax/dust/cos): 0.8792/0.9012/0.8203/0.7254/0.7179 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 65, Step 151970:
+Rank@1, IoU_ans=0.3: 64.59	Rank@1, IoU_ans=0.5: 57.18	Rank@1, IoU_ans=0.7: 50.45	mean IoU_ans: 57.88
+Noanswer Accuracy Rate: 79.45
+Hasanswer Accuracy Rate: 83.99
+ACC Rate: 81.72
+Health | PosOnly-mIoU: 41.21 | AUROC(comb/srel/smax/dust/cos): 0.8824/0.9038/0.8292/0.7225/0.7133 | m_dust(Pos/Neg): 0.895/0.925
+Epoch 66, Step 154308:
+Rank@1, IoU_ans=0.3: 64.42	Rank@1, IoU_ans=0.5: 56.89	Rank@1, IoU_ans=0.7: 50.33	mean IoU_ans: 57.72
+Noanswer Accuracy Rate: 79.59
+Hasanswer Accuracy Rate: 83.83
+ACC Rate: 81.71
+Health | PosOnly-mIoU: 41.00 | AUROC(comb/srel/smax/dust/cos): 0.8821/0.9032/0.8252/0.7223/0.7158 | m_dust(Pos/Neg): 0.908/0.932
+Epoch 67, Step 156646:
+Rank@1, IoU_ans=0.3: 64.25	Rank@1, IoU_ans=0.5: 56.92	Rank@1, IoU_ans=0.7: 50.40	mean IoU_ans: 57.73
+Noanswer Accuracy Rate: 79.51
+Hasanswer Accuracy Rate: 83.88
+ACC Rate: 81.70
+Health | PosOnly-mIoU: 40.91 | AUROC(comb/srel/smax/dust/cos): 0.8820/0.9022/0.8243/0.7375/0.7122 | m_dust(Pos/Neg): 0.899/0.928
+Epoch 68, Step 158984:
+Rank@1, IoU_ans=0.3: 64.53	Rank@1, IoU_ans=0.5: 57.53	Rank@1, IoU_ans=0.7: 51.13	mean IoU_ans: 58.17
+Noanswer Accuracy Rate: 81.11
+Hasanswer Accuracy Rate: 82.34
+ACC Rate: 81.72
+Health | PosOnly-mIoU: 40.70 | AUROC(comb/srel/smax/dust/cos): 0.8841/0.9027/0.8308/0.7346/0.7241 | m_dust(Pos/Neg): 0.910/0.935
+Epoch 69, Step 161322:
+Rank@1, IoU_ans=0.3: 63.88	Rank@1, IoU_ans=0.5: 57.07	Rank@1, IoU_ans=0.7: 50.34	mean IoU_ans: 57.51
+Noanswer Accuracy Rate: 79.00
+Hasanswer Accuracy Rate: 84.44
+ACC Rate: 81.72
+Health | PosOnly-mIoU: 40.30 | AUROC(comb/srel/smax/dust/cos): 0.8803/0.9023/0.8190/0.7250/0.7163 | m_dust(Pos/Neg): 0.905/0.931
+Epoch 70, Step 163660:
+Rank@1, IoU_ans=0.3: 64.13	Rank@1, IoU_ans=0.5: 56.97	Rank@1, IoU_ans=0.7: 50.24	mean IoU_ans: 57.69
+Noanswer Accuracy Rate: 79.31
+Hasanswer Accuracy Rate: 84.27
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 40.86 | AUROC(comb/srel/smax/dust/cos): 0.8837/0.9024/0.8273/0.7329/0.7287 | m_dust(Pos/Neg): 0.896/0.925
+Epoch 71, Step 165998:
+Rank@1, IoU_ans=0.3: 63.96	Rank@1, IoU_ans=0.5: 56.68	Rank@1, IoU_ans=0.7: 49.90	mean IoU_ans: 57.50
+Noanswer Accuracy Rate: 79.02
+Hasanswer Accuracy Rate: 85.01
+ACC Rate: 82.02
+Health | PosOnly-mIoU: 40.12 | AUROC(comb/srel/smax/dust/cos): 0.8842/0.9039/0.8326/0.7308/0.7088 | m_dust(Pos/Neg): 0.904/0.931
+Epoch 72, Step 168336:
+Rank@1, IoU_ans=0.3: 63.81	Rank@1, IoU_ans=0.5: 56.81	Rank@1, IoU_ans=0.7: 50.16	mean IoU_ans: 57.44
+Noanswer Accuracy Rate: 79.38
+Hasanswer Accuracy Rate: 83.68
+ACC Rate: 81.53
+Health | PosOnly-mIoU: 40.18 | AUROC(comb/srel/smax/dust/cos): 0.8807/0.9022/0.8266/0.7219/0.7123 | m_dust(Pos/Neg): 0.906/0.931
+Epoch 73, Step 170674:
+Rank@1, IoU_ans=0.3: 63.81	Rank@1, IoU_ans=0.5: 56.89	Rank@1, IoU_ans=0.7: 50.29	mean IoU_ans: 57.51
+Noanswer Accuracy Rate: 79.44
+Hasanswer Accuracy Rate: 84.02
+ACC Rate: 81.73
+Health | PosOnly-mIoU: 40.48 | AUROC(comb/srel/smax/dust/cos): 0.8805/0.9010/0.8278/0.7330/0.7235 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 74, Step 173012:
+Rank@1, IoU_ans=0.3: 63.62	Rank@1, IoU_ans=0.5: 56.20	Rank@1, IoU_ans=0.7: 49.61	mean IoU_ans: 57.17
+Noanswer Accuracy Rate: 78.63
+Hasanswer Accuracy Rate: 84.59
+ACC Rate: 81.61
+Health | PosOnly-mIoU: 40.33 | AUROC(comb/srel/smax/dust/cos): 0.8806/0.9019/0.8298/0.7243/0.7167 | m_dust(Pos/Neg): 0.914/0.937
+Epoch 75, Step 175350:
+Rank@1, IoU_ans=0.3: 64.71	Rank@1, IoU_ans=0.5: 57.52	Rank@1, IoU_ans=0.7: 50.84	mean IoU_ans: 58.33
+Noanswer Accuracy Rate: 80.94
+Hasanswer Accuracy Rate: 82.63
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 41.04 | AUROC(comb/srel/smax/dust/cos): 0.8816/0.9023/0.8285/0.7307/0.7119 | m_dust(Pos/Neg): 0.904/0.931
+Epoch 76, Step 177688:
+Rank@1, IoU_ans=0.3: 63.85	Rank@1, IoU_ans=0.5: 56.44	Rank@1, IoU_ans=0.7: 49.69	mean IoU_ans: 57.31
+Noanswer Accuracy Rate: 78.01
+Hasanswer Accuracy Rate: 85.99
+ACC Rate: 82.00
+Health | PosOnly-mIoU: 40.79 | AUROC(comb/srel/smax/dust/cos): 0.8862/0.9044/0.8343/0.7365/0.7248 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 77, Step 180026:
+Rank@1, IoU_ans=0.3: 64.87	Rank@1, IoU_ans=0.5: 57.55	Rank@1, IoU_ans=0.7: 50.77	mean IoU_ans: 58.25
+Noanswer Accuracy Rate: 80.71
+Hasanswer Accuracy Rate: 83.04
+ACC Rate: 81.88
+Health | PosOnly-mIoU: 41.06 | AUROC(comb/srel/smax/dust/cos): 0.8852/0.9031/0.8403/0.7388/0.7266 | m_dust(Pos/Neg): 0.903/0.930
+Epoch 78, Step 182364:
+Rank@1, IoU_ans=0.3: 64.58	Rank@1, IoU_ans=0.5: 57.71	Rank@1, IoU_ans=0.7: 51.57	mean IoU_ans: 58.48
+Noanswer Accuracy Rate: 83.08
+Hasanswer Accuracy Rate: 80.48
+ACC Rate: 81.78
+Health | PosOnly-mIoU: 39.84 | AUROC(comb/srel/smax/dust/cos): 0.8843/0.9021/0.8371/0.7428/0.7282 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 79, Step 184702:
+Rank@1, IoU_ans=0.3: 65.04	Rank@1, IoU_ans=0.5: 57.85	Rank@1, IoU_ans=0.7: 51.03	mean IoU_ans: 58.37
+Noanswer Accuracy Rate: 80.01
+Hasanswer Accuracy Rate: 84.02
+ACC Rate: 82.01
+Health | PosOnly-mIoU: 41.50 | AUROC(comb/srel/smax/dust/cos): 0.8827/0.9035/0.8289/0.7354/0.7326 | m_dust(Pos/Neg): 0.905/0.931
+Epoch 80, Step 187040:
+Rank@1, IoU_ans=0.3: 64.53	Rank@1, IoU_ans=0.5: 57.55	Rank@1, IoU_ans=0.7: 50.80	mean IoU_ans: 57.99
+Noanswer Accuracy Rate: 80.07
+Hasanswer Accuracy Rate: 83.16
+ACC Rate: 81.62
+Health | PosOnly-mIoU: 40.52 | AUROC(comb/srel/smax/dust/cos): 0.8772/0.9019/0.8144/0.7265/0.7068 | m_dust(Pos/Neg): 0.898/0.926
+Epoch 81, Step 189378:
+Rank@1, IoU_ans=0.3: 63.91	Rank@1, IoU_ans=0.5: 56.54	Rank@1, IoU_ans=0.7: 49.67	mean IoU_ans: 57.27
+Noanswer Accuracy Rate: 77.84
+Hasanswer Accuracy Rate: 85.76
+ACC Rate: 81.80
+Health | PosOnly-mIoU: 41.07 | AUROC(comb/srel/smax/dust/cos): 0.8866/0.9043/0.8363/0.7320/0.7228 | m_dust(Pos/Neg): 0.903/0.931
+Epoch 82, Step 191716:
+Rank@1, IoU_ans=0.3: 64.50	Rank@1, IoU_ans=0.5: 57.51	Rank@1, IoU_ans=0.7: 50.95	mean IoU_ans: 58.17
+Noanswer Accuracy Rate: 80.75
+Hasanswer Accuracy Rate: 82.34
+ACC Rate: 81.55
+Health | PosOnly-mIoU: 41.12 | AUROC(comb/srel/smax/dust/cos): 0.8830/0.9023/0.8314/0.7367/0.7189 | m_dust(Pos/Neg): 0.896/0.925
+Epoch 83, Step 194054:
+Rank@1, IoU_ans=0.3: 63.79	Rank@1, IoU_ans=0.5: 56.44	Rank@1, IoU_ans=0.7: 49.85	mean IoU_ans: 57.27
+Noanswer Accuracy Rate: 78.38
+Hasanswer Accuracy Rate: 84.95
+ACC Rate: 81.67
+Health | PosOnly-mIoU: 40.45 | AUROC(comb/srel/smax/dust/cos): 0.8808/0.9033/0.8252/0.7436/0.7178 | m_dust(Pos/Neg): 0.897/0.927
+Epoch 84, Step 196392:
+Rank@1, IoU_ans=0.3: 64.66	Rank@1, IoU_ans=0.5: 57.71	Rank@1, IoU_ans=0.7: 51.09	mean IoU_ans: 58.25
+Noanswer Accuracy Rate: 80.99
+Hasanswer Accuracy Rate: 82.79
+ACC Rate: 81.89
+Health | PosOnly-mIoU: 40.83 | AUROC(comb/srel/smax/dust/cos): 0.8836/0.9031/0.8296/0.7350/0.7062 | m_dust(Pos/Neg): 0.897/0.926
+Epoch 85, Step 198730:
+Rank@1, IoU_ans=0.3: 64.40	Rank@1, IoU_ans=0.5: 57.51	Rank@1, IoU_ans=0.7: 51.22	mean IoU_ans: 58.29
+Noanswer Accuracy Rate: 82.22
+Hasanswer Accuracy Rate: 81.36
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 40.06 | AUROC(comb/srel/smax/dust/cos): 0.8840/0.9020/0.8343/0.7412/0.7192 | m_dust(Pos/Neg): 0.899/0.929
+Epoch 86, Step 201068:
+Rank@1, IoU_ans=0.3: 64.39	Rank@1, IoU_ans=0.5: 57.18	Rank@1, IoU_ans=0.7: 50.48	mean IoU_ans: 57.91
+Noanswer Accuracy Rate: 79.67
+Hasanswer Accuracy Rate: 84.40
+ACC Rate: 82.04
+Health | PosOnly-mIoU: 40.92 | AUROC(comb/srel/smax/dust/cos): 0.8828/0.9050/0.8253/0.7373/0.7131 | m_dust(Pos/Neg): 0.900/0.929
+Epoch 87, Step 203406:
+Rank@1, IoU_ans=0.3: 64.54	Rank@1, IoU_ans=0.5: 57.68	Rank@1, IoU_ans=0.7: 51.05	mean IoU_ans: 58.11
+Noanswer Accuracy Rate: 81.38
+Hasanswer Accuracy Rate: 81.57
+ACC Rate: 81.47
+Health | PosOnly-mIoU: 40.07 | AUROC(comb/srel/smax/dust/cos): 0.8788/0.9026/0.8201/0.7394/0.7038 | m_dust(Pos/Neg): 0.902/0.929
+Epoch 88, Step 205744:
+Rank@1, IoU_ans=0.3: 64.44	Rank@1, IoU_ans=0.5: 57.68	Rank@1, IoU_ans=0.7: 51.10	mean IoU_ans: 58.19
+Noanswer Accuracy Rate: 81.59
+Hasanswer Accuracy Rate: 81.58
+ACC Rate: 81.58
+Health | PosOnly-mIoU: 40.31 | AUROC(comb/srel/smax/dust/cos): 0.8798/0.9008/0.8297/0.7401/0.7224 | m_dust(Pos/Neg): 0.906/0.932
+Epoch 89, Step 208082:
+Rank@1, IoU_ans=0.3: 64.97	Rank@1, IoU_ans=0.5: 58.02	Rank@1, IoU_ans=0.7: 51.32	mean IoU_ans: 58.53
+Noanswer Accuracy Rate: 81.26
+Hasanswer Accuracy Rate: 82.74
+ACC Rate: 82.00
+Health | PosOnly-mIoU: 40.78 | AUROC(comb/srel/smax/dust/cos): 0.8835/0.9043/0.8286/0.7447/0.7190 | m_dust(Pos/Neg): 0.897/0.927
+Epoch 90, Step 210420:
+Rank@1, IoU_ans=0.3: 64.84	Rank@1, IoU_ans=0.5: 57.60	Rank@1, IoU_ans=0.7: 51.13	mean IoU_ans: 58.38
+Noanswer Accuracy Rate: 81.37
+Hasanswer Accuracy Rate: 81.71
+ACC Rate: 81.54
+Health | PosOnly-mIoU: 40.95 | AUROC(comb/srel/smax/dust/cos): 0.8804/0.9025/0.8261/0.7454/0.7215 | m_dust(Pos/Neg): 0.893/0.925
+Epoch 91, Step 212758:
+Rank@1, IoU_ans=0.3: 64.06	Rank@1, IoU_ans=0.5: 57.19	Rank@1, IoU_ans=0.7: 50.77	mean IoU_ans: 57.79
+Noanswer Accuracy Rate: 80.79
+Hasanswer Accuracy Rate: 82.99
+ACC Rate: 81.89
+Health | PosOnly-mIoU: 39.65 | AUROC(comb/srel/smax/dust/cos): 0.8835/0.9032/0.8376/0.7447/0.7274 | m_dust(Pos/Neg): 0.895/0.926
+Epoch 92, Step 215096:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 51.67	mean IoU_ans: 58.87
+Noanswer Accuracy Rate: 81.85
+Hasanswer Accuracy Rate: 82.08
+ACC Rate: 81.96
+Health | PosOnly-mIoU: 41.25 | AUROC(comb/srel/smax/dust/cos): 0.8837/0.9029/0.8364/0.7491/0.7167 | m_dust(Pos/Neg): 0.902/0.931
+Epoch 93, Step 217434:
+Rank@1, IoU_ans=0.3: 64.13	Rank@1, IoU_ans=0.5: 57.04	Rank@1, IoU_ans=0.7: 50.46	mean IoU_ans: 57.79
+Noanswer Accuracy Rate: 80.57
+Hasanswer Accuracy Rate: 83.43
+ACC Rate: 82.00
+Health | PosOnly-mIoU: 39.92 | AUROC(comb/srel/smax/dust/cos): 0.8869/0.9036/0.8437/0.7431/0.7332 | m_dust(Pos/Neg): 0.902/0.931
+Epoch 94, Step 219772:
+Rank@1, IoU_ans=0.3: 64.56	Rank@1, IoU_ans=0.5: 57.62	Rank@1, IoU_ans=0.7: 50.90	mean IoU_ans: 58.05
+Noanswer Accuracy Rate: 80.53
+Hasanswer Accuracy Rate: 83.31
+ACC Rate: 81.92
+Health | PosOnly-mIoU: 40.52 | AUROC(comb/srel/smax/dust/cos): 0.8829/0.9033/0.8285/0.7353/0.7198 | m_dust(Pos/Neg): 0.904/0.931
+Epoch 95, Step 222110:
+Rank@1, IoU_ans=0.3: 64.61	Rank@1, IoU_ans=0.5: 57.30	Rank@1, IoU_ans=0.7: 50.53	mean IoU_ans: 57.95
+Noanswer Accuracy Rate: 79.71
+Hasanswer Accuracy Rate: 84.42
+ACC Rate: 82.07
+Health | PosOnly-mIoU: 40.74 | AUROC(comb/srel/smax/dust/cos): 0.8848/0.9048/0.8357/0.7348/0.7159 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 96, Step 224448:
+Rank@1, IoU_ans=0.3: 64.67	Rank@1, IoU_ans=0.5: 57.41	Rank@1, IoU_ans=0.7: 50.75	mean IoU_ans: 58.13
+Noanswer Accuracy Rate: 80.38
+Hasanswer Accuracy Rate: 83.82
+ACC Rate: 82.10
+Health | PosOnly-mIoU: 40.84 | AUROC(comb/srel/smax/dust/cos): 0.8871/0.9050/0.8420/0.7420/0.7260 | m_dust(Pos/Neg): 0.902/0.931
+Epoch 97, Step 226786:
+Rank@1, IoU_ans=0.3: 65.11	Rank@1, IoU_ans=0.5: 58.26	Rank@1, IoU_ans=0.7: 51.75	mean IoU_ans: 58.74
+Noanswer Accuracy Rate: 82.56
+Hasanswer Accuracy Rate: 81.03
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 40.81 | AUROC(comb/srel/smax/dust/cos): 0.8831/0.9025/0.8328/0.7414/0.7247 | m_dust(Pos/Neg): 0.897/0.927
+Epoch 98, Step 229124:
+Rank@1, IoU_ans=0.3: 64.89	Rank@1, IoU_ans=0.5: 58.06	Rank@1, IoU_ans=0.7: 51.41	mean IoU_ans: 58.44
+Noanswer Accuracy Rate: 81.70
+Hasanswer Accuracy Rate: 82.13
+ACC Rate: 81.92
+Health | PosOnly-mIoU: 40.72 | AUROC(comb/srel/smax/dust/cos): 0.8844/0.9036/0.8325/0.7430/0.7319 | m_dust(Pos/Neg): 0.899/0.929
+Epoch 99, Step 231462:
+Rank@1, IoU_ans=0.3: 64.95	Rank@1, IoU_ans=0.5: 58.01	Rank@1, IoU_ans=0.7: 51.13	mean IoU_ans: 58.41
+Noanswer Accuracy Rate: 81.29
+Hasanswer Accuracy Rate: 82.41
+ACC Rate: 81.85
+Health | PosOnly-mIoU: 40.66 | AUROC(comb/srel/smax/dust/cos): 0.8845/0.9038/0.8353/0.7406/0.7347 | m_dust(Pos/Neg): 0.900/0.930
+Epoch 100, Step 233800:
+Rank@1, IoU_ans=0.3: 64.45	Rank@1, IoU_ans=0.5: 57.68	Rank@1, IoU_ans=0.7: 51.27	mean IoU_ans: 58.26
+Noanswer Accuracy Rate: 82.02
+Hasanswer Accuracy Rate: 81.58
+ACC Rate: 81.80
+Health | PosOnly-mIoU: 39.90 | AUROC(comb/srel/smax/dust/cos): 0.8854/0.9034/0.8367/0.7442/0.7259 | m_dust(Pos/Neg): 0.900/0.930
+Epoch 101, Step 236138:
+Rank@1, IoU_ans=0.3: 64.54	Rank@1, IoU_ans=0.5: 57.50	Rank@1, IoU_ans=0.7: 50.85	mean IoU_ans: 58.00
+Noanswer Accuracy Rate: 80.54
+Hasanswer Accuracy Rate: 83.56
+ACC Rate: 82.05
+Health | PosOnly-mIoU: 40.35 | AUROC(comb/srel/smax/dust/cos): 0.8829/0.9055/0.8232/0.7388/0.7082 | m_dust(Pos/Neg): 0.900/0.929
+Epoch 102, Step 238476:
+Rank@1, IoU_ans=0.3: 65.48	Rank@1, IoU_ans=0.5: 58.53	Rank@1, IoU_ans=0.7: 51.84	mean IoU_ans: 59.04
+Noanswer Accuracy Rate: 83.04
+Hasanswer Accuracy Rate: 81.30
+ACC Rate: 82.17
+Health | PosOnly-mIoU: 40.89 | AUROC(comb/srel/smax/dust/cos): 0.8868/0.9044/0.8428/0.7502/0.7325 | m_dust(Pos/Neg): 0.896/0.928
+Epoch 103, Step 240814:
+Rank@1, IoU_ans=0.3: 65.03	Rank@1, IoU_ans=0.5: 58.29	Rank@1, IoU_ans=0.7: 51.76	mean IoU_ans: 58.72
+Noanswer Accuracy Rate: 82.55
+Hasanswer Accuracy Rate: 81.05
+ACC Rate: 81.80
+Health | PosOnly-mIoU: 40.74 | AUROC(comb/srel/smax/dust/cos): 0.8838/0.9025/0.8349/0.7377/0.7224 | m_dust(Pos/Neg): 0.901/0.929
+Epoch 104, Step 243152:
+Rank@1, IoU_ans=0.3: 65.21	Rank@1, IoU_ans=0.5: 58.49	Rank@1, IoU_ans=0.7: 51.99	mean IoU_ans: 58.94
+Noanswer Accuracy Rate: 83.51
+Hasanswer Accuracy Rate: 80.58
+ACC Rate: 82.05
+Health | PosOnly-mIoU: 40.28 | AUROC(comb/srel/smax/dust/cos): 0.8857/0.9036/0.8396/0.7367/0.7320 | m_dust(Pos/Neg): 0.904/0.931
+Epoch 105, Step 245490:
+Rank@1, IoU_ans=0.3: 64.50	Rank@1, IoU_ans=0.5: 57.70	Rank@1, IoU_ans=0.7: 51.10	mean IoU_ans: 58.11
+Noanswer Accuracy Rate: 81.64
+Hasanswer Accuracy Rate: 82.51
+ACC Rate: 82.07
+Health | PosOnly-mIoU: 39.47 | AUROC(comb/srel/smax/dust/cos): 0.8839/0.9040/0.8370/0.7465/0.7261 | m_dust(Pos/Neg): 0.896/0.928
+Epoch 106, Step 247828:
+Rank@1, IoU_ans=0.3: 65.33	Rank@1, IoU_ans=0.5: 58.57	Rank@1, IoU_ans=0.7: 52.20	mean IoU_ans: 59.03
+Noanswer Accuracy Rate: 83.88
+Hasanswer Accuracy Rate: 79.83
+ACC Rate: 81.86
+Health | PosOnly-mIoU: 40.31 | AUROC(comb/srel/smax/dust/cos): 0.8847/0.9028/0.8345/0.7430/0.7308 | m_dust(Pos/Neg): 0.896/0.927
+Epoch 107, Step 250166:
+Rank@1, IoU_ans=0.3: 65.11	Rank@1, IoU_ans=0.5: 57.99	Rank@1, IoU_ans=0.7: 51.32	mean IoU_ans: 58.55
+Noanswer Accuracy Rate: 81.54
+Hasanswer Accuracy Rate: 83.03
+ACC Rate: 82.29
+Health | PosOnly-mIoU: 40.37 | AUROC(comb/srel/smax/dust/cos): 0.8865/0.9061/0.8393/0.7476/0.7273 | m_dust(Pos/Neg): 0.899/0.929
+Epoch 108, Step 252504:
+Rank@1, IoU_ans=0.3: 64.63	Rank@1, IoU_ans=0.5: 58.11	Rank@1, IoU_ans=0.7: 51.65	mean IoU_ans: 58.47
+Noanswer Accuracy Rate: 82.80
+Hasanswer Accuracy Rate: 80.90
+ACC Rate: 81.85
+Health | PosOnly-mIoU: 39.51 | AUROC(comb/srel/smax/dust/cos): 0.8845/0.9022/0.8388/0.7543/0.7347 | m_dust(Pos/Neg): 0.894/0.927
+Epoch 109, Step 254842:
+Rank@1, IoU_ans=0.3: 65.34	Rank@1, IoU_ans=0.5: 58.65	Rank@1, IoU_ans=0.7: 52.34	mean IoU_ans: 59.11
+Noanswer Accuracy Rate: 84.68
+Hasanswer Accuracy Rate: 78.52
+ACC Rate: 81.60
+Health | PosOnly-mIoU: 39.87 | AUROC(comb/srel/smax/dust/cos): 0.8853/0.9033/0.8379/0.7499/0.7344 | m_dust(Pos/Neg): 0.895/0.927
+Epoch 110, Step 257180:
+Rank@1, IoU_ans=0.3: 64.99	Rank@1, IoU_ans=0.5: 58.00	Rank@1, IoU_ans=0.7: 51.63	mean IoU_ans: 58.66
+Noanswer Accuracy Rate: 82.66
+Hasanswer Accuracy Rate: 81.71
+ACC Rate: 82.19
+Health | PosOnly-mIoU: 40.13 | AUROC(comb/srel/smax/dust/cos): 0.8849/0.9046/0.8342/0.7474/0.7246 | m_dust(Pos/Neg): 0.900/0.930
+Epoch 111, Step 259518:
+Rank@1, IoU_ans=0.3: 65.02	Rank@1, IoU_ans=0.5: 58.04	Rank@1, IoU_ans=0.7: 51.38	mean IoU_ans: 58.50
+Noanswer Accuracy Rate: 81.24
+Hasanswer Accuracy Rate: 83.01
+ACC Rate: 82.13
+Health | PosOnly-mIoU: 40.70 | AUROC(comb/srel/smax/dust/cos): 0.8848/0.9040/0.8381/0.7516/0.7313 | m_dust(Pos/Neg): 0.886/0.921
+Epoch 112, Step 261856:
+Rank@1, IoU_ans=0.3: 65.29	Rank@1, IoU_ans=0.5: 58.49	Rank@1, IoU_ans=0.7: 51.99	mean IoU_ans: 58.92
+Noanswer Accuracy Rate: 83.60
+Hasanswer Accuracy Rate: 80.02
+ACC Rate: 81.81
+Health | PosOnly-mIoU: 40.14 | AUROC(comb/srel/smax/dust/cos): 0.8848/0.9039/0.8341/0.7444/0.7303 | m_dust(Pos/Neg): 0.901/0.930
+Epoch 113, Step 264194:
+Rank@1, IoU_ans=0.3: 64.87	Rank@1, IoU_ans=0.5: 58.19	Rank@1, IoU_ans=0.7: 51.74	mean IoU_ans: 58.49
+Noanswer Accuracy Rate: 82.95
+Hasanswer Accuracy Rate: 80.84
+ACC Rate: 81.90
+Health | PosOnly-mIoU: 39.63 | AUROC(comb/srel/smax/dust/cos): 0.8842/0.9040/0.8356/0.7471/0.7334 | m_dust(Pos/Neg): 0.899/0.929
+Epoch 114, Step 266532:
+Rank@1, IoU_ans=0.3: 65.66	Rank@1, IoU_ans=0.5: 58.98	Rank@1, IoU_ans=0.7: 52.49	mean IoU_ans: 59.30
+Noanswer Accuracy Rate: 85.13
+Hasanswer Accuracy Rate: 78.04
+ACC Rate: 81.59
+Health | PosOnly-mIoU: 40.48 | AUROC(comb/srel/smax/dust/cos): 0.8864/0.9030/0.8391/0.7445/0.7249 | m_dust(Pos/Neg): 0.892/0.925
+Epoch 115, Step 268870:
+Rank@1, IoU_ans=0.3: 65.05	Rank@1, IoU_ans=0.5: 58.02	Rank@1, IoU_ans=0.7: 51.74	mean IoU_ans: 58.70
+Noanswer Accuracy Rate: 83.12
+Hasanswer Accuracy Rate: 81.15
+ACC Rate: 82.14
+Health | PosOnly-mIoU: 39.96 | AUROC(comb/srel/smax/dust/cos): 0.8871/0.9041/0.8414/0.7456/0.7350 | m_dust(Pos/Neg): 0.901/0.930
+Epoch 116, Step 271208:
+Rank@1, IoU_ans=0.3: 65.60	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 51.77	mean IoU_ans: 59.06
+Noanswer Accuracy Rate: 82.77
+Hasanswer Accuracy Rate: 81.48
+ACC Rate: 82.13
+Health | PosOnly-mIoU: 41.51 | AUROC(comb/srel/smax/dust/cos): 0.8884/0.9036/0.8470/0.7565/0.7329 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 117, Step 273546:
+Rank@1, IoU_ans=0.3: 65.21	Rank@1, IoU_ans=0.5: 58.53	Rank@1, IoU_ans=0.7: 51.89	mean IoU_ans: 58.78
+Noanswer Accuracy Rate: 83.23
+Hasanswer Accuracy Rate: 80.55
+ACC Rate: 81.89
+Health | PosOnly-mIoU: 39.91 | AUROC(comb/srel/smax/dust/cos): 0.8842/0.9027/0.8384/0.7487/0.7290 | m_dust(Pos/Neg): 0.900/0.929
+Epoch 118, Step 275884:
+Rank@1, IoU_ans=0.3: 65.04	Rank@1, IoU_ans=0.5: 58.31	Rank@1, IoU_ans=0.7: 51.75	mean IoU_ans: 58.68
+Noanswer Accuracy Rate: 83.43
+Hasanswer Accuracy Rate: 80.50
+ACC Rate: 81.97
+Health | PosOnly-mIoU: 39.52 | AUROC(comb/srel/smax/dust/cos): 0.8859/0.9027/0.8413/0.7563/0.7342 | m_dust(Pos/Neg): 0.893/0.927
+Epoch 119, Step 278222:
+Rank@1, IoU_ans=0.3: 65.42	Rank@1, IoU_ans=0.5: 58.71	Rank@1, IoU_ans=0.7: 52.16	mean IoU_ans: 59.05
+Noanswer Accuracy Rate: 84.32
+Hasanswer Accuracy Rate: 79.17
+ACC Rate: 81.75
+Health | PosOnly-mIoU: 40.10 | AUROC(comb/srel/smax/dust/cos): 0.8842/0.9017/0.8366/0.7558/0.7271 | m_dust(Pos/Neg): 0.890/0.925
+Epoch 120, Step 280560:
+Rank@1, IoU_ans=0.3: 64.98	Rank@1, IoU_ans=0.5: 58.09	Rank@1, IoU_ans=0.7: 51.48	mean IoU_ans: 58.47
+Noanswer Accuracy Rate: 82.74
+Hasanswer Accuracy Rate: 81.57
+ACC Rate: 82.16
+Health | PosOnly-mIoU: 39.55 | AUROC(comb/srel/smax/dust/cos): 0.8860/0.9036/0.8389/0.7559/0.7346 | m_dust(Pos/Neg): 0.891/0.925
+Epoch 121, Step 282898:
+Rank@1, IoU_ans=0.3: 65.27	Rank@1, IoU_ans=0.5: 58.48	Rank@1, IoU_ans=0.7: 52.00	mean IoU_ans: 58.87
+Noanswer Accuracy Rate: 83.66
+Hasanswer Accuracy Rate: 79.88
+ACC Rate: 81.77
+Health | PosOnly-mIoU: 39.99 | AUROC(comb/srel/smax/dust/cos): 0.8853/0.9020/0.8407/0.7548/0.7220 | m_dust(Pos/Neg): 0.893/0.926
+Epoch 122, Step 285236:
+Rank@1, IoU_ans=0.3: 65.28	Rank@1, IoU_ans=0.5: 58.79	Rank@1, IoU_ans=0.7: 52.19	mean IoU_ans: 58.99
+Noanswer Accuracy Rate: 84.30
+Hasanswer Accuracy Rate: 79.52
+ACC Rate: 81.91
+Health | PosOnly-mIoU: 39.74 | AUROC(comb/srel/smax/dust/cos): 0.8852/0.9024/0.8391/0.7557/0.7248 | m_dust(Pos/Neg): 0.893/0.926
+Epoch 123, Step 287574:
+Rank@1, IoU_ans=0.3: 65.15	Rank@1, IoU_ans=0.5: 58.41	Rank@1, IoU_ans=0.7: 52.13	mean IoU_ans: 58.82
+Noanswer Accuracy Rate: 83.62
+Hasanswer Accuracy Rate: 80.25
+ACC Rate: 81.93
+Health | PosOnly-mIoU: 39.83 | AUROC(comb/srel/smax/dust/cos): 0.8857/0.9025/0.8388/0.7510/0.7284 | m_dust(Pos/Neg): 0.894/0.926
+Epoch 124, Step 289912:
+Rank@1, IoU_ans=0.3: 65.18	Rank@1, IoU_ans=0.5: 58.64	Rank@1, IoU_ans=0.7: 52.40	mean IoU_ans: 59.11
+Noanswer Accuracy Rate: 85.13
+Hasanswer Accuracy Rate: 78.39
+ACC Rate: 81.76
+Health | PosOnly-mIoU: 39.53 | AUROC(comb/srel/smax/dust/cos): 0.8853/0.9018/0.8373/0.7537/0.7264 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 125, Step 292250:
+Rank@1, IoU_ans=0.3: 65.41	Rank@1, IoU_ans=0.5: 58.86	Rank@1, IoU_ans=0.7: 52.34	mean IoU_ans: 59.13
+Noanswer Accuracy Rate: 84.46
+Hasanswer Accuracy Rate: 79.43
+ACC Rate: 81.95
+Health | PosOnly-mIoU: 39.60 | AUROC(comb/srel/smax/dust/cos): 0.8859/0.9022/0.8418/0.7576/0.7251 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 126, Step 294588:
+Rank@1, IoU_ans=0.3: 65.38	Rank@1, IoU_ans=0.5: 58.81	Rank@1, IoU_ans=0.7: 52.28	mean IoU_ans: 59.11
+Noanswer Accuracy Rate: 84.52
+Hasanswer Accuracy Rate: 79.10
+ACC Rate: 81.81
+Health | PosOnly-mIoU: 39.84 | AUROC(comb/srel/smax/dust/cos): 0.8840/0.9028/0.8328/0.7545/0.7228 | m_dust(Pos/Neg): 0.894/0.927
+Epoch 127, Step 296926:
+Rank@1, IoU_ans=0.3: 64.94	Rank@1, IoU_ans=0.5: 58.41	Rank@1, IoU_ans=0.7: 52.07	mean IoU_ans: 58.72
+Noanswer Accuracy Rate: 84.36
+Hasanswer Accuracy Rate: 78.94
+ACC Rate: 81.65
+Health | PosOnly-mIoU: 38.96 | AUROC(comb/srel/smax/dust/cos): 0.8818/0.9008/0.8309/0.7526/0.7227 | m_dust(Pos/Neg): 0.893/0.926
+Epoch 128, Step 299264:
+Rank@1, IoU_ans=0.3: 65.08	Rank@1, IoU_ans=0.5: 58.39	Rank@1, IoU_ans=0.7: 52.13	mean IoU_ans: 58.84
+Noanswer Accuracy Rate: 84.72
+Hasanswer Accuracy Rate: 78.82
+ACC Rate: 81.77
+Health | PosOnly-mIoU: 39.00 | AUROC(comb/srel/smax/dust/cos): 0.8840/0.9011/0.8380/0.7569/0.7272 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 129, Step 301602:
+Rank@1, IoU_ans=0.3: 65.46	Rank@1, IoU_ans=0.5: 58.90	Rank@1, IoU_ans=0.7: 52.52	mean IoU_ans: 59.23
+Noanswer Accuracy Rate: 85.00
+Hasanswer Accuracy Rate: 78.45
+ACC Rate: 81.72
+Health | PosOnly-mIoU: 39.96 | AUROC(comb/srel/smax/dust/cos): 0.8857/0.9016/0.8411/0.7569/0.7358 | m_dust(Pos/Neg): 0.894/0.927
+Epoch 130, Step 303940:
+Rank@1, IoU_ans=0.3: 65.41	Rank@1, IoU_ans=0.5: 58.90	Rank@1, IoU_ans=0.7: 52.37	mean IoU_ans: 59.19
+Noanswer Accuracy Rate: 84.70
+Hasanswer Accuracy Rate: 79.11
+ACC Rate: 81.90
+Health | PosOnly-mIoU: 39.95 | AUROC(comb/srel/smax/dust/cos): 0.8852/0.9009/0.8389/0.7541/0.7266 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 131, Step 306278:
+Rank@1, IoU_ans=0.3: 65.66	Rank@1, IoU_ans=0.5: 58.98	Rank@1, IoU_ans=0.7: 52.56	mean IoU_ans: 59.31
+Noanswer Accuracy Rate: 85.52
+Hasanswer Accuracy Rate: 77.78
+ACC Rate: 81.65
+Health | PosOnly-mIoU: 39.49 | AUROC(comb/srel/smax/dust/cos): 0.8844/0.9009/0.8389/0.7556/0.7284 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 132, Step 308616:
+Rank@1, IoU_ans=0.3: 65.23	Rank@1, IoU_ans=0.5: 58.65	Rank@1, IoU_ans=0.7: 52.29	mean IoU_ans: 58.98
+Noanswer Accuracy Rate: 84.98
+Hasanswer Accuracy Rate: 78.26
+ACC Rate: 81.62
+Health | PosOnly-mIoU: 39.35 | AUROC(comb/srel/smax/dust/cos): 0.8837/0.9014/0.8363/0.7593/0.7252 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 133, Step 310954:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 58.81	Rank@1, IoU_ans=0.7: 52.47	mean IoU_ans: 59.15
+Noanswer Accuracy Rate: 85.10
+Hasanswer Accuracy Rate: 78.85
+ACC Rate: 81.97
+Health | PosOnly-mIoU: 39.34 | AUROC(comb/srel/smax/dust/cos): 0.8862/0.9019/0.8413/0.7559/0.7249 | m_dust(Pos/Neg): 0.893/0.926
+Epoch 134, Step 313292:
+Rank@1, IoU_ans=0.3: 65.47	Rank@1, IoU_ans=0.5: 58.92	Rank@1, IoU_ans=0.7: 52.60	mean IoU_ans: 59.29
+Noanswer Accuracy Rate: 85.80
+Hasanswer Accuracy Rate: 77.65
+ACC Rate: 81.72
+Health | PosOnly-mIoU: 39.56 | AUROC(comb/srel/smax/dust/cos): 0.8855/0.9010/0.8410/0.7560/0.7235 | m_dust(Pos/Neg): 0.893/0.927
+Epoch 135, Step 315630:
+Rank@1, IoU_ans=0.3: 65.54	Rank@1, IoU_ans=0.5: 58.93	Rank@1, IoU_ans=0.7: 52.71	mean IoU_ans: 59.31
+Noanswer Accuracy Rate: 85.85
+Hasanswer Accuracy Rate: 77.72
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 39.32 | AUROC(comb/srel/smax/dust/cos): 0.8858/0.9001/0.8422/0.7563/0.7288 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 136, Step 317968:
+Rank@1, IoU_ans=0.3: 65.36	Rank@1, IoU_ans=0.5: 58.78	Rank@1, IoU_ans=0.7: 52.55	mean IoU_ans: 59.10
+Noanswer Accuracy Rate: 85.49
+Hasanswer Accuracy Rate: 78.14
+ACC Rate: 81.82
+Health | PosOnly-mIoU: 39.05 | AUROC(comb/srel/smax/dust/cos): 0.8854/0.9011/0.8400/0.7553/0.7237 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 137, Step 320306:
+Rank@1, IoU_ans=0.3: 65.63	Rank@1, IoU_ans=0.5: 59.03	Rank@1, IoU_ans=0.7: 52.60	mean IoU_ans: 59.31
+Noanswer Accuracy Rate: 85.04
+Hasanswer Accuracy Rate: 78.94
+ACC Rate: 81.99
+Health | PosOnly-mIoU: 39.77 | AUROC(comb/srel/smax/dust/cos): 0.8857/0.9019/0.8398/0.7577/0.7305 | m_dust(Pos/Neg): 0.894/0.928
+Epoch 138, Step 322644:
+Rank@1, IoU_ans=0.3: 65.75	Rank@1, IoU_ans=0.5: 59.07	Rank@1, IoU_ans=0.7: 52.91	mean IoU_ans: 59.46
+Noanswer Accuracy Rate: 86.22
+Hasanswer Accuracy Rate: 76.97
+ACC Rate: 81.60
+Health | PosOnly-mIoU: 39.57 | AUROC(comb/srel/smax/dust/cos): 0.8844/0.8988/0.8395/0.7550/0.7264 | m_dust(Pos/Neg): 0.891/0.925
+Epoch 139, Step 324982:
+Rank@1, IoU_ans=0.3: 65.40	Rank@1, IoU_ans=0.5: 58.87	Rank@1, IoU_ans=0.7: 52.66	mean IoU_ans: 59.22
+Noanswer Accuracy Rate: 86.28
+Hasanswer Accuracy Rate: 77.21
+ACC Rate: 81.75
+Health | PosOnly-mIoU: 38.83 | AUROC(comb/srel/smax/dust/cos): 0.8858/0.8999/0.8432/0.7606/0.7333 | m_dust(Pos/Neg): 0.890/0.925
+Epoch 140, Step 327320:
+Rank@1, IoU_ans=0.3: 65.75	Rank@1, IoU_ans=0.5: 59.18	Rank@1, IoU_ans=0.7: 52.73	mean IoU_ans: 59.49
+Noanswer Accuracy Rate: 86.17
+Hasanswer Accuracy Rate: 77.36
+ACC Rate: 81.76
+Health | PosOnly-mIoU: 39.67 | AUROC(comb/srel/smax/dust/cos): 0.8852/0.8998/0.8400/0.7564/0.7225 | m_dust(Pos/Neg): 0.889/0.924
+Epoch 141, Step 329658:
+Rank@1, IoU_ans=0.3: 65.60	Rank@1, IoU_ans=0.5: 59.11	Rank@1, IoU_ans=0.7: 52.68	mean IoU_ans: 59.36
+Noanswer Accuracy Rate: 86.15
+Hasanswer Accuracy Rate: 77.31
+ACC Rate: 81.73
+Health | PosOnly-mIoU: 39.29 | AUROC(comb/srel/smax/dust/cos): 0.8851/0.8989/0.8411/0.7601/0.7268 | m_dust(Pos/Neg): 0.891/0.926
+Epoch 142, Step 331996:
+Rank@1, IoU_ans=0.3: 65.15	Rank@1, IoU_ans=0.5: 58.80	Rank@1, IoU_ans=0.7: 52.49	mean IoU_ans: 59.05
+Noanswer Accuracy Rate: 86.22
+Hasanswer Accuracy Rate: 77.04
+ACC Rate: 81.63
+Health | PosOnly-mIoU: 38.53 | AUROC(comb/srel/smax/dust/cos): 0.8839/0.8992/0.8377/0.7571/0.7290 | m_dust(Pos/Neg): 0.892/0.926
+Epoch 143, Step 334334:
+Rank@1, IoU_ans=0.3: 65.56	Rank@1, IoU_ans=0.5: 59.15	Rank@1, IoU_ans=0.7: 52.72	mean IoU_ans: 59.37
+Noanswer Accuracy Rate: 86.55
+Hasanswer Accuracy Rate: 76.68
+ACC Rate: 81.61
+Health | PosOnly-mIoU: 39.30 | AUROC(comb/srel/smax/dust/cos): 0.8850/0.8986/0.8417/0.7606/0.7258 | m_dust(Pos/Neg): 0.888/0.924
+Epoch 144, Step 336672:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 59.06	Rank@1, IoU_ans=0.7: 52.76	mean IoU_ans: 59.30
+Noanswer Accuracy Rate: 86.67
+Hasanswer Accuracy Rate: 76.42
+ACC Rate: 81.55
+Health | PosOnly-mIoU: 38.81 | AUROC(comb/srel/smax/dust/cos): 0.8843/0.8981/0.8410/0.7604/0.7267 | m_dust(Pos/Neg): 0.888/0.924
+Epoch 145, Step 339010:
+Rank@1, IoU_ans=0.3: 65.28	Rank@1, IoU_ans=0.5: 58.87	Rank@1, IoU_ans=0.7: 52.55	mean IoU_ans: 59.11
+Noanswer Accuracy Rate: 85.82
+Hasanswer Accuracy Rate: 77.76
+ACC Rate: 81.79
+Health | PosOnly-mIoU: 38.79 | AUROC(comb/srel/smax/dust/cos): 0.8854/0.8993/0.8420/0.7594/0.7169 | m_dust(Pos/Neg): 0.887/0.923
+Epoch 146, Step 341348:
+Rank@1, IoU_ans=0.3: 65.47	Rank@1, IoU_ans=0.5: 59.17	Rank@1, IoU_ans=0.7: 53.02	mean IoU_ans: 59.45
+Noanswer Accuracy Rate: 87.03
+Hasanswer Accuracy Rate: 76.07
+ACC Rate: 81.55
+Health | PosOnly-mIoU: 38.96 | AUROC(comb/srel/smax/dust/cos): 0.8856/0.8970/0.8434/0.7598/0.7248 | m_dust(Pos/Neg): 0.888/0.924
+Epoch 147, Step 343686:
+Rank@1, IoU_ans=0.3: 65.40	Rank@1, IoU_ans=0.5: 59.09	Rank@1, IoU_ans=0.7: 52.80	mean IoU_ans: 59.30
+Noanswer Accuracy Rate: 86.42
+Hasanswer Accuracy Rate: 76.84
+ACC Rate: 81.63
+Health | PosOnly-mIoU: 38.90 | AUROC(comb/srel/smax/dust/cos): 0.8849/0.8979/0.8414/0.7596/0.7208 | m_dust(Pos/Neg): 0.889/0.925
+Epoch 148, Step 346024:
+Rank@1, IoU_ans=0.3: 65.40	Rank@1, IoU_ans=0.5: 59.07	Rank@1, IoU_ans=0.7: 52.85	mean IoU_ans: 59.34
+Noanswer Accuracy Rate: 86.75
+Hasanswer Accuracy Rate: 76.36
+ACC Rate: 81.55
+Health | PosOnly-mIoU: 38.82 | AUROC(comb/srel/smax/dust/cos): 0.8846/0.8976/0.8405/0.7587/0.7221 | m_dust(Pos/Neg): 0.889/0.925
+Epoch 149, Step 348362:
+Rank@1, IoU_ans=0.3: 65.50	Rank@1, IoU_ans=0.5: 59.15	Rank@1, IoU_ans=0.7: 52.93	mean IoU_ans: 59.39
+Noanswer Accuracy Rate: 86.91
+Hasanswer Accuracy Rate: 76.11
+ACC Rate: 81.51
+Health | PosOnly-mIoU: 38.82 | AUROC(comb/srel/smax/dust/cos): 0.8850/0.8974/0.8414/0.7591/0.7239 | m_dust(Pos/Neg): 0.890/0.925
+Epoch 150, Step 350700:
+Rank@1, IoU_ans=0.3: 65.43	Rank@1, IoU_ans=0.5: 59.10	Rank@1, IoU_ans=0.7: 52.92	mean IoU_ans: 59.34
+Noanswer Accuracy Rate: 86.92
+Hasanswer Accuracy Rate: 76.12
+ACC Rate: 81.52
+Health | PosOnly-mIoU: 38.81 | AUROC(comb/srel/smax/dust/cos): 0.8850/0.8973/0.8413/0.7592/0.7231 | m_dust(Pos/Neg): 0.889/0.925
