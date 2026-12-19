@@ -76,10 +76,10 @@ def load_video_features(root, max_position_length):
         video_id = filename.split("/")[-1].split(".")[0]
         feature = np.load(filename)
         if max_position_length is None:
-            video_features[video_id] = feature
+            video_features[video_id] = np.asarray(feature, dtype=np.float32)
         else:
             new_feature = visual_feature_sampling(feature, max_num_clips=max_position_length)
-            video_features[video_id] = new_feature
+            video_features[video_id] = np.asarray(new_feature, dtype=np.float32)
     return video_features
 
 

@@ -99,10 +99,10 @@ def get_train_loader(dataset, video_features, configs):
     
     return train_loader
 
-def get_test_loader(dataset, video_features, configs):
+def get_test_loader(dataset, video_features, configs, batch_size_override=None):
     test_set = Dataset(dataset=dataset, video_features=video_features)
-   
-    test_loader = torch.utils.data.DataLoader(dataset=test_set, batch_size=configs.batch_size, shuffle=False,
+    bs = int(batch_size_override) if batch_size_override is not None else configs.batch_size
+    test_loader = torch.utils.data.DataLoader(dataset=test_set, batch_size=bs, shuffle=False,
                                               collate_fn=lambda data: test_collate_fn(data, max_pos_length = configs.max_pos_len, max_desc_length= configs.max_desc_len))
     return test_loader
 

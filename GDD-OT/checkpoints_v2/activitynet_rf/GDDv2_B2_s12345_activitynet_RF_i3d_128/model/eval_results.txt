@@ -1,0 +1,1200 @@
+Epoch 1, Step 2338 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 50.00	Rank@1, IoU_ans=0.5: 50.00	Rank@1, IoU_ans=0.7: 50.00	mean IoU_ans: 50.00
+Noanswer Accuracy Rate: 100.00	Hasanswer Accuracy Rate: 0.00	ACC Rate: 50.00	0.5(mIoU+Acc): 50.00
+mIoU Contrib (NoAns/HasAns): 50.00/0.00 | PosHit@0.5/0.7: 0.00%/0.00%
+PureLoc | PosOnly-mIoU: 32.33 | R1@0.3/0.5/0.7: 42.57/22.93/11.63 | |ds|/D: 0.3148 | |de|/D: 0.3618 | W_ratio: 10.844
+Refusal | ECE: 0.0049 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.5151/0.4982/0.5151/0.5000/0.5000/0.5127 | Fix/Break: 144/142
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 100.00%/0.00% | TrueTailRecall(forced/acc): 100.00%/0.00% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 2, Step 4676 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 49.42	Rank@1, IoU_ans=0.5: 43.82	Rank@1, IoU_ans=0.7: 40.31	mean IoU_ans: 46.06
+Noanswer Accuracy Rate: 73.08	Hasanswer Accuracy Rate: 55.42	ACC Rate: 64.25	0.5(mIoU+Acc): 55.15
+mIoU Contrib (NoAns/HasAns): 36.54/9.52 | PosHit@0.5/0.7: 14.57%/7.54%
+PureLoc | PosOnly-mIoU: 32.86 | R1@0.3/0.5/0.7: 43.63/24.01/12.64 | |ds|/D: 0.2870 | |de|/D: 0.3618 | W_ratio: 10.301
+Refusal | ECE: 0.0196 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.7199/0.7143/0.7196/0.5000/0.5000/0.6763 | Fix/Break: 925/1262
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 100.00%/55.91% | TrueTailRecall(forced/acc): 100.00%/53.82% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 3, Step 7014 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 55.20	Rank@1, IoU_ans=0.5: 48.76	Rank@1, IoU_ans=0.7: 44.82	mean IoU_ans: 51.12
+Noanswer Accuracy Rate: 79.29	Hasanswer Accuracy Rate: 63.89	ACC Rate: 71.59	0.5(mIoU+Acc): 61.36
+mIoU Contrib (NoAns/HasAns): 39.64/11.48 | PosHit@0.5/0.7: 18.22%/10.35%
+PureLoc | PosOnly-mIoU: 34.29 | R1@0.3/0.5/0.7: 46.00/26.64/15.02 | |ds|/D: 0.2549 | |de|/D: 0.3464 | W_ratio: 8.853
+Refusal | ECE: 0.0222 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8059/0.8053/0.8047/0.5000/0.5000/0.7406 | Fix/Break: 1111/1419
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 96.49%/62.99% | TrueTailRecall(forced/acc): 99.51%/60.86% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 4, Step 9352 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 56.12	Rank@1, IoU_ans=0.5: 48.65	Rank@1, IoU_ans=0.7: 44.22	mean IoU_ans: 51.59
+Noanswer Accuracy Rate: 77.39	Hasanswer Accuracy Rate: 71.41	ACC Rate: 74.40	0.5(mIoU+Acc): 62.99
+mIoU Contrib (NoAns/HasAns): 38.70/12.89 | PosHit@0.5/0.7: 19.91%/11.04%
+PureLoc | PosOnly-mIoU: 35.61 | R1@0.3/0.5/0.7: 48.07/28.23/15.86 | |ds|/D: 0.2655 | |de|/D: 0.3305 | W_ratio: 8.777
+Refusal | ECE: 0.0161 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8305/0.8293/0.8304/0.5000/0.5000/0.7768 | Fix/Break: 795/937
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 90.98%/67.21% | TrueTailRecall(forced/acc): 97.14%/64.35% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 5, Step 11690 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 58.05	Rank@1, IoU_ans=0.5: 50.45	Rank@1, IoU_ans=0.7: 45.30	mean IoU_ans: 52.66
+Noanswer Accuracy Rate: 75.63	Hasanswer Accuracy Rate: 76.99	ACC Rate: 76.31	0.5(mIoU+Acc): 64.49
+mIoU Contrib (NoAns/HasAns): 37.81/14.85 | PosHit@0.5/0.7: 25.27%/14.97%
+PureLoc | PosOnly-mIoU: 36.92 | R1@0.3/0.5/0.7: 50.15/31.07/18.25 | |ds|/D: 0.2090 | |de|/D: 0.3260 | W_ratio: 6.840
+Refusal | ECE: 0.0226 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8467/0.8468/0.8443/0.5000/0.5000/0.7998 | Fix/Break: 615/710
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 90.43%/70.98% | TrueTailRecall(forced/acc): 97.49%/73.95% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 6, Step 14028 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 57.87	Rank@1, IoU_ans=0.5: 50.79	Rank@1, IoU_ans=0.7: 46.25	mean IoU_ans: 53.30
+Noanswer Accuracy Rate: 80.43	Hasanswer Accuracy Rate: 71.40	ACC Rate: 75.91	0.5(mIoU+Acc): 64.61
+mIoU Contrib (NoAns/HasAns): 40.22/13.08 | PosHit@0.5/0.7: 21.15%/12.07%
+PureLoc | PosOnly-mIoU: 35.40 | R1@0.3/0.5/0.7: 47.56/28.59/16.53 | |ds|/D: 0.2405 | |de|/D: 0.3333 | W_ratio: 7.948
+Refusal | ECE: 0.0180 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8529/0.8529/0.8516/0.5000/0.5000/0.7754 | Fix/Break: 728/969
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 92.75%/68.03% | TrueTailRecall(forced/acc): 98.13%/67.11% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 7, Step 16366 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 60.12	Rank@1, IoU_ans=0.5: 52.51	Rank@1, IoU_ans=0.7: 47.52	mean IoU_ans: 54.75
+Noanswer Accuracy Rate: 81.43	Hasanswer Accuracy Rate: 72.24	ACC Rate: 76.84	0.5(mIoU+Acc): 65.80
+mIoU Contrib (NoAns/HasAns): 40.72/14.04 | PosHit@0.5/0.7: 23.58%/13.61%
+PureLoc | PosOnly-mIoU: 37.82 | R1@0.3/0.5/0.7: 51.63/32.04/18.98 | |ds|/D: 0.2050 | |de|/D: 0.3215 | W_ratio: 7.380
+Refusal | ECE: 0.0211 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8615/0.8611/0.8605/0.5000/0.5000/0.7958 | Fix/Break: 1234/1430
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 88.70%/66.31% | TrueTailRecall(forced/acc): 97.69%/66.91% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 8, Step 18704 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 59.50	Rank@1, IoU_ans=0.5: 52.06	Rank@1, IoU_ans=0.7: 46.86	mean IoU_ans: 54.35
+Noanswer Accuracy Rate: 80.25	Hasanswer Accuracy Rate: 74.18	ACC Rate: 77.22	0.5(mIoU+Acc): 65.78
+mIoU Contrib (NoAns/HasAns): 40.13/14.22 | PosHit@0.5/0.7: 23.87%/13.48%
+PureLoc | PosOnly-mIoU: 37.16 | R1@0.3/0.5/0.7: 50.34/31.33/18.11 | |ds|/D: 0.2269 | |de|/D: 0.3146 | W_ratio: 7.504
+Refusal | ECE: 0.0216 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8601/0.8580/0.8594/0.5000/0.5000/0.8136 | Fix/Break: 479/538
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 87.37%/66.84% | TrueTailRecall(forced/acc): 96.50%/67.95% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 9, Step 21042 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 60.45	Rank@1, IoU_ans=0.5: 53.26	Rank@1, IoU_ans=0.7: 48.35	mean IoU_ans: 55.49
+Noanswer Accuracy Rate: 82.96	Hasanswer Accuracy Rate: 71.74	ACC Rate: 77.35	0.5(mIoU+Acc): 66.42
+mIoU Contrib (NoAns/HasAns): 41.48/14.01 | PosHit@0.5/0.7: 23.57%/13.75%
+PureLoc | PosOnly-mIoU: 37.96 | R1@0.3/0.5/0.7: 51.31/32.07/18.71 | |ds|/D: 0.2209 | |de|/D: 0.3196 | W_ratio: 7.706
+Refusal | ECE: 0.0246 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8701/0.8695/0.8692/0.5000/0.5000/0.8328 | Fix/Break: 347/506
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 90.28%/66.84% | TrueTailRecall(forced/acc): 98.03%/66.17% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 10, Step 23380 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 61.10	Rank@1, IoU_ans=0.5: 53.85	Rank@1, IoU_ans=0.7: 48.52	mean IoU_ans: 55.84
+Noanswer Accuracy Rate: 82.93	Hasanswer Accuracy Rate: 72.83	ACC Rate: 77.88	0.5(mIoU+Acc): 66.86
+mIoU Contrib (NoAns/HasAns): 41.47/14.37 | PosHit@0.5/0.7: 24.76%/14.11%
+PureLoc | PosOnly-mIoU: 37.86 | R1@0.3/0.5/0.7: 51.13/32.55/18.99 | |ds|/D: 0.2258 | |de|/D: 0.3068 | W_ratio: 7.621
+Refusal | ECE: 0.0192 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8739/0.8735/0.8716/0.5000/0.5000/0.8171 | Fix/Break: 642/782
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 84.03%/63.97% | TrueTailRecall(forced/acc): 96.21%/66.08% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 11, Step 25718 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 61.34	Rank@1, IoU_ans=0.5: 54.03	Rank@1, IoU_ans=0.7: 48.54	mean IoU_ans: 55.73
+Noanswer Accuracy Rate: 80.79	Hasanswer Accuracy Rate: 76.24	ACC Rate: 78.51	0.5(mIoU+Acc): 67.12
+mIoU Contrib (NoAns/HasAns): 40.39/15.34 | PosHit@0.5/0.7: 27.27%/16.29%
+PureLoc | PosOnly-mIoU: 38.38 | R1@0.3/0.5/0.7: 51.93/33.90/20.42 | |ds|/D: 0.2032 | |de|/D: 0.3045 | W_ratio: 6.404
+Refusal | ECE: 0.0265 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8746/0.8742/0.8720/0.5000/0.5000/0.7883 | Fix/Break: 307/333
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 85.66%/66.76% | TrueTailRecall(forced/acc): 97.29%/71.39% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 12, Step 28056 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 61.32	Rank@1, IoU_ans=0.5: 54.13	Rank@1, IoU_ans=0.7: 49.12	mean IoU_ans: 56.01
+Noanswer Accuracy Rate: 82.25	Hasanswer Accuracy Rate: 74.73	ACC Rate: 78.49	0.5(mIoU+Acc): 67.25
+mIoU Contrib (NoAns/HasAns): 41.12/14.89 | PosHit@0.5/0.7: 26.02%/16.00%
+PureLoc | PosOnly-mIoU: 38.18 | R1@0.3/0.5/0.7: 51.53/33.31/20.44 | |ds|/D: 0.2190 | |de|/D: 0.2943 | W_ratio: 6.777
+Refusal | ECE: 0.0206 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8773/0.8767/0.8760/0.5000/0.5000/0.8101 | Fix/Break: 426/546
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 82.19%/62.35% | TrueTailRecall(forced/acc): 96.70%/67.95% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 13, Step 30394 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 61.92	Rank@1, IoU_ans=0.5: 54.42	Rank@1, IoU_ans=0.7: 48.84	mean IoU_ans: 56.17
+Noanswer Accuracy Rate: 81.25	Hasanswer Accuracy Rate: 76.09	ACC Rate: 78.67	0.5(mIoU+Acc): 67.42
+mIoU Contrib (NoAns/HasAns): 40.62/15.55 | PosHit@0.5/0.7: 27.59%/16.44%
+PureLoc | PosOnly-mIoU: 39.22 | R1@0.3/0.5/0.7: 53.34/34.77/20.99 | |ds|/D: 0.2057 | |de|/D: 0.2979 | W_ratio: 6.437
+Refusal | ECE: 0.0192 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8791/0.8785/0.8780/0.5000/0.5000/0.8203 | Fix/Break: 744/896
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 81.88%/63.01% | TrueTailRecall(forced/acc): 95.67%/71.34% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 14, Step 32732 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 62.63	Rank@1, IoU_ans=0.5: 55.49	Rank@1, IoU_ans=0.7: 49.59	mean IoU_ans: 56.85
+Noanswer Accuracy Rate: 82.46	Hasanswer Accuracy Rate: 74.93	ACC Rate: 78.70	0.5(mIoU+Acc): 67.77
+mIoU Contrib (NoAns/HasAns): 41.23/15.62 | PosHit@0.5/0.7: 28.51%/16.71%
+PureLoc | PosOnly-mIoU: 40.33 | R1@0.3/0.5/0.7: 54.71/36.48/22.10 | |ds|/D: 0.1975 | |de|/D: 0.2887 | W_ratio: 6.673
+Refusal | ECE: 0.0210 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8808/0.8770/0.8809/0.5000/0.5000/0.8305 | Fix/Break: 695/829
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 78.99%/60.36% | TrueTailRecall(forced/acc): 96.06%/68.24% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 15, Step 35070 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 62.57	Rank@1, IoU_ans=0.5: 55.47	Rank@1, IoU_ans=0.7: 49.71	mean IoU_ans: 56.92
+Noanswer Accuracy Rate: 82.50	Hasanswer Accuracy Rate: 75.96	ACC Rate: 79.23	0.5(mIoU+Acc): 68.07
+mIoU Contrib (NoAns/HasAns): 41.25/15.67 | PosHit@0.5/0.7: 28.44%/16.93%
+PureLoc | PosOnly-mIoU: 40.40 | R1@0.3/0.5/0.7: 54.52/36.46/22.11 | |ds|/D: 0.2047 | |de|/D: 0.2908 | W_ratio: 6.969
+Refusal | ECE: 0.0271 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8843/0.8843/0.8827/0.5000/0.5000/0.8327 | Fix/Break: 421/509
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 80.74%/62.84% | TrueTailRecall(forced/acc): 96.26%/70.61% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 16, Step 37408 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 63.01	Rank@1, IoU_ans=0.5: 55.61	Rank@1, IoU_ans=0.7: 49.99	mean IoU_ans: 57.14
+Noanswer Accuracy Rate: 82.29	Hasanswer Accuracy Rate: 76.60	ACC Rate: 79.45	0.5(mIoU+Acc): 68.29
+mIoU Contrib (NoAns/HasAns): 41.15/16.00 | PosHit@0.5/0.7: 28.93%/17.70%
+PureLoc | PosOnly-mIoU: 40.58 | R1@0.3/0.5/0.7: 55.06/36.72/22.81 | |ds|/D: 0.1982 | |de|/D: 0.2850 | W_ratio: 6.505
+Refusal | ECE: 0.0300 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8850/0.8838/0.8840/0.5000/0.5000/0.8225 | Fix/Break: 530/624
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 80.52%/62.71% | TrueTailRecall(forced/acc): 96.26%/70.51% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 17, Step 39746 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 63.79	Rank@1, IoU_ans=0.5: 56.77	Rank@1, IoU_ans=0.7: 50.79	mean IoU_ans: 57.81
+Noanswer Accuracy Rate: 83.39	Hasanswer Accuracy Rate: 75.69	ACC Rate: 79.54	0.5(mIoU+Acc): 68.68
+mIoU Contrib (NoAns/HasAns): 41.70/16.12 | PosHit@0.5/0.7: 30.15%/18.19%
+PureLoc | PosOnly-mIoU: 40.65 | R1@0.3/0.5/0.7: 55.50/37.81/22.98 | |ds|/D: 0.1924 | |de|/D: 0.2711 | W_ratio: 5.793
+Refusal | ECE: 0.0268 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8894/0.8891/0.8882/0.5000/0.5000/0.8361 | Fix/Break: 491/624
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 69.54%/53.35% | TrueTailRecall(forced/acc): 92.32%/66.72% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 18, Step 42084 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 63.65	Rank@1, IoU_ans=0.5: 56.70	Rank@1, IoU_ans=0.7: 51.05	mean IoU_ans: 57.89
+Noanswer Accuracy Rate: 83.51	Hasanswer Accuracy Rate: 75.66	ACC Rate: 79.58	0.5(mIoU+Acc): 68.74
+mIoU Contrib (NoAns/HasAns): 41.75/16.13 | PosHit@0.5/0.7: 29.89%/18.59%
+PureLoc | PosOnly-mIoU: 40.74 | R1@0.3/0.5/0.7: 55.06/37.77/23.43 | |ds|/D: 0.1943 | |de|/D: 0.2744 | W_ratio: 6.029
+Refusal | ECE: 0.0337 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8898/0.8886/0.8872/0.5000/0.5000/0.8389 | Fix/Break: 717/854
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 74.13%/56.44% | TrueTailRecall(forced/acc): 95.03%/69.87% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 19, Step 44422 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 63.48	Rank@1, IoU_ans=0.5: 56.19	Rank@1, IoU_ans=0.7: 50.09	mean IoU_ans: 57.43
+Noanswer Accuracy Rate: 81.03	Hasanswer Accuracy Rate: 79.85	ACC Rate: 80.44	0.5(mIoU+Acc): 68.93
+mIoU Contrib (NoAns/HasAns): 40.51/16.91 | PosHit@0.5/0.7: 31.35%/19.14%
+PureLoc | PosOnly-mIoU: 40.68 | R1@0.3/0.5/0.7: 54.93/37.66/22.95 | |ds|/D: 0.1956 | |de|/D: 0.2795 | W_ratio: 6.099
+Refusal | ECE: 0.0333 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8904/0.8898/0.8875/0.5000/0.5000/0.8240 | Fix/Break: 859/806
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 77.63%/62.80% | TrueTailRecall(forced/acc): 96.16%/75.09% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 20, Step 46760 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.05	Rank@1, IoU_ans=0.5: 56.82	Rank@1, IoU_ans=0.7: 51.04	mean IoU_ans: 58.11
+Noanswer Accuracy Rate: 83.58	Hasanswer Accuracy Rate: 76.56	ACC Rate: 80.07	0.5(mIoU+Acc): 69.09
+mIoU Contrib (NoAns/HasAns): 41.79/16.32 | PosHit@0.5/0.7: 30.07%/18.50%
+PureLoc | PosOnly-mIoU: 41.29 | R1@0.3/0.5/0.7: 56.05/38.11/23.49 | |ds|/D: 0.2051 | |de|/D: 0.2621 | W_ratio: 6.104
+Refusal | ECE: 0.0239 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8930/0.8919/0.8925/0.5000/0.5000/0.8214 | Fix/Break: 530/676
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 70.20%/55.46% | TrueTailRecall(forced/acc): 93.35%/69.87% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 21, Step 49098 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 63.45	Rank@1, IoU_ans=0.5: 56.50	Rank@1, IoU_ans=0.7: 50.83	mean IoU_ans: 57.73
+Noanswer Accuracy Rate: 83.52	Hasanswer Accuracy Rate: 76.14	ACC Rate: 79.83	0.5(mIoU+Acc): 68.78
+mIoU Contrib (NoAns/HasAns): 41.76/15.97 | PosHit@0.5/0.7: 29.48%/18.14%
+PureLoc | PosOnly-mIoU: 40.26 | R1@0.3/0.5/0.7: 54.47/37.14/22.80 | |ds|/D: 0.2007 | |de|/D: 0.2707 | W_ratio: 5.579
+Refusal | ECE: 0.0194 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8897/0.8886/0.8889/0.5000/0.5000/0.8351 | Fix/Break: 415/542
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 73.19%/56.73% | TrueTailRecall(forced/acc): 93.21%/67.90% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 22, Step 51436 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 63.30	Rank@1, IoU_ans=0.5: 56.20	Rank@1, IoU_ans=0.7: 50.34	mean IoU_ans: 57.39
+Noanswer Accuracy Rate: 81.59	Hasanswer Accuracy Rate: 77.98	ACC Rate: 79.79	0.5(mIoU+Acc): 68.59
+mIoU Contrib (NoAns/HasAns): 40.80/16.59 | PosHit@0.5/0.7: 30.81%/19.08%
+PureLoc | PosOnly-mIoU: 40.34 | R1@0.3/0.5/0.7: 54.57/36.98/22.86 | |ds|/D: 0.1963 | |de|/D: 0.2790 | W_ratio: 5.931
+Refusal | ECE: 0.0296 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8899/0.8895/0.8884/0.5000/0.5000/0.8220 | Fix/Break: 400/487
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 77.30%/59.72% | TrueTailRecall(forced/acc): 95.08%/70.90% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 23, Step 53774 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.18	Rank@1, IoU_ans=0.5: 57.13	Rank@1, IoU_ans=0.7: 50.97	mean IoU_ans: 58.14
+Noanswer Accuracy Rate: 83.54	Hasanswer Accuracy Rate: 76.64	ACC Rate: 80.09	0.5(mIoU+Acc): 69.11
+mIoU Contrib (NoAns/HasAns): 41.77/16.36 | PosHit@0.5/0.7: 30.71%/18.40%
+PureLoc | PosOnly-mIoU: 40.90 | R1@0.3/0.5/0.7: 55.69/38.23/23.25 | |ds|/D: 0.1962 | |de|/D: 0.2561 | W_ratio: 5.462
+Refusal | ECE: 0.0299 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8920/0.8909/0.8915/0.5000/0.5000/0.8363 | Fix/Break: 722/832
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 64.68%/50.06% | TrueTailRecall(forced/acc): 91.48%/66.77% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 24, Step 56112 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 63.53	Rank@1, IoU_ans=0.5: 56.31	Rank@1, IoU_ans=0.7: 50.48	mean IoU_ans: 57.58
+Noanswer Accuracy Rate: 81.95	Hasanswer Accuracy Rate: 78.71	ACC Rate: 80.33	0.5(mIoU+Acc): 68.96
+mIoU Contrib (NoAns/HasAns): 40.97/16.61 | PosHit@0.5/0.7: 30.68%/19.00%
+PureLoc | PosOnly-mIoU: 40.41 | R1@0.3/0.5/0.7: 54.57/37.40/23.35 | |ds|/D: 0.1945 | |de|/D: 0.2739 | W_ratio: 5.387
+Refusal | ECE: 0.0280 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8935/0.8923/0.8928/0.5000/0.5000/0.8410 | Fix/Break: 263/312
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 74.55%/60.14% | TrueTailRecall(forced/acc): 95.32%/71.20% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 25, Step 58450 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.06	Rank@1, IoU_ans=0.5: 56.76	Rank@1, IoU_ans=0.7: 50.48	mean IoU_ans: 58.01
+Noanswer Accuracy Rate: 82.11	Hasanswer Accuracy Rate: 79.29	ACC Rate: 80.70	0.5(mIoU+Acc): 69.35
+mIoU Contrib (NoAns/HasAns): 41.05/16.96 | PosHit@0.5/0.7: 31.41%/18.84%
+PureLoc | PosOnly-mIoU: 41.42 | R1@0.3/0.5/0.7: 56.15/38.16/23.05 | |ds|/D: 0.2126 | |de|/D: 0.2620 | W_ratio: 6.349
+Refusal | ECE: 0.0309 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8935/0.8925/0.8925/0.5000/0.5000/0.8386 | Fix/Break: 543/627
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 70.20%/56.65% | TrueTailRecall(forced/acc): 92.71%/72.18% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 26, Step 60788 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 63.94	Rank@1, IoU_ans=0.5: 56.86	Rank@1, IoU_ans=0.7: 50.79	mean IoU_ans: 57.81
+Noanswer Accuracy Rate: 81.31	Hasanswer Accuracy Rate: 79.77	ACC Rate: 80.54	0.5(mIoU+Acc): 69.18
+mIoU Contrib (NoAns/HasAns): 40.65/17.16 | PosHit@0.5/0.7: 32.42%/20.27%
+PureLoc | PosOnly-mIoU: 41.18 | R1@0.3/0.5/0.7: 55.75/38.82/23.94 | |ds|/D: 0.1862 | |de|/D: 0.2621 | W_ratio: 5.510
+Refusal | ECE: 0.0258 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8914/0.8908/0.8903/0.5000/0.5000/0.8397 | Fix/Break: 543/583
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 65.60%/52.09% | TrueTailRecall(forced/acc): 91.43%/71.29% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 27, Step 63126 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 63.51	Rank@1, IoU_ans=0.5: 56.40	Rank@1, IoU_ans=0.7: 50.38	mean IoU_ans: 57.65
+Noanswer Accuracy Rate: 81.75	Hasanswer Accuracy Rate: 79.96	ACC Rate: 80.86	0.5(mIoU+Acc): 69.25
+mIoU Contrib (NoAns/HasAns): 40.88/16.77 | PosHit@0.5/0.7: 31.05%/19.02%
+PureLoc | PosOnly-mIoU: 40.58 | R1@0.3/0.5/0.7: 54.71/37.62/23.11 | |ds|/D: 0.1845 | |de|/D: 0.2935 | W_ratio: 6.275
+Refusal | ECE: 0.0342 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8955/0.8942/0.8948/0.5000/0.5000/0.8381 | Fix/Break: 511/555
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 81.73%/67.39% | TrueTailRecall(forced/acc): 97.49%/75.97% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 28, Step 65464 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 64.54	Rank@1, IoU_ans=0.5: 57.91	Rank@1, IoU_ans=0.7: 51.90	mean IoU_ans: 58.83
+Noanswer Accuracy Rate: 85.41	Hasanswer Accuracy Rate: 75.17	ACC Rate: 80.29	0.5(mIoU+Acc): 69.56
+mIoU Contrib (NoAns/HasAns): 42.71/16.12 | PosHit@0.5/0.7: 30.40%/18.40%
+PureLoc | PosOnly-mIoU: 41.51 | R1@0.3/0.5/0.7: 56.10/39.18/23.86 | |ds|/D: 0.1819 | |de|/D: 0.2714 | W_ratio: 5.576
+Refusal | ECE: 0.0263 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8965/0.8959/0.8959/0.5000/0.5000/0.8356 | Fix/Break: 527/670
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 72.37%/55.55% | TrueTailRecall(forced/acc): 93.94%/66.52% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 29, Step 67802 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.56	Rank@1, IoU_ans=0.5: 57.37	Rank@1, IoU_ans=0.7: 51.31	mean IoU_ans: 58.45
+Noanswer Accuracy Rate: 83.21	Hasanswer Accuracy Rate: 78.89	ACC Rate: 81.05	0.5(mIoU+Acc): 69.75
+mIoU Contrib (NoAns/HasAns): 41.60/16.84 | PosHit@0.5/0.7: 31.53%/19.41%
+PureLoc | PosOnly-mIoU: 41.38 | R1@0.3/0.5/0.7: 56.15/38.65/23.82 | |ds|/D: 0.1958 | |de|/D: 0.2544 | W_ratio: 5.560
+Refusal | ECE: 0.0352 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8983/0.8967/0.8978/0.5000/0.5000/0.8361 | Fix/Break: 528/603
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 66.03%/52.33% | TrueTailRecall(forced/acc): 91.97%/70.21% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 30, Step 70140 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 64.77	Rank@1, IoU_ans=0.5: 58.21	Rank@1, IoU_ans=0.7: 52.11	mean IoU_ans: 58.98
+Noanswer Accuracy Rate: 85.34	Hasanswer Accuracy Rate: 75.34	ACC Rate: 80.34	0.5(mIoU+Acc): 69.66
+mIoU Contrib (NoAns/HasAns): 42.67/16.31 | PosHit@0.5/0.7: 31.07%/18.88%
+PureLoc | PosOnly-mIoU: 41.69 | R1@0.3/0.5/0.7: 56.34/39.43/24.20 | |ds|/D: 0.1829 | |de|/D: 0.2616 | W_ratio: 5.406
+Refusal | ECE: 0.0361 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8982/0.8966/0.8972/0.5000/0.5000/0.8455 | Fix/Break: 372/471
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 67.14%/50.90% | TrueTailRecall(forced/acc): 91.83%/65.88% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 31, Step 72478 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.85	Rank@1, IoU_ans=0.5: 57.87	Rank@1, IoU_ans=0.7: 51.50	mean IoU_ans: 58.57
+Noanswer Accuracy Rate: 83.93	Hasanswer Accuracy Rate: 77.19	ACC Rate: 80.56	0.5(mIoU+Acc): 69.57
+mIoU Contrib (NoAns/HasAns): 41.97/16.61 | PosHit@0.5/0.7: 31.80%/19.07%
+PureLoc | PosOnly-mIoU: 41.22 | R1@0.3/0.5/0.7: 56.36/39.12/23.86 | |ds|/D: 0.1926 | |de|/D: 0.2514 | W_ratio: 5.265
+Refusal | ECE: 0.0326 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8961/0.8952/0.8953/0.5000/0.5000/0.8262 | Fix/Break: 461/592
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 65.45%/51.41% | TrueTailRecall(forced/acc): 91.38%/68.73% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 32, Step 74816 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 64.47	Rank@1, IoU_ans=0.5: 57.29	Rank@1, IoU_ans=0.7: 50.85	mean IoU_ans: 58.07
+Noanswer Accuracy Rate: 81.01	Hasanswer Accuracy Rate: 81.31	ACC Rate: 81.16	0.5(mIoU+Acc): 69.61
+mIoU Contrib (NoAns/HasAns): 40.50/17.57 | PosHit@0.5/0.7: 33.57%/20.70%
+PureLoc | PosOnly-mIoU: 41.73 | R1@0.3/0.5/0.7: 56.88/39.80/24.61 | |ds|/D: 0.1870 | |de|/D: 0.2488 | W_ratio: 4.975
+Refusal | ECE: 0.0302 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8976/0.8966/0.8969/0.5000/0.5000/0.8356 | Fix/Break: 407/462
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 62.65%/50.63% | TrueTailRecall(forced/acc): 90.65%/71.49% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 33, Step 77154 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.24	Rank@1, IoU_ans=0.5: 58.60	Rank@1, IoU_ans=0.7: 52.39	mean IoU_ans: 59.26
+Noanswer Accuracy Rate: 85.34	Hasanswer Accuracy Rate: 75.81	ACC Rate: 80.58	0.5(mIoU+Acc): 69.92
+mIoU Contrib (NoAns/HasAns): 42.67/16.59 | PosHit@0.5/0.7: 31.85%/19.43%
+PureLoc | PosOnly-mIoU: 41.72 | R1@0.3/0.5/0.7: 56.57/39.73/24.39 | |ds|/D: 0.1842 | |de|/D: 0.2613 | W_ratio: 5.545
+Refusal | ECE: 0.0377 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8981/0.8973/0.8962/0.5000/0.5000/0.8337 | Fix/Break: 441/577
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 67.19%/51.17% | TrueTailRecall(forced/acc): 91.83%/68.29% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 34, Step 79492 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 64.51	Rank@1, IoU_ans=0.5: 57.60	Rank@1, IoU_ans=0.7: 51.19	mean IoU_ans: 58.33
+Noanswer Accuracy Rate: 81.61	Hasanswer Accuracy Rate: 80.83	ACC Rate: 81.22	0.5(mIoU+Acc): 69.78
+mIoU Contrib (NoAns/HasAns): 40.81/17.52 | PosHit@0.5/0.7: 33.58%/20.76%
+PureLoc | PosOnly-mIoU: 41.58 | R1@0.3/0.5/0.7: 56.03/39.58/24.54 | |ds|/D: 0.1842 | |de|/D: 0.2626 | W_ratio: 5.409
+Refusal | ECE: 0.0325 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8988/0.8980/0.8972/0.5000/0.5000/0.8392 | Fix/Break: 336/364
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 68.38%/56.15% | TrueTailRecall(forced/acc): 92.17%/74.59% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 35, Step 81830 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 64.56	Rank@1, IoU_ans=0.5: 57.51	Rank@1, IoU_ans=0.7: 50.92	mean IoU_ans: 58.19
+Noanswer Accuracy Rate: 82.13	Hasanswer Accuracy Rate: 79.85	ACC Rate: 80.99	0.5(mIoU+Acc): 69.59
+mIoU Contrib (NoAns/HasAns): 41.07/17.13 | PosHit@0.5/0.7: 32.88%/19.72%
+PureLoc | PosOnly-mIoU: 41.16 | R1@0.3/0.5/0.7: 56.35/39.21/23.63 | |ds|/D: 0.1919 | |de|/D: 0.2498 | W_ratio: 4.839
+Refusal | ECE: 0.0316 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8951/0.8947/0.8936/0.5000/0.5000/0.8264 | Fix/Break: 308/343
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 61.12%/48.62% | TrueTailRecall(forced/acc): 89.27%/68.19% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 36, Step 84168 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 63.96	Rank@1, IoU_ans=0.5: 57.56	Rank@1, IoU_ans=0.7: 51.62	mean IoU_ans: 58.34
+Noanswer Accuracy Rate: 84.36	Hasanswer Accuracy Rate: 76.08	ACC Rate: 80.22	0.5(mIoU+Acc): 69.28
+mIoU Contrib (NoAns/HasAns): 42.18/16.16 | PosHit@0.5/0.7: 30.77%/18.89%
+PureLoc | PosOnly-mIoU: 41.14 | R1@0.3/0.5/0.7: 55.19/39.24/24.28 | |ds|/D: 0.1899 | |de|/D: 0.2709 | W_ratio: 5.522
+Refusal | ECE: 0.0336 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8958/0.8947/0.8951/0.5000/0.5000/0.8384 | Fix/Break: 331/398
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 74.27%/58.67% | TrueTailRecall(forced/acc): 94.58%/67.90% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 37, Step 86506 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.77	Rank@1, IoU_ans=0.5: 57.83	Rank@1, IoU_ans=0.7: 51.43	mean IoU_ans: 58.63
+Noanswer Accuracy Rate: 82.20	Hasanswer Accuracy Rate: 80.70	ACC Rate: 81.45	0.5(mIoU+Acc): 70.04
+mIoU Contrib (NoAns/HasAns): 41.10/17.53 | PosHit@0.5/0.7: 33.47%/20.66%
+PureLoc | PosOnly-mIoU: 41.62 | R1@0.3/0.5/0.7: 56.14/39.63/24.27 | |ds|/D: 0.1863 | |de|/D: 0.2641 | W_ratio: 5.428
+Refusal | ECE: 0.0363 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9006/0.8995/0.8986/0.5000/0.5000/0.8338 | Fix/Break: 362/455
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 69.57%/55.82% | TrueTailRecall(forced/acc): 93.06%/74.59% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 38, Step 88844 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.06	Rank@1, IoU_ans=0.5: 57.97	Rank@1, IoU_ans=0.7: 51.73	mean IoU_ans: 58.83
+Noanswer Accuracy Rate: 83.64	Hasanswer Accuracy Rate: 78.23	ACC Rate: 80.94	0.5(mIoU+Acc): 69.89
+mIoU Contrib (NoAns/HasAns): 41.82/17.01 | PosHit@0.5/0.7: 32.30%/19.82%
+PureLoc | PosOnly-mIoU: 41.71 | R1@0.3/0.5/0.7: 56.76/39.40/24.28 | |ds|/D: 0.1866 | |de|/D: 0.2633 | W_ratio: 5.402
+Refusal | ECE: 0.0358 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8994/0.8985/0.8986/0.5000/0.5000/0.8415 | Fix/Break: 485/595
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 72.02%/56.59% | TrueTailRecall(forced/acc): 94.19%/70.21% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 39, Step 91182 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 64.96	Rank@1, IoU_ans=0.5: 58.14	Rank@1, IoU_ans=0.7: 52.04	mean IoU_ans: 58.99
+Noanswer Accuracy Rate: 84.86	Hasanswer Accuracy Rate: 76.75	ACC Rate: 80.81	0.5(mIoU+Acc): 69.90
+mIoU Contrib (NoAns/HasAns): 42.43/16.56 | PosHit@0.5/0.7: 31.43%/19.21%
+PureLoc | PosOnly-mIoU: 41.15 | R1@0.3/0.5/0.7: 55.81/38.80/23.88 | |ds|/D: 0.1908 | |de|/D: 0.2626 | W_ratio: 5.340
+Refusal | ECE: 0.0286 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8998/0.8990/0.8987/0.5000/0.5000/0.8389 | Fix/Break: 517/660
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 68.97%/54.02% | TrueTailRecall(forced/acc): 92.57%/69.13% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 40, Step 93520 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 64.43	Rank@1, IoU_ans=0.5: 57.67	Rank@1, IoU_ans=0.7: 51.21	mean IoU_ans: 58.28
+Noanswer Accuracy Rate: 82.21	Hasanswer Accuracy Rate: 81.17	ACC Rate: 81.69	0.5(mIoU+Acc): 69.98
+mIoU Contrib (NoAns/HasAns): 41.11/17.17 | PosHit@0.5/0.7: 33.12%/20.21%
+PureLoc | PosOnly-mIoU: 40.99 | R1@0.3/0.5/0.7: 55.55/39.48/24.22 | |ds|/D: 0.1848 | |de|/D: 0.2602 | W_ratio: 4.968
+Refusal | ECE: 0.0246 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9001/0.8993/0.8995/0.5000/0.5000/0.8464 | Fix/Break: 339/377
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 63.34%/51.56% | TrueTailRecall(forced/acc): 89.07%/70.36% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 41, Step 95858 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.00	Rank@1, IoU_ans=0.5: 57.97	Rank@1, IoU_ans=0.7: 51.35	mean IoU_ans: 58.49
+Noanswer Accuracy Rate: 82.00	Hasanswer Accuracy Rate: 80.27	ACC Rate: 81.14	0.5(mIoU+Acc): 69.81
+mIoU Contrib (NoAns/HasAns): 41.00/17.49 | PosHit@0.5/0.7: 33.94%/20.70%
+PureLoc | PosOnly-mIoU: 41.91 | R1@0.3/0.5/0.7: 57.27/40.37/24.70 | |ds|/D: 0.1819 | |de|/D: 0.2480 | W_ratio: 4.902
+Refusal | ECE: 0.0272 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8994/0.8981/0.8988/0.5000/0.5000/0.8392 | Fix/Break: 280/350
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 61.32%/48.46% | TrueTailRecall(forced/acc): 89.61%/69.52% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 42, Step 98196 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 64.61	Rank@1, IoU_ans=0.5: 58.03	Rank@1, IoU_ans=0.7: 52.12	mean IoU_ans: 58.79
+Noanswer Accuracy Rate: 84.90	Hasanswer Accuracy Rate: 76.27	ACC Rate: 80.58	0.5(mIoU+Acc): 69.69
+mIoU Contrib (NoAns/HasAns): 42.45/16.35 | PosHit@0.5/0.7: 31.17%/19.34%
+PureLoc | PosOnly-mIoU: 41.39 | R1@0.3/0.5/0.7: 55.69/39.48/24.69 | |ds|/D: 0.1849 | |de|/D: 0.2678 | W_ratio: 5.498
+Refusal | ECE: 0.0313 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8993/0.8982/0.8987/0.5000/0.5000/0.8403 | Fix/Break: 281/324
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 73.88%/56.83% | TrueTailRecall(forced/acc): 95.13%/68.39% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 43, Step 100534 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.37	Rank@1, IoU_ans=0.5: 57.93	Rank@1, IoU_ans=0.7: 51.40	mean IoU_ans: 58.81
+Noanswer Accuracy Rate: 82.54	Hasanswer Accuracy Rate: 80.42	ACC Rate: 81.48	0.5(mIoU+Acc): 70.15
+mIoU Contrib (NoAns/HasAns): 41.27/17.54 | PosHit@0.5/0.7: 33.31%/20.25%
+PureLoc | PosOnly-mIoU: 41.54 | R1@0.3/0.5/0.7: 56.92/39.11/23.71 | |ds|/D: 0.1871 | |de|/D: 0.2541 | W_ratio: 4.928
+Refusal | ECE: 0.0318 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9007/0.8997/0.9001/0.5000/0.5000/0.8328 | Fix/Break: 288/305
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 64.83%/51.30% | TrueTailRecall(forced/acc): 91.43%/70.61% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 44, Step 102872 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.21	Rank@1, IoU_ans=0.5: 58.21	Rank@1, IoU_ans=0.7: 51.59	mean IoU_ans: 58.69
+Noanswer Accuracy Rate: 81.89	Hasanswer Accuracy Rate: 80.51	ACC Rate: 81.20	0.5(mIoU+Acc): 69.94
+mIoU Contrib (NoAns/HasAns): 40.95/17.74 | PosHit@0.5/0.7: 34.52%/21.30%
+PureLoc | PosOnly-mIoU: 42.29 | R1@0.3/0.5/0.7: 57.67/40.97/25.15 | |ds|/D: 0.1814 | |de|/D: 0.2459 | W_ratio: 4.906
+Refusal | ECE: 0.0335 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8983/0.8978/0.8972/0.5000/0.5000/0.8364 | Fix/Break: 173/197
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 63.85%/51.26% | TrueTailRecall(forced/acc): 91.24%/72.08% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 45, Step 105210 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.27	Rank@1, IoU_ans=0.5: 58.17	Rank@1, IoU_ans=0.7: 51.93	mean IoU_ans: 59.04
+Noanswer Accuracy Rate: 84.00	Hasanswer Accuracy Rate: 79.37	ACC Rate: 81.68	0.5(mIoU+Acc): 70.36
+mIoU Contrib (NoAns/HasAns): 42.00/17.04 | PosHit@0.5/0.7: 32.34%/19.85%
+PureLoc | PosOnly-mIoU: 41.39 | R1@0.3/0.5/0.7: 56.28/39.44/24.23 | |ds|/D: 0.1897 | |de|/D: 0.2551 | W_ratio: 4.994
+Refusal | ECE: 0.0294 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9018/0.9001/0.9013/0.5000/0.5000/0.8456 | Fix/Break: 305/370
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 67.14%/54.17% | TrueTailRecall(forced/acc): 91.93%/70.46% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 46, Step 107548 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.82	Rank@1, IoU_ans=0.5: 57.72	Rank@1, IoU_ans=0.7: 51.51	mean IoU_ans: 58.65
+Noanswer Accuracy Rate: 83.69	Hasanswer Accuracy Rate: 78.17	ACC Rate: 80.93	0.5(mIoU+Acc): 69.79
+mIoU Contrib (NoAns/HasAns): 41.85/16.80 | PosHit@0.5/0.7: 31.76%/19.33%
+PureLoc | PosOnly-mIoU: 41.28 | R1@0.3/0.5/0.7: 56.24/38.77/23.66 | |ds|/D: 0.1867 | |de|/D: 0.2591 | W_ratio: 4.984
+Refusal | ECE: 0.0288 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8994/0.8985/0.8988/0.5000/0.5000/0.8541 | Fix/Break: 356/421
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 65.60%/52.74% | TrueTailRecall(forced/acc): 91.63%/70.65% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 47, Step 109886 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 64.86	Rank@1, IoU_ans=0.5: 58.19	Rank@1, IoU_ans=0.7: 52.07	mean IoU_ans: 58.87
+Noanswer Accuracy Rate: 84.17	Hasanswer Accuracy Rate: 77.91	ACC Rate: 81.04	0.5(mIoU+Acc): 69.95
+mIoU Contrib (NoAns/HasAns): 42.09/16.78 | PosHit@0.5/0.7: 32.21%/19.97%
+PureLoc | PosOnly-mIoU: 40.66 | R1@0.3/0.5/0.7: 55.18/38.78/23.60 | |ds|/D: 0.1892 | |de|/D: 0.2589 | W_ratio: 4.812
+Refusal | ECE: 0.0320 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8976/0.8966/0.8962/0.5000/0.5000/0.8391 | Fix/Break: 315/337
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 66.64%/51.96% | TrueTailRecall(forced/acc): 91.73%/68.69% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 48, Step 112224 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.95	Rank@1, IoU_ans=0.5: 57.91	Rank@1, IoU_ans=0.7: 51.39	mean IoU_ans: 58.62
+Noanswer Accuracy Rate: 82.03	Hasanswer Accuracy Rate: 80.82	ACC Rate: 81.43	0.5(mIoU+Acc): 70.02
+mIoU Contrib (NoAns/HasAns): 41.01/17.60 | PosHit@0.5/0.7: 33.79%/20.76%
+PureLoc | PosOnly-mIoU: 42.14 | R1@0.3/0.5/0.7: 57.16/40.36/24.74 | |ds|/D: 0.1831 | |de|/D: 0.2614 | W_ratio: 5.328
+Refusal | ECE: 0.0383 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8993/0.8985/0.8963/0.5000/0.5000/0.8499 | Fix/Break: 443/456
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 67.54%/54.87% | TrueTailRecall(forced/acc): 92.22%/71.34% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 49, Step 114562 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 64.82	Rank@1, IoU_ans=0.5: 58.14	Rank@1, IoU_ans=0.7: 51.98	mean IoU_ans: 58.78
+Noanswer Accuracy Rate: 83.44	Hasanswer Accuracy Rate: 78.89	ACC Rate: 81.16	0.5(mIoU+Acc): 69.97
+mIoU Contrib (NoAns/HasAns): 41.72/17.06 | PosHit@0.5/0.7: 32.85%/20.53%
+PureLoc | PosOnly-mIoU: 41.66 | R1@0.3/0.5/0.7: 56.36/39.86/25.03 | |ds|/D: 0.1846 | |de|/D: 0.2585 | W_ratio: 4.922
+Refusal | ECE: 0.0264 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9009/0.8997/0.9001/0.5000/0.5000/0.8463 | Fix/Break: 218/272
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 66.04%/53.36% | TrueTailRecall(forced/acc): 91.09%/70.01% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 50, Step 116900 [v2-B2 @thr=0.28]:
+Rank@1, IoU_ans=0.3: 65.43	Rank@1, IoU_ans=0.5: 58.83	Rank@1, IoU_ans=0.7: 52.67	mean IoU_ans: 59.55
+Noanswer Accuracy Rate: 86.58	Hasanswer Accuracy Rate: 75.18	ACC Rate: 80.88	0.5(mIoU+Acc): 70.21
+mIoU Contrib (NoAns/HasAns): 43.29/16.25 | PosHit@0.5/0.7: 31.08%/18.76%
+PureLoc | PosOnly-mIoU: 41.30 | R1@0.3/0.5/0.7: 55.88/39.52/23.80 | |ds|/D: 0.1845 | |de|/D: 0.2598 | W_ratio: 4.999
+Refusal | ECE: 0.0347 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9017/0.9005/0.9009/0.5000/0.5000/0.8542 | Fix/Break: 524/679
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 66.63%/50.58% | TrueTailRecall(forced/acc): 92.27%/64.94% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 51, Step 119238 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.28	Rank@1, IoU_ans=0.5: 58.75	Rank@1, IoU_ans=0.7: 52.30	mean IoU_ans: 59.17
+Noanswer Accuracy Rate: 84.61	Hasanswer Accuracy Rate: 77.52	ACC Rate: 81.06	0.5(mIoU+Acc): 70.12
+mIoU Contrib (NoAns/HasAns): 42.30/16.87 | PosHit@0.5/0.7: 32.88%/19.99%
+PureLoc | PosOnly-mIoU: 41.68 | R1@0.3/0.5/0.7: 56.33/40.50/24.82 | |ds|/D: 0.1885 | |de|/D: 0.2516 | W_ratio: 4.783
+Refusal | ECE: 0.0334 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8995/0.8981/0.8990/0.5000/0.5000/0.8334 | Fix/Break: 203/244
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 65.71%/51.73% | TrueTailRecall(forced/acc): 90.69%/66.27% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 52, Step 121576 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.24	Rank@1, IoU_ans=0.5: 58.55	Rank@1, IoU_ans=0.7: 52.28	mean IoU_ans: 59.16
+Noanswer Accuracy Rate: 84.60	Hasanswer Accuracy Rate: 77.66	ACC Rate: 81.13	0.5(mIoU+Acc): 70.14
+mIoU Contrib (NoAns/HasAns): 42.30/16.86 | PosHit@0.5/0.7: 32.50%/19.97%
+PureLoc | PosOnly-mIoU: 41.25 | R1@0.3/0.5/0.7: 55.88/39.75/24.35 | |ds|/D: 0.1827 | |de|/D: 0.2573 | W_ratio: 4.813
+Refusal | ECE: 0.0330 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9011/0.8998/0.9005/0.5000/0.5000/0.8447 | Fix/Break: 330/411
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 63.86%/49.91% | TrueTailRecall(forced/acc): 90.84%/67.55% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 53, Step 123914 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 66.21	Rank@1, IoU_ans=0.5: 59.25	Rank@1, IoU_ans=0.7: 52.66	mean IoU_ans: 59.64
+Noanswer Accuracy Rate: 84.42	Hasanswer Accuracy Rate: 78.40	ACC Rate: 81.41	0.5(mIoU+Acc): 70.53
+mIoU Contrib (NoAns/HasAns): 42.21/17.43 | PosHit@0.5/0.7: 34.08%/20.90%
+PureLoc | PosOnly-mIoU: 42.38 | R1@0.3/0.5/0.7: 58.01/41.23/25.37 | |ds|/D: 0.1820 | |de|/D: 0.2445 | W_ratio: 4.691
+Refusal | ECE: 0.0245 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9032/0.9015/0.9027/0.5000/0.5000/0.8336 | Fix/Break: 265/325
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 60.29%/46.62% | TrueTailRecall(forced/acc): 89.51%/67.50% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 54, Step 126252 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.58	Rank@1, IoU_ans=0.5: 58.58	Rank@1, IoU_ans=0.7: 52.17	mean IoU_ans: 59.22
+Noanswer Accuracy Rate: 83.74	Hasanswer Accuracy Rate: 78.91	ACC Rate: 81.32	0.5(mIoU+Acc): 70.27
+mIoU Contrib (NoAns/HasAns): 41.87/17.35 | PosHit@0.5/0.7: 33.43%/20.61%
+PureLoc | PosOnly-mIoU: 42.03 | R1@0.3/0.5/0.7: 57.20/40.29/24.87 | |ds|/D: 0.1874 | |de|/D: 0.2546 | W_ratio: 5.083
+Refusal | ECE: 0.0307 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9013/0.8996/0.9005/0.5000/0.5000/0.8495 | Fix/Break: 239/279
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 63.58%/50.42% | TrueTailRecall(forced/acc): 91.33%/70.31% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 55, Step 128590 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.45	Rank@1, IoU_ans=0.5: 58.73	Rank@1, IoU_ans=0.7: 52.48	mean IoU_ans: 59.17
+Noanswer Accuracy Rate: 84.38	Hasanswer Accuracy Rate: 77.69	ACC Rate: 81.04	0.5(mIoU+Acc): 70.10
+mIoU Contrib (NoAns/HasAns): 42.19/16.98 | PosHit@0.5/0.7: 33.09%/20.59%
+PureLoc | PosOnly-mIoU: 41.46 | R1@0.3/0.5/0.7: 56.65/40.14/24.99 | |ds|/D: 0.1816 | |de|/D: 0.2448 | W_ratio: 4.397
+Refusal | ECE: 0.0276 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9017/0.9006/0.9008/0.5000/0.5000/0.8391 | Fix/Break: 202/269
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 57.40%/43.87% | TrueTailRecall(forced/acc): 87.44%/65.19% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 56, Step 130928 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 64.95	Rank@1, IoU_ans=0.5: 57.83	Rank@1, IoU_ans=0.7: 51.30	mean IoU_ans: 58.50
+Noanswer Accuracy Rate: 82.15	Hasanswer Accuracy Rate: 80.43	ACC Rate: 81.29	0.5(mIoU+Acc): 69.90
+mIoU Contrib (NoAns/HasAns): 41.08/17.42 | PosHit@0.5/0.7: 33.50%/20.44%
+PureLoc | PosOnly-mIoU: 41.97 | R1@0.3/0.5/0.7: 57.32/40.15/24.57 | |ds|/D: 0.1835 | |de|/D: 0.2540 | W_ratio: 5.094
+Refusal | ECE: 0.0328 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8990/0.8979/0.8984/0.5000/0.5000/0.8473 | Fix/Break: 155/202
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 64.26%/51.27% | TrueTailRecall(forced/acc): 91.58%/71.54% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 57, Step 133266 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.33	Rank@1, IoU_ans=0.5: 58.29	Rank@1, IoU_ans=0.7: 51.88	mean IoU_ans: 58.80
+Noanswer Accuracy Rate: 83.28	Hasanswer Accuracy Rate: 79.41	ACC Rate: 81.35	0.5(mIoU+Acc): 70.07
+mIoU Contrib (NoAns/HasAns): 41.64/17.16 | PosHit@0.5/0.7: 33.31%/20.47%
+PureLoc | PosOnly-mIoU: 41.83 | R1@0.3/0.5/0.7: 57.41/40.69/25.11 | |ds|/D: 0.1820 | |de|/D: 0.2414 | W_ratio: 4.212
+Refusal | ECE: 0.0333 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9011/0.9000/0.9005/0.5000/0.5000/0.8343 | Fix/Break: 289/368
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 58.70%/46.99% | TrueTailRecall(forced/acc): 88.48%/67.11% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 58, Step 135604 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.56	Rank@1, IoU_ans=0.5: 59.15	Rank@1, IoU_ans=0.7: 52.75	mean IoU_ans: 59.44
+Noanswer Accuracy Rate: 85.04	Hasanswer Accuracy Rate: 77.84	ACC Rate: 81.44	0.5(mIoU+Acc): 70.44
+mIoU Contrib (NoAns/HasAns): 42.52/16.91 | PosHit@0.5/0.7: 33.25%/20.45%
+PureLoc | PosOnly-mIoU: 41.41 | R1@0.3/0.5/0.7: 56.34/40.54/24.90 | |ds|/D: 0.1824 | |de|/D: 0.2459 | W_ratio: 4.361
+Refusal | ECE: 0.0372 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9026/0.9012/0.9014/0.5000/0.5000/0.8403 | Fix/Break: 329/356
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 57.51%/44.53% | TrueTailRecall(forced/acc): 87.20%/65.29% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 59, Step 137942 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 64.82	Rank@1, IoU_ans=0.5: 57.90	Rank@1, IoU_ans=0.7: 51.74	mean IoU_ans: 58.65
+Noanswer Accuracy Rate: 83.16	Hasanswer Accuracy Rate: 79.60	ACC Rate: 81.38	0.5(mIoU+Acc): 70.02
+mIoU Contrib (NoAns/HasAns): 41.58/17.07 | PosHit@0.5/0.7: 32.63%/20.31%
+PureLoc | PosOnly-mIoU: 41.31 | R1@0.3/0.5/0.7: 56.06/39.51/24.57 | |ds|/D: 0.1855 | |de|/D: 0.2614 | W_ratio: 4.973
+Refusal | ECE: 0.0295 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9010/0.9008/0.8998/0.5000/0.5000/0.8461 | Fix/Break: 197/247
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 66.94%/53.77% | TrueTailRecall(forced/acc): 92.02%/70.36% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 60, Step 140280 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 66.38	Rank@1, IoU_ans=0.5: 59.41	Rank@1, IoU_ans=0.7: 52.78	mean IoU_ans: 59.80
+Noanswer Accuracy Rate: 83.67	Hasanswer Accuracy Rate: 80.27	ACC Rate: 81.97	0.5(mIoU+Acc): 70.88
+mIoU Contrib (NoAns/HasAns): 41.83/17.96 | PosHit@0.5/0.7: 35.15%/21.88%
+PureLoc | PosOnly-mIoU: 42.60 | R1@0.3/0.5/0.7: 58.23/41.51/25.63 | |ds|/D: 0.1794 | |de|/D: 0.2422 | W_ratio: 4.515
+Refusal | ECE: 0.0281 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9042/0.9026/0.9034/0.5000/0.5000/0.8355 | Fix/Break: 132/120
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 61.02%/48.89% | TrueTailRecall(forced/acc): 90.74%/71.15% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 61, Step 142618 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 58.89	Rank@1, IoU_ans=0.7: 52.80	mean IoU_ans: 59.48
+Noanswer Accuracy Rate: 85.54	Hasanswer Accuracy Rate: 76.68	ACC Rate: 81.11	0.5(mIoU+Acc): 70.29
+mIoU Contrib (NoAns/HasAns): 42.77/16.71 | PosHit@0.5/0.7: 32.25%/20.07%
+PureLoc | PosOnly-mIoU: 41.18 | R1@0.3/0.5/0.7: 55.63/39.61/24.57 | |ds|/D: 0.1902 | |de|/D: 0.2578 | W_ratio: 5.061
+Refusal | ECE: 0.0335 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9019/0.9007/0.9008/0.5000/0.5000/0.8482 | Fix/Break: 266/302
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 63.88%/49.45% | TrueTailRecall(forced/acc): 89.96%/67.70% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 62, Step 144956 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.06	Rank@1, IoU_ans=0.5: 58.28	Rank@1, IoU_ans=0.7: 51.67	mean IoU_ans: 58.58
+Noanswer Accuracy Rate: 81.79	Hasanswer Accuracy Rate: 81.13	ACC Rate: 81.46	0.5(mIoU+Acc): 70.02
+mIoU Contrib (NoAns/HasAns): 40.89/17.69 | PosHit@0.5/0.7: 34.76%/21.55%
+PureLoc | PosOnly-mIoU: 41.52 | R1@0.3/0.5/0.7: 56.74/40.62/24.93 | |ds|/D: 0.1861 | |de|/D: 0.2473 | W_ratio: 4.194
+Refusal | ECE: 0.0297 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.8978/0.8973/0.8968/0.5000/0.5000/0.8366 | Fix/Break: 107/88
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 59.73%/48.24% | TrueTailRecall(forced/acc): 88.68%/70.41% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 63, Step 147294 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.29	Rank@1, IoU_ans=0.5: 58.50	Rank@1, IoU_ans=0.7: 51.73	mean IoU_ans: 58.75
+Noanswer Accuracy Rate: 82.67	Hasanswer Accuracy Rate: 80.50	ACC Rate: 81.59	0.5(mIoU+Acc): 70.17
+mIoU Contrib (NoAns/HasAns): 41.34/17.42 | PosHit@0.5/0.7: 34.33%/20.78%
+PureLoc | PosOnly-mIoU: 41.42 | R1@0.3/0.5/0.7: 56.70/40.54/24.95 | |ds|/D: 0.1873 | |de|/D: 0.2405 | W_ratio: 4.213
+Refusal | ECE: 0.0321 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9010/0.8996/0.9001/0.5000/0.5000/0.8351 | Fix/Break: 130/164
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 58.01%/45.45% | TrueTailRecall(forced/acc): 88.48%/68.73% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 64, Step 149632 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.06	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 51.77	mean IoU_ans: 58.67
+Noanswer Accuracy Rate: 83.40	Hasanswer Accuracy Rate: 79.22	ACC Rate: 81.31	0.5(mIoU+Acc): 69.99
+mIoU Contrib (NoAns/HasAns): 41.70/16.97 | PosHit@0.5/0.7: 33.39%/20.14%
+PureLoc | PosOnly-mIoU: 40.84 | R1@0.3/0.5/0.7: 56.00/39.92/24.05 | |ds|/D: 0.1872 | |de|/D: 0.2365 | W_ratio: 3.945
+Refusal | ECE: 0.0260 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9001/0.8978/0.8987/0.5000/0.5000/0.8381 | Fix/Break: 296/180
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 52.87%/41.40% | TrueTailRecall(forced/acc): 85.28%/66.52% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 65, Step 151970 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.46	Rank@1, IoU_ans=0.5: 58.62	Rank@1, IoU_ans=0.7: 51.86	mean IoU_ans: 58.98
+Noanswer Accuracy Rate: 83.03	Hasanswer Accuracy Rate: 80.31	ACC Rate: 81.67	0.5(mIoU+Acc): 70.32
+mIoU Contrib (NoAns/HasAns): 41.51/17.47 | PosHit@0.5/0.7: 34.22%/20.70%
+PureLoc | PosOnly-mIoU: 41.80 | R1@0.3/0.5/0.7: 57.27/40.78/24.53 | |ds|/D: 0.1869 | |de|/D: 0.2394 | W_ratio: 4.578
+Refusal | ECE: 0.0297 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9015/0.8997/0.9007/0.5000/0.5000/0.8412 | Fix/Break: 123/114
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 54.75%/44.11% | TrueTailRecall(forced/acc): 86.16%/67.90% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 66, Step 154308 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.71	Rank@1, IoU_ans=0.5: 58.93	Rank@1, IoU_ans=0.7: 52.41	mean IoU_ans: 59.37
+Noanswer Accuracy Rate: 83.77	Hasanswer Accuracy Rate: 79.22	ACC Rate: 81.49	0.5(mIoU+Acc): 70.43
+mIoU Contrib (NoAns/HasAns): 41.89/17.49 | PosHit@0.5/0.7: 34.09%/21.06%
+PureLoc | PosOnly-mIoU: 42.35 | R1@0.3/0.5/0.7: 57.68/41.09/25.52 | |ds|/D: 0.1804 | |de|/D: 0.2415 | W_ratio: 4.502
+Refusal | ECE: 0.0283 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9020/0.8999/0.9016/0.5000/0.5000/0.8447 | Fix/Break: 157/162
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 55.94%/44.20% | TrueTailRecall(forced/acc): 86.21%/65.29% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 67, Step 156646 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.79	Rank@1, IoU_ans=0.5: 59.17	Rank@1, IoU_ans=0.7: 52.59	mean IoU_ans: 59.40
+Noanswer Accuracy Rate: 84.12	Hasanswer Accuracy Rate: 78.82	ACC Rate: 81.47	0.5(mIoU+Acc): 70.44
+mIoU Contrib (NoAns/HasAns): 42.06/17.35 | PosHit@0.5/0.7: 34.22%/21.07%
+PureLoc | PosOnly-mIoU: 41.75 | R1@0.3/0.5/0.7: 56.96/41.07/25.01 | |ds|/D: 0.1823 | |de|/D: 0.2408 | W_ratio: 4.248
+Refusal | ECE: 0.0284 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9019/0.9006/0.9010/0.5000/0.5000/0.8419 | Fix/Break: 140/142
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 56.12%/43.54% | TrueTailRecall(forced/acc): 86.51%/66.37% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 68, Step 158984 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.63	Rank@1, IoU_ans=0.5: 58.97	Rank@1, IoU_ans=0.7: 52.51	mean IoU_ans: 59.26
+Noanswer Accuracy Rate: 84.18	Hasanswer Accuracy Rate: 78.23	ACC Rate: 81.21	0.5(mIoU+Acc): 70.23
+mIoU Contrib (NoAns/HasAns): 42.09/17.17 | PosHit@0.5/0.7: 33.77%/20.83%
+PureLoc | PosOnly-mIoU: 41.87 | R1@0.3/0.5/0.7: 57.39/41.15/25.28 | |ds|/D: 0.1786 | |de|/D: 0.2382 | W_ratio: 4.051
+Refusal | ECE: 0.0287 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9004/0.8978/0.8996/0.5000/0.5000/0.8321 | Fix/Break: 215/130
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.54%/41.55% | TrueTailRecall(forced/acc): 85.52%/65.34% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 69, Step 161322 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.51	Rank@1, IoU_ans=0.5: 59.08	Rank@1, IoU_ans=0.7: 52.85	mean IoU_ans: 59.52
+Noanswer Accuracy Rate: 86.33	Hasanswer Accuracy Rate: 75.41	ACC Rate: 80.87	0.5(mIoU+Acc): 70.20
+mIoU Contrib (NoAns/HasAns): 43.16/16.36 | PosHit@0.5/0.7: 31.83%/19.37%
+PureLoc | PosOnly-mIoU: 41.52 | R1@0.3/0.5/0.7: 56.50/40.39/24.76 | |ds|/D: 0.1866 | |de|/D: 0.2433 | W_ratio: 4.407
+Refusal | ECE: 0.0267 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9012/0.8992/0.9003/0.5000/0.5000/0.8416 | Fix/Break: 348/431
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 56.91%/43.42% | TrueTailRecall(forced/acc): 86.51%/62.53% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 70, Step 163660 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.78	Rank@1, IoU_ans=0.5: 59.21	Rank@1, IoU_ans=0.7: 52.84	mean IoU_ans: 59.57
+Noanswer Accuracy Rate: 85.93	Hasanswer Accuracy Rate: 76.71	ACC Rate: 81.32	0.5(mIoU+Acc): 70.44
+mIoU Contrib (NoAns/HasAns): 42.96/16.60 | PosHit@0.5/0.7: 32.49%/19.75%
+PureLoc | PosOnly-mIoU: 41.28 | R1@0.3/0.5/0.7: 56.51/40.15/24.56 | |ds|/D: 0.1844 | |de|/D: 0.2408 | W_ratio: 4.333
+Refusal | ECE: 0.0308 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9026/0.9010/0.9014/0.5000/0.5000/0.8329 | Fix/Break: 350/442
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 52.71%/39.37% | TrueTailRecall(forced/acc): 83.90%/61.05% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 71, Step 165998 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.14	Rank@1, IoU_ans=0.5: 58.56	Rank@1, IoU_ans=0.7: 51.79	mean IoU_ans: 58.74
+Noanswer Accuracy Rate: 82.49	Hasanswer Accuracy Rate: 81.09	ACC Rate: 81.79	0.5(mIoU+Acc): 70.26
+mIoU Contrib (NoAns/HasAns): 41.24/17.50 | PosHit@0.5/0.7: 34.63%/21.10%
+PureLoc | PosOnly-mIoU: 41.39 | R1@0.3/0.5/0.7: 56.18/40.73/24.93 | |ds|/D: 0.1836 | |de|/D: 0.2464 | W_ratio: 4.241
+Refusal | ECE: 0.0253 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9016/0.8998/0.9007/0.5000/0.5000/0.8391 | Fix/Break: 116/112
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 57.66%/47.26% | TrueTailRecall(forced/acc): 86.26%/67.85% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 72, Step 168336 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.35	Rank@1, IoU_ans=0.5: 58.77	Rank@1, IoU_ans=0.7: 52.23	mean IoU_ans: 59.09
+Noanswer Accuracy Rate: 83.25	Hasanswer Accuracy Rate: 80.17	ACC Rate: 81.71	0.5(mIoU+Acc): 70.40
+mIoU Contrib (NoAns/HasAns): 41.63/17.46 | PosHit@0.5/0.7: 34.28%/21.20%
+PureLoc | PosOnly-mIoU: 41.95 | R1@0.3/0.5/0.7: 56.90/40.88/25.19 | |ds|/D: 0.1831 | |de|/D: 0.2386 | W_ratio: 4.283
+Refusal | ECE: 0.0244 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9013/0.8997/0.9005/0.5000/0.5000/0.8366 | Fix/Break: 139/141
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 55.47%/44.08% | TrueTailRecall(forced/acc): 86.12%/66.62% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 73, Step 170674 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.63	Rank@1, IoU_ans=0.5: 59.08	Rank@1, IoU_ans=0.7: 52.82	mean IoU_ans: 59.52
+Noanswer Accuracy Rate: 85.18	Hasanswer Accuracy Rate: 78.21	ACC Rate: 81.70	0.5(mIoU+Acc): 70.61
+mIoU Contrib (NoAns/HasAns): 42.59/16.93 | PosHit@0.5/0.7: 32.99%/20.45%
+PureLoc | PosOnly-mIoU: 41.58 | R1@0.3/0.5/0.7: 56.57/40.54/25.08 | |ds|/D: 0.1804 | |de|/D: 0.2480 | W_ratio: 4.334
+Refusal | ECE: 0.0316 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9047/0.9027/0.9039/0.5000/0.5000/0.8432 | Fix/Break: 271/337
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 58.48%/45.78% | TrueTailRecall(forced/acc): 87.99%/66.62% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 74, Step 173012 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.64	Rank@1, IoU_ans=0.5: 59.00	Rank@1, IoU_ans=0.7: 52.68	mean IoU_ans: 59.35
+Noanswer Accuracy Rate: 84.65	Hasanswer Accuracy Rate: 78.37	ACC Rate: 81.51	0.5(mIoU+Acc): 70.43
+mIoU Contrib (NoAns/HasAns): 42.33/17.02 | PosHit@0.5/0.7: 33.35%/20.70%
+PureLoc | PosOnly-mIoU: 41.65 | R1@0.3/0.5/0.7: 56.72/40.58/25.35 | |ds|/D: 0.1873 | |de|/D: 0.2386 | W_ratio: 4.143
+Refusal | ECE: 0.0285 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9039/0.9024/0.9029/0.5000/0.5000/0.8399 | Fix/Break: 216/245
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 51.09%/40.06% | TrueTailRecall(forced/acc): 83.36%/63.27% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 75, Step 175350 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.66	Rank@1, IoU_ans=0.5: 58.88	Rank@1, IoU_ans=0.7: 52.63	mean IoU_ans: 59.34
+Noanswer Accuracy Rate: 83.87	Hasanswer Accuracy Rate: 79.42	ACC Rate: 81.65	0.5(mIoU+Acc): 70.50
+mIoU Contrib (NoAns/HasAns): 41.94/17.40 | PosHit@0.5/0.7: 33.88%/21.38%
+PureLoc | PosOnly-mIoU: 41.78 | R1@0.3/0.5/0.7: 56.93/40.81/25.37 | |ds|/D: 0.1820 | |de|/D: 0.2381 | W_ratio: 4.104
+Refusal | ECE: 0.0327 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9011/0.8997/0.8998/0.5000/0.5000/0.8392 | Fix/Break: 200/129
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.39%/42.54% | TrueTailRecall(forced/acc): 84.39%/64.80% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 76, Step 177688 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.06	Rank@1, IoU_ans=0.5: 58.66	Rank@1, IoU_ans=0.7: 52.31	mean IoU_ans: 58.97
+Noanswer Accuracy Rate: 84.24	Hasanswer Accuracy Rate: 78.03	ACC Rate: 81.13	0.5(mIoU+Acc): 70.05
+mIoU Contrib (NoAns/HasAns): 42.12/16.85 | PosHit@0.5/0.7: 33.09%/20.37%
+PureLoc | PosOnly-mIoU: 41.06 | R1@0.3/0.5/0.7: 55.80/40.21/24.69 | |ds|/D: 0.1850 | |de|/D: 0.2407 | W_ratio: 3.891
+Refusal | ECE: 0.0258 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9007/0.8995/0.8999/0.5000/0.5000/0.8450 | Fix/Break: 128/123
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.39%/41.22% | TrueTailRecall(forced/acc): 85.87%/64.01% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 77, Step 180026 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.17	Rank@1, IoU_ans=0.5: 58.09	Rank@1, IoU_ans=0.7: 51.39	mean IoU_ans: 58.54
+Noanswer Accuracy Rate: 81.16	Hasanswer Accuracy Rate: 82.62	ACC Rate: 81.89	0.5(mIoU+Acc): 70.21
+mIoU Contrib (NoAns/HasAns): 40.58/17.96 | PosHit@0.5/0.7: 35.02%/21.63%
+PureLoc | PosOnly-mIoU: 41.58 | R1@0.3/0.5/0.7: 56.75/40.33/24.74 | |ds|/D: 0.1888 | |de|/D: 0.2379 | W_ratio: 4.280
+Refusal | ECE: 0.0320 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9011/0.8991/0.8996/0.5000/0.5000/0.8389 | Fix/Break: 143/108
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.59%/43.11% | TrueTailRecall(forced/acc): 85.13%/67.16% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 78, Step 182364 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.48	Rank@1, IoU_ans=0.5: 58.65	Rank@1, IoU_ans=0.7: 52.48	mean IoU_ans: 59.14
+Noanswer Accuracy Rate: 84.95	Hasanswer Accuracy Rate: 77.36	ACC Rate: 81.16	0.5(mIoU+Acc): 70.15
+mIoU Contrib (NoAns/HasAns): 42.48/16.66 | PosHit@0.5/0.7: 32.34%/20.00%
+PureLoc | PosOnly-mIoU: 41.02 | R1@0.3/0.5/0.7: 56.46/39.79/24.29 | |ds|/D: 0.1848 | |de|/D: 0.2320 | W_ratio: 3.884
+Refusal | ECE: 0.0264 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9013/0.9001/0.8998/0.5000/0.5000/0.8348 | Fix/Break: 155/149
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 44.56%/33.25% | TrueTailRecall(forced/acc): 78.24%/58.99% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 79, Step 184702 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.95	Rank@1, IoU_ans=0.5: 58.83	Rank@1, IoU_ans=0.7: 52.49	mean IoU_ans: 59.42
+Noanswer Accuracy Rate: 84.00	Hasanswer Accuracy Rate: 78.93	ACC Rate: 81.47	0.5(mIoU+Acc): 70.44
+mIoU Contrib (NoAns/HasAns): 42.00/17.42 | PosHit@0.5/0.7: 33.66%/20.99%
+PureLoc | PosOnly-mIoU: 42.15 | R1@0.3/0.5/0.7: 57.91/40.54/25.03 | |ds|/D: 0.1869 | |de|/D: 0.2418 | W_ratio: 4.807
+Refusal | ECE: 0.0285 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9021/0.8992/0.9008/0.5000/0.5000/0.8387 | Fix/Break: 211/140
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 55.46%/42.96% | TrueTailRecall(forced/acc): 85.87%/65.88% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 80, Step 187040 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.51	Rank@1, IoU_ans=0.5: 58.73	Rank@1, IoU_ans=0.7: 52.49	mean IoU_ans: 59.11
+Noanswer Accuracy Rate: 83.59	Hasanswer Accuracy Rate: 79.38	ACC Rate: 81.48	0.5(mIoU+Acc): 70.29
+mIoU Contrib (NoAns/HasAns): 41.79/17.31 | PosHit@0.5/0.7: 33.88%/21.40%
+PureLoc | PosOnly-mIoU: 41.46 | R1@0.3/0.5/0.7: 56.62/40.47/25.43 | |ds|/D: 0.1865 | |de|/D: 0.2375 | W_ratio: 4.026
+Refusal | ECE: 0.0286 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9018/0.8999/0.9006/0.5000/0.5000/0.8353 | Fix/Break: 164/155
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.51%/41.31% | TrueTailRecall(forced/acc): 85.13%/64.89% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 81, Step 189378 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.49	Rank@1, IoU_ans=0.5: 58.72	Rank@1, IoU_ans=0.7: 52.28	mean IoU_ans: 59.08
+Noanswer Accuracy Rate: 84.14	Hasanswer Accuracy Rate: 79.07	ACC Rate: 81.60	0.5(mIoU+Acc): 70.34
+mIoU Contrib (NoAns/HasAns): 42.07/17.01 | PosHit@0.5/0.7: 33.31%/20.43%
+PureLoc | PosOnly-mIoU: 41.61 | R1@0.3/0.5/0.7: 57.08/40.76/25.14 | |ds|/D: 0.1797 | |de|/D: 0.2375 | W_ratio: 4.079
+Refusal | ECE: 0.0278 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9025/0.9012/0.9008/0.5000/0.5000/0.8470 | Fix/Break: 148/125
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 49.04%/38.61% | TrueTailRecall(forced/acc): 81.63%/62.48% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 82, Step 191716 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.50	Rank@1, IoU_ans=0.5: 58.91	Rank@1, IoU_ans=0.7: 52.64	mean IoU_ans: 59.29
+Noanswer Accuracy Rate: 85.43	Hasanswer Accuracy Rate: 77.15	ACC Rate: 81.29	0.5(mIoU+Acc): 70.29
+mIoU Contrib (NoAns/HasAns): 42.72/16.58 | PosHit@0.5/0.7: 32.39%/19.84%
+PureLoc | PosOnly-mIoU: 40.83 | R1@0.3/0.5/0.7: 55.79/39.66/24.29 | |ds|/D: 0.1859 | |de|/D: 0.2401 | W_ratio: 4.015
+Refusal | ECE: 0.0350 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9014/0.8992/0.9002/0.5000/0.5000/0.8472 | Fix/Break: 228/282
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 50.06%/37.62% | TrueTailRecall(forced/acc): 81.78%/59.97% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 83, Step 194054 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 66.12	Rank@1, IoU_ans=0.5: 59.77	Rank@1, IoU_ans=0.7: 53.49	mean IoU_ans: 60.03
+Noanswer Accuracy Rate: 86.83	Hasanswer Accuracy Rate: 75.67	ACC Rate: 81.25	0.5(mIoU+Acc): 70.64
+mIoU Contrib (NoAns/HasAns): 43.42/16.61 | PosHit@0.5/0.7: 32.71%/20.14%
+PureLoc | PosOnly-mIoU: 41.97 | R1@0.3/0.5/0.7: 57.09/41.20/25.58 | |ds|/D: 0.1845 | |de|/D: 0.2400 | W_ratio: 4.330
+Refusal | ECE: 0.0279 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.9005/0.9018/0.5000/0.5000/0.8401 | Fix/Break: 189/208
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 56.16%/41.84% | TrueTailRecall(forced/acc): 88.23%/63.22% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 84, Step 196392 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.25	Rank@1, IoU_ans=0.5: 58.53	Rank@1, IoU_ans=0.7: 52.14	mean IoU_ans: 58.97
+Noanswer Accuracy Rate: 83.44	Hasanswer Accuracy Rate: 80.03	ACC Rate: 81.74	0.5(mIoU+Acc): 70.35
+mIoU Contrib (NoAns/HasAns): 41.72/17.25 | PosHit@0.5/0.7: 33.63%/20.85%
+PureLoc | PosOnly-mIoU: 41.29 | R1@0.3/0.5/0.7: 56.30/40.06/24.80 | |ds|/D: 0.1880 | |de|/D: 0.2411 | W_ratio: 4.184
+Refusal | ECE: 0.0274 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.9005/0.9019/0.5000/0.5000/0.8507 | Fix/Break: 150/121
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 50.60%/40.43% | TrueTailRecall(forced/acc): 82.87%/64.60% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 85, Step 198730 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.76	Rank@1, IoU_ans=0.5: 59.18	Rank@1, IoU_ans=0.7: 52.73	mean IoU_ans: 59.46
+Noanswer Accuracy Rate: 84.47	Hasanswer Accuracy Rate: 78.84	ACC Rate: 81.66	0.5(mIoU+Acc): 70.56
+mIoU Contrib (NoAns/HasAns): 42.24/17.22 | PosHit@0.5/0.7: 33.89%/20.99%
+PureLoc | PosOnly-mIoU: 41.84 | R1@0.3/0.5/0.7: 56.86/41.15/25.45 | |ds|/D: 0.1848 | |de|/D: 0.2342 | W_ratio: 4.062
+Refusal | ECE: 0.0292 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9016/0.8991/0.9007/0.5000/0.5000/0.8373 | Fix/Break: 116/107
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 51.72%/40.55% | TrueTailRecall(forced/acc): 84.19%/64.06% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 86, Step 201068 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.37	Rank@1, IoU_ans=0.5: 58.90	Rank@1, IoU_ans=0.7: 52.53	mean IoU_ans: 59.19
+Noanswer Accuracy Rate: 84.08	Hasanswer Accuracy Rate: 78.39	ACC Rate: 81.24	0.5(mIoU+Acc): 70.21
+mIoU Contrib (NoAns/HasAns): 42.04/17.15 | PosHit@0.5/0.7: 33.72%/20.98%
+PureLoc | PosOnly-mIoU: 41.68 | R1@0.3/0.5/0.7: 56.68/40.65/25.26 | |ds|/D: 0.1847 | |de|/D: 0.2378 | W_ratio: 4.337
+Refusal | ECE: 0.0246 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9017/0.8968/0.9008/0.5000/0.5000/0.8468 | Fix/Break: 228/142
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 53.71%/41.72% | TrueTailRecall(forced/acc): 85.23%/64.94% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 87, Step 203406 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.91	Rank@1, IoU_ans=0.5: 59.43	Rank@1, IoU_ans=0.7: 53.27	mean IoU_ans: 59.74
+Noanswer Accuracy Rate: 85.48	Hasanswer Accuracy Rate: 77.15	ACC Rate: 81.32	0.5(mIoU+Acc): 70.53
+mIoU Contrib (NoAns/HasAns): 42.74/17.00 | PosHit@0.5/0.7: 33.39%/21.07%
+PureLoc | PosOnly-mIoU: 42.00 | R1@0.3/0.5/0.7: 57.01/41.31/26.02 | |ds|/D: 0.1802 | |de|/D: 0.2413 | W_ratio: 4.183
+Refusal | ECE: 0.0288 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9021/0.8991/0.9009/0.5000/0.5000/0.8401 | Fix/Break: 202/165
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 56.25%/42.19% | TrueTailRecall(forced/acc): 86.76%/64.01% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 88, Step 205744 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.66	Rank@1, IoU_ans=0.5: 59.10	Rank@1, IoU_ans=0.7: 52.73	mean IoU_ans: 59.29
+Noanswer Accuracy Rate: 84.08	Hasanswer Accuracy Rate: 79.03	ACC Rate: 81.56	0.5(mIoU+Acc): 70.42
+mIoU Contrib (NoAns/HasAns): 42.04/17.25 | PosHit@0.5/0.7: 34.12%/21.38%
+PureLoc | PosOnly-mIoU: 41.85 | R1@0.3/0.5/0.7: 57.00/41.36/25.77 | |ds|/D: 0.1825 | |de|/D: 0.2367 | W_ratio: 4.025
+Refusal | ECE: 0.0298 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9023/0.9005/0.9011/0.5000/0.5000/0.8494 | Fix/Break: 152/188
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 51.50%/39.49% | TrueTailRecall(forced/acc): 83.01%/62.53% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 89, Step 208082 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.08	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 52.24	mean IoU_ans: 58.75
+Noanswer Accuracy Rate: 83.47	Hasanswer Accuracy Rate: 79.05	ACC Rate: 81.26	0.5(mIoU+Acc): 70.00
+mIoU Contrib (NoAns/HasAns): 41.74/17.01 | PosHit@0.5/0.7: 33.32%/21.01%
+PureLoc | PosOnly-mIoU: 40.92 | R1@0.3/0.5/0.7: 55.89/39.98/25.08 | |ds|/D: 0.1887 | |de|/D: 0.2371 | W_ratio: 3.759
+Refusal | ECE: 0.0274 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9004/0.8965/0.8990/0.5000/0.5000/0.8412 | Fix/Break: 170/137
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 49.48%/37.77% | TrueTailRecall(forced/acc): 81.88%/62.63% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 90, Step 210420 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.47	Rank@1, IoU_ans=0.5: 58.79	Rank@1, IoU_ans=0.7: 52.36	mean IoU_ans: 59.04
+Noanswer Accuracy Rate: 84.13	Hasanswer Accuracy Rate: 78.46	ACC Rate: 81.29	0.5(mIoU+Acc): 70.17
+mIoU Contrib (NoAns/HasAns): 42.06/16.98 | PosHit@0.5/0.7: 33.46%/20.59%
+PureLoc | PosOnly-mIoU: 41.61 | R1@0.3/0.5/0.7: 57.14/40.98/25.28 | |ds|/D: 0.1830 | |de|/D: 0.2350 | W_ratio: 3.787
+Refusal | ECE: 0.0259 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9021/0.9003/0.9011/0.5000/0.5000/0.8423 | Fix/Break: 157/161
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 48.33%/36.90% | TrueTailRecall(forced/acc): 81.14%/59.92% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 91, Step 212758 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 64.85	Rank@1, IoU_ans=0.5: 58.16	Rank@1, IoU_ans=0.7: 51.63	mean IoU_ans: 58.42
+Noanswer Accuracy Rate: 81.84	Hasanswer Accuracy Rate: 81.78	ACC Rate: 81.81	0.5(mIoU+Acc): 70.12
+mIoU Contrib (NoAns/HasAns): 40.92/17.50 | PosHit@0.5/0.7: 34.48%/21.41%
+PureLoc | PosOnly-mIoU: 40.80 | R1@0.3/0.5/0.7: 55.84/40.03/24.74 | |ds|/D: 0.1881 | |de|/D: 0.2345 | W_ratio: 3.827
+Refusal | ECE: 0.0275 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9012/0.8981/0.8999/0.5000/0.5000/0.8358 | Fix/Break: 268/177
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 48.27%/37.80% | TrueTailRecall(forced/acc): 80.65%/64.45% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 92, Step 215096 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.22	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 51.78	mean IoU_ans: 58.71
+Noanswer Accuracy Rate: 82.04	Hasanswer Accuracy Rate: 81.51	ACC Rate: 81.78	0.5(mIoU+Acc): 70.24
+mIoU Contrib (NoAns/HasAns): 41.02/17.69 | PosHit@0.5/0.7: 34.75%/21.52%
+PureLoc | PosOnly-mIoU: 41.43 | R1@0.3/0.5/0.7: 56.52/40.38/25.01 | |ds|/D: 0.1845 | |de|/D: 0.2378 | W_ratio: 4.102
+Refusal | ECE: 0.0264 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9003/0.8979/0.8986/0.5000/0.5000/0.8393 | Fix/Break: 240/171
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 52.90%/42.21% | TrueTailRecall(forced/acc): 84.34%/66.77% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 93, Step 217434 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.47	Rank@1, IoU_ans=0.5: 59.16	Rank@1, IoU_ans=0.7: 52.98	mean IoU_ans: 59.41
+Noanswer Accuracy Rate: 85.58	Hasanswer Accuracy Rate: 76.35	ACC Rate: 80.97	0.5(mIoU+Acc): 70.19
+mIoU Contrib (NoAns/HasAns): 42.79/16.62 | PosHit@0.5/0.7: 32.74%/20.37%
+PureLoc | PosOnly-mIoU: 41.52 | R1@0.3/0.5/0.7: 56.53/40.82/25.30 | |ds|/D: 0.1860 | |de|/D: 0.2359 | W_ratio: 4.055
+Refusal | ECE: 0.0248 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9010/0.8978/0.8998/0.5000/0.5000/0.8389 | Fix/Break: 179/154
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 47.85%/36.38% | TrueTailRecall(forced/acc): 80.75%/58.74% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 94, Step 219772 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.36	Rank@1, IoU_ans=0.5: 58.74	Rank@1, IoU_ans=0.7: 52.41	mean IoU_ans: 59.16
+Noanswer Accuracy Rate: 85.01	Hasanswer Accuracy Rate: 77.93	ACC Rate: 81.47	0.5(mIoU+Acc): 70.31
+mIoU Contrib (NoAns/HasAns): 42.50/16.65 | PosHit@0.5/0.7: 32.47%/19.82%
+PureLoc | PosOnly-mIoU: 40.77 | R1@0.3/0.5/0.7: 55.72/39.47/24.29 | |ds|/D: 0.1889 | |de|/D: 0.2417 | W_ratio: 4.045
+Refusal | ECE: 0.0366 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9037/0.9017/0.9025/0.5000/0.5000/0.8524 | Fix/Break: 199/223
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 50.88%/38.53% | TrueTailRecall(forced/acc): 81.54%/59.38% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 95, Step 222110 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.92	Rank@1, IoU_ans=0.5: 59.47	Rank@1, IoU_ans=0.7: 53.15	mean IoU_ans: 59.65
+Noanswer Accuracy Rate: 84.71	Hasanswer Accuracy Rate: 78.33	ACC Rate: 81.52	0.5(mIoU+Acc): 70.58
+mIoU Contrib (NoAns/HasAns): 42.36/17.29 | PosHit@0.5/0.7: 34.22%/21.59%
+PureLoc | PosOnly-mIoU: 41.86 | R1@0.3/0.5/0.7: 57.16/41.22/25.81 | |ds|/D: 0.1803 | |de|/D: 0.2344 | W_ratio: 3.740
+Refusal | ECE: 0.0329 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8999/0.9018/0.5000/0.5000/0.8456 | Fix/Break: 200/173
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 46.55%/36.23% | TrueTailRecall(forced/acc): 79.52%/60.46% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 96, Step 224448 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.92	Rank@1, IoU_ans=0.5: 59.49	Rank@1, IoU_ans=0.7: 53.03	mean IoU_ans: 59.65
+Noanswer Accuracy Rate: 86.37	Hasanswer Accuracy Rate: 75.83	ACC Rate: 81.10	0.5(mIoU+Acc): 70.38
+mIoU Contrib (NoAns/HasAns): 43.19/16.46 | PosHit@0.5/0.7: 32.61%/19.69%
+PureLoc | PosOnly-mIoU: 41.35 | R1@0.3/0.5/0.7: 56.81/40.73/24.72 | |ds|/D: 0.1833 | |de|/D: 0.2340 | W_ratio: 3.767
+Refusal | ECE: 0.0283 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9022/0.8999/0.9009/0.5000/0.5000/0.8386 | Fix/Break: 224/232
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 47.20%/35.24% | TrueTailRecall(forced/acc): 81.19%/57.07% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 97, Step 226786 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.39	Rank@1, IoU_ans=0.5: 58.49	Rank@1, IoU_ans=0.7: 51.91	mean IoU_ans: 58.80
+Noanswer Accuracy Rate: 82.69	Hasanswer Accuracy Rate: 80.26	ACC Rate: 81.48	0.5(mIoU+Acc): 70.14
+mIoU Contrib (NoAns/HasAns): 41.35/17.45 | PosHit@0.5/0.7: 34.28%/21.13%
+PureLoc | PosOnly-mIoU: 41.69 | R1@0.3/0.5/0.7: 57.30/40.70/25.11 | |ds|/D: 0.1824 | |de|/D: 0.2333 | W_ratio: 3.914
+Refusal | ECE: 0.0283 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9002/0.8956/0.8986/0.5000/0.5000/0.8377 | Fix/Break: 163/137
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 47.08%/36.89% | TrueTailRecall(forced/acc): 79.12%/61.10% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 98, Step 229124 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.41	Rank@1, IoU_ans=0.5: 58.94	Rank@1, IoU_ans=0.7: 52.57	mean IoU_ans: 59.20
+Noanswer Accuracy Rate: 84.03	Hasanswer Accuracy Rate: 79.28	ACC Rate: 81.66	0.5(mIoU+Acc): 70.43
+mIoU Contrib (NoAns/HasAns): 42.02/17.18 | PosHit@0.5/0.7: 33.85%/21.10%
+PureLoc | PosOnly-mIoU: 41.52 | R1@0.3/0.5/0.7: 56.42/40.86/25.34 | |ds|/D: 0.1824 | |de|/D: 0.2324 | W_ratio: 3.896
+Refusal | ECE: 0.0281 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9012/0.8967/0.8998/0.5000/0.5000/0.8321 | Fix/Break: 127/131
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 47.05%/36.57% | TrueTailRecall(forced/acc): 79.37%/61.60% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 99, Step 231462 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.74	Rank@1, IoU_ans=0.5: 58.95	Rank@1, IoU_ans=0.7: 52.56	mean IoU_ans: 59.22
+Noanswer Accuracy Rate: 84.41	Hasanswer Accuracy Rate: 78.43	ACC Rate: 81.42	0.5(mIoU+Acc): 70.32
+mIoU Contrib (NoAns/HasAns): 42.21/17.02 | PosHit@0.5/0.7: 33.49%/20.71%
+PureLoc | PosOnly-mIoU: 41.07 | R1@0.3/0.5/0.7: 56.60/40.17/24.76 | |ds|/D: 0.1855 | |de|/D: 0.2331 | W_ratio: 3.580
+Refusal | ECE: 0.0331 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9010/0.8973/0.8994/0.5000/0.5000/0.8396 | Fix/Break: 169/191
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 45.35%/34.78% | TrueTailRecall(forced/acc): 78.68%/59.82% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 100, Step 233800 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.06	Rank@1, IoU_ans=0.5: 58.76	Rank@1, IoU_ans=0.7: 52.56	mean IoU_ans: 59.02
+Noanswer Accuracy Rate: 85.08	Hasanswer Accuracy Rate: 77.37	ACC Rate: 81.22	0.5(mIoU+Acc): 70.12
+mIoU Contrib (NoAns/HasAns): 42.54/16.48 | PosHit@0.5/0.7: 32.43%/20.04%
+PureLoc | PosOnly-mIoU: 40.39 | R1@0.3/0.5/0.7: 55.12/39.74/24.49 | |ds|/D: 0.1848 | |de|/D: 0.2439 | W_ratio: 3.747
+Refusal | ECE: 0.0275 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9017/0.8966/0.9005/0.5000/0.5000/0.8402 | Fix/Break: 149/122
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 49.60%/38.76% | TrueTailRecall(forced/acc): 81.54%/61.25% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 101, Step 236138 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.39	Rank@1, IoU_ans=0.5: 58.81	Rank@1, IoU_ans=0.7: 52.31	mean IoU_ans: 59.00
+Noanswer Accuracy Rate: 83.74	Hasanswer Accuracy Rate: 80.03	ACC Rate: 81.88	0.5(mIoU+Acc): 70.44
+mIoU Contrib (NoAns/HasAns): 41.87/17.13 | PosHit@0.5/0.7: 33.88%/20.87%
+PureLoc | PosOnly-mIoU: 41.15 | R1@0.3/0.5/0.7: 56.30/40.57/25.01 | |ds|/D: 0.1827 | |de|/D: 0.2376 | W_ratio: 3.871
+Refusal | ECE: 0.0182 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9028/0.8966/0.9016/0.5000/0.5000/0.8432 | Fix/Break: 266/176
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 46.47%/36.21% | TrueTailRecall(forced/acc): 79.03%/59.13% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 102, Step 238476 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.19	Rank@1, IoU_ans=0.5: 58.26	Rank@1, IoU_ans=0.7: 51.85	mean IoU_ans: 58.61
+Noanswer Accuracy Rate: 81.98	Hasanswer Accuracy Rate: 82.14	ACC Rate: 82.06	0.5(mIoU+Acc): 70.33
+mIoU Contrib (NoAns/HasAns): 40.99/17.62 | PosHit@0.5/0.7: 34.53%/21.72%
+PureLoc | PosOnly-mIoU: 41.08 | R1@0.3/0.5/0.7: 56.31/40.11/25.17 | |ds|/D: 0.1822 | |de|/D: 0.2363 | W_ratio: 3.734
+Refusal | ECE: 0.0237 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9016/0.8966/0.9002/0.5000/0.5000/0.8409 | Fix/Break: 251/161
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 46.04%/37.22% | TrueTailRecall(forced/acc): 78.68%/62.58% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 103, Step 240814 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.63	Rank@1, IoU_ans=0.5: 58.95	Rank@1, IoU_ans=0.7: 52.63	mean IoU_ans: 59.18
+Noanswer Accuracy Rate: 84.26	Hasanswer Accuracy Rate: 79.07	ACC Rate: 81.67	0.5(mIoU+Acc): 70.43
+mIoU Contrib (NoAns/HasAns): 42.13/17.05 | PosHit@0.5/0.7: 33.64%/20.99%
+PureLoc | PosOnly-mIoU: 41.11 | R1@0.3/0.5/0.7: 56.55/40.46/25.01 | |ds|/D: 0.1863 | |de|/D: 0.2344 | W_ratio: 3.818
+Refusal | ECE: 0.0284 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.8964/0.9010/0.5000/0.5000/0.8368 | Fix/Break: 163/134
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 46.76%/36.09% | TrueTailRecall(forced/acc): 79.62%/59.92% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 104, Step 243152 [v2-B2 @thr=0.30]:
+Rank@1, IoU_ans=0.3: 65.47	Rank@1, IoU_ans=0.5: 59.08	Rank@1, IoU_ans=0.7: 52.83	mean IoU_ans: 59.35
+Noanswer Accuracy Rate: 85.51	Hasanswer Accuracy Rate: 76.97	ACC Rate: 81.24	0.5(mIoU+Acc): 70.30
+mIoU Contrib (NoAns/HasAns): 42.76/16.59 | PosHit@0.5/0.7: 32.64%/20.14%
+PureLoc | PosOnly-mIoU: 40.77 | R1@0.3/0.5/0.7: 55.72/39.87/24.52 | |ds|/D: 0.1855 | |de|/D: 0.2382 | W_ratio: 3.883
+Refusal | ECE: 0.0279 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9025/0.8985/0.9009/0.5000/0.5000/0.8456 | Fix/Break: 185/199
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 45.08%/33.84% | TrueTailRecall(forced/acc): 78.09%/57.21% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 105, Step 245490 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.53	Rank@1, IoU_ans=0.5: 58.71	Rank@1, IoU_ans=0.7: 51.97	mean IoU_ans: 58.89
+Noanswer Accuracy Rate: 83.11	Hasanswer Accuracy Rate: 80.92	ACC Rate: 82.01	0.5(mIoU+Acc): 70.45
+mIoU Contrib (NoAns/HasAns): 41.55/17.34 | PosHit@0.5/0.7: 34.30%/20.84%
+PureLoc | PosOnly-mIoU: 40.77 | R1@0.3/0.5/0.7: 56.35/39.98/24.14 | |ds|/D: 0.1826 | |de|/D: 0.2399 | W_ratio: 3.810
+Refusal | ECE: 0.0264 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8994/0.9019/0.5000/0.5000/0.8396 | Fix/Break: 171/115
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 48.80%/38.92% | TrueTailRecall(forced/acc): 80.50%/64.16% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 106, Step 247828 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.84	Rank@1, IoU_ans=0.5: 59.35	Rank@1, IoU_ans=0.7: 52.76	mean IoU_ans: 59.39
+Noanswer Accuracy Rate: 84.20	Hasanswer Accuracy Rate: 79.03	ACC Rate: 81.61	0.5(mIoU+Acc): 70.50
+mIoU Contrib (NoAns/HasAns): 42.10/17.29 | PosHit@0.5/0.7: 34.51%/21.32%
+PureLoc | PosOnly-mIoU: 41.47 | R1@0.3/0.5/0.7: 56.96/40.95/25.03 | |ds|/D: 0.1815 | |de|/D: 0.2386 | W_ratio: 3.761
+Refusal | ECE: 0.0244 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9017/0.8978/0.8998/0.5000/0.5000/0.8335 | Fix/Break: 289/183
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 50.54%/38.80% | TrueTailRecall(forced/acc): 81.83%/62.43% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 107, Step 250166 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.10	Rank@1, IoU_ans=0.5: 58.09	Rank@1, IoU_ans=0.7: 51.34	mean IoU_ans: 58.41
+Noanswer Accuracy Rate: 81.39	Hasanswer Accuracy Rate: 82.58	ACC Rate: 81.98	0.5(mIoU+Acc): 70.20
+mIoU Contrib (NoAns/HasAns): 40.69/17.72 | PosHit@0.5/0.7: 34.79%/21.29%
+PureLoc | PosOnly-mIoU: 41.17 | R1@0.3/0.5/0.7: 56.61/40.33/24.60 | |ds|/D: 0.1816 | |de|/D: 0.2350 | W_ratio: 3.716
+Refusal | ECE: 0.0289 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9009/0.8977/0.8986/0.5000/0.5000/0.8392 | Fix/Break: 208/150
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 46.64%/37.77% | TrueTailRecall(forced/acc): 79.76%/63.52% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 108, Step 252504 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 58.89	Rank@1, IoU_ans=0.7: 52.62	mean IoU_ans: 59.20
+Noanswer Accuracy Rate: 84.92	Hasanswer Accuracy Rate: 77.69	ACC Rate: 81.31	0.5(mIoU+Acc): 70.25
+mIoU Contrib (NoAns/HasAns): 42.46/16.74 | PosHit@0.5/0.7: 32.87%/20.32%
+PureLoc | PosOnly-mIoU: 40.62 | R1@0.3/0.5/0.7: 55.68/39.55/24.36 | |ds|/D: 0.1811 | |de|/D: 0.2415 | W_ratio: 3.703
+Refusal | ECE: 0.0272 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9012/0.8955/0.8990/0.5000/0.5000/0.8412 | Fix/Break: 238/170
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 47.43%/36.59% | TrueTailRecall(forced/acc): 79.22%/59.38% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 109, Step 254842 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.44	Rank@1, IoU_ans=0.5: 58.84	Rank@1, IoU_ans=0.7: 52.09	mean IoU_ans: 59.02
+Noanswer Accuracy Rate: 83.50	Hasanswer Accuracy Rate: 81.10	ACC Rate: 82.30	0.5(mIoU+Acc): 70.66
+mIoU Contrib (NoAns/HasAns): 41.75/17.28 | PosHit@0.5/0.7: 34.19%/20.69%
+PureLoc | PosOnly-mIoU: 40.20 | R1@0.3/0.5/0.7: 55.04/39.60/23.81 | |ds|/D: 0.1863 | |de|/D: 0.2360 | W_ratio: 3.407
+Refusal | ECE: 0.0201 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9057/0.9006/0.9043/0.5000/0.5000/0.8464 | Fix/Break: 497/329
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 43.39%/34.11% | TrueTailRecall(forced/acc): 76.71%/60.12% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 110, Step 257180 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.98	Rank@1, IoU_ans=0.5: 59.11	Rank@1, IoU_ans=0.7: 52.63	mean IoU_ans: 59.42
+Noanswer Accuracy Rate: 84.61	Hasanswer Accuracy Rate: 78.85	ACC Rate: 81.73	0.5(mIoU+Acc): 70.58
+mIoU Contrib (NoAns/HasAns): 42.30/17.12 | PosHit@0.5/0.7: 33.62%/20.64%
+PureLoc | PosOnly-mIoU: 41.22 | R1@0.3/0.5/0.7: 56.85/40.30/24.68 | |ds|/D: 0.1819 | |de|/D: 0.2314 | W_ratio: 3.838
+Refusal | ECE: 0.0244 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9019/0.8949/0.9008/0.5000/0.5000/0.8444 | Fix/Break: 228/148
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 41.69%/31.52% | TrueTailRecall(forced/acc): 76.17%/57.16% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 111, Step 259518 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.39	Rank@1, IoU_ans=0.5: 58.81	Rank@1, IoU_ans=0.7: 52.43	mean IoU_ans: 59.10
+Noanswer Accuracy Rate: 84.75	Hasanswer Accuracy Rate: 78.53	ACC Rate: 81.64	0.5(mIoU+Acc): 70.37
+mIoU Contrib (NoAns/HasAns): 42.37/16.73 | PosHit@0.5/0.7: 32.88%/20.12%
+PureLoc | PosOnly-mIoU: 40.46 | R1@0.3/0.5/0.7: 55.47/39.52/24.17 | |ds|/D: 0.1837 | |de|/D: 0.2398 | W_ratio: 3.622
+Refusal | ECE: 0.0184 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9025/0.8942/0.9016/0.5000/0.5000/0.8499 | Fix/Break: 271/173
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 43.00%/32.85% | TrueTailRecall(forced/acc): 74.79%/55.59% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 112, Step 261856 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.25	Rank@1, IoU_ans=0.5: 58.95	Rank@1, IoU_ans=0.7: 52.69	mean IoU_ans: 59.09
+Noanswer Accuracy Rate: 84.51	Hasanswer Accuracy Rate: 79.13	ACC Rate: 81.82	0.5(mIoU+Acc): 70.45
+mIoU Contrib (NoAns/HasAns): 42.25/16.84 | PosHit@0.5/0.7: 33.39%/20.87%
+PureLoc | PosOnly-mIoU: 40.40 | R1@0.3/0.5/0.7: 55.29/39.83/24.74 | |ds|/D: 0.1818 | |de|/D: 0.2350 | W_ratio: 3.394
+Refusal | ECE: 0.0284 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8958/0.9022/0.5000/0.5000/0.8387 | Fix/Break: 257/181
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 39.14%/30.10% | TrueTailRecall(forced/acc): 72.33%/55.54% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 113, Step 264194 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.55	Rank@1, IoU_ans=0.5: 58.72	Rank@1, IoU_ans=0.7: 52.33	mean IoU_ans: 59.00
+Noanswer Accuracy Rate: 84.06	Hasanswer Accuracy Rate: 79.87	ACC Rate: 81.96	0.5(mIoU+Acc): 70.48
+mIoU Contrib (NoAns/HasAns): 42.03/16.97 | PosHit@0.5/0.7: 33.39%/20.60%
+PureLoc | PosOnly-mIoU: 40.71 | R1@0.3/0.5/0.7: 56.24/39.92/24.64 | |ds|/D: 0.1798 | |de|/D: 0.2351 | W_ratio: 3.520
+Refusal | ECE: 0.0292 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9038/0.8959/0.9022/0.5000/0.5000/0.8390 | Fix/Break: 259/196
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 41.72%/32.19% | TrueTailRecall(forced/acc): 74.89%/56.57% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 114, Step 266532 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.31	Rank@1, IoU_ans=0.5: 58.64	Rank@1, IoU_ans=0.7: 51.98	mean IoU_ans: 58.81
+Noanswer Accuracy Rate: 82.69	Hasanswer Accuracy Rate: 81.13	ACC Rate: 81.91	0.5(mIoU+Acc): 70.36
+mIoU Contrib (NoAns/HasAns): 41.35/17.46 | PosHit@0.5/0.7: 34.58%/21.28%
+PureLoc | PosOnly-mIoU: 41.04 | R1@0.3/0.5/0.7: 56.38/40.41/24.85 | |ds|/D: 0.1809 | |de|/D: 0.2396 | W_ratio: 3.797
+Refusal | ECE: 0.0233 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9014/0.8932/0.9001/0.5000/0.5000/0.8440 | Fix/Break: 353/232
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 41.69%/32.95% | TrueTailRecall(forced/acc): 73.90%/57.16% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 115, Step 268870 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.00	Rank@1, IoU_ans=0.5: 58.84	Rank@1, IoU_ans=0.7: 52.71	mean IoU_ans: 59.05
+Noanswer Accuracy Rate: 85.84	Hasanswer Accuracy Rate: 76.53	ACC Rate: 81.18	0.5(mIoU+Acc): 70.12
+mIoU Contrib (NoAns/HasAns): 42.92/16.14 | PosHit@0.5/0.7: 31.85%/19.58%
+PureLoc | PosOnly-mIoU: 40.14 | R1@0.3/0.5/0.7: 54.95/39.40/24.03 | |ds|/D: 0.1851 | |de|/D: 0.2383 | W_ratio: 3.560
+Refusal | ECE: 0.0255 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9022/0.8893/0.9003/0.5000/0.5000/0.8445 | Fix/Break: 291/199
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 44.06%/32.67% | TrueTailRecall(forced/acc): 77.20%/55.29% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 116, Step 271208 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.40	Rank@1, IoU_ans=0.5: 58.99	Rank@1, IoU_ans=0.7: 52.49	mean IoU_ans: 59.13
+Noanswer Accuracy Rate: 84.75	Hasanswer Accuracy Rate: 78.23	ACC Rate: 81.49	0.5(mIoU+Acc): 70.31
+mIoU Contrib (NoAns/HasAns): 42.37/16.76 | PosHit@0.5/0.7: 33.24%/20.23%
+PureLoc | PosOnly-mIoU: 40.47 | R1@0.3/0.5/0.7: 55.50/39.67/24.25 | |ds|/D: 0.1816 | |de|/D: 0.2347 | W_ratio: 3.562
+Refusal | ECE: 0.0252 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9021/0.8909/0.9005/0.5000/0.5000/0.8397 | Fix/Break: 237/137
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 42.19%/32.13% | TrueTailRecall(forced/acc): 74.89%/56.72% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 117, Step 273546 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 64.86	Rank@1, IoU_ans=0.5: 58.22	Rank@1, IoU_ans=0.7: 51.84	mean IoU_ans: 58.46
+Noanswer Accuracy Rate: 82.85	Hasanswer Accuracy Rate: 81.32	ACC Rate: 82.09	0.5(mIoU+Acc): 70.27
+mIoU Contrib (NoAns/HasAns): 41.43/17.03 | PosHit@0.5/0.7: 33.59%/20.82%
+PureLoc | PosOnly-mIoU: 39.61 | R1@0.3/0.5/0.7: 54.47/38.86/23.95 | |ds|/D: 0.1858 | |de|/D: 0.2370 | W_ratio: 3.297
+Refusal | ECE: 0.0206 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9022/0.8846/0.9007/0.5000/0.5000/0.8423 | Fix/Break: 396/247
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 37.77%/29.44% | TrueTailRecall(forced/acc): 71.10%/55.15% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 118, Step 275884 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.49	Rank@1, IoU_ans=0.5: 59.29	Rank@1, IoU_ans=0.7: 53.06	mean IoU_ans: 59.32
+Noanswer Accuracy Rate: 86.23	Hasanswer Accuracy Rate: 76.21	ACC Rate: 81.22	0.5(mIoU+Acc): 70.27
+mIoU Contrib (NoAns/HasAns): 43.11/16.21 | PosHit@0.5/0.7: 32.35%/19.89%
+PureLoc | PosOnly-mIoU: 40.24 | R1@0.3/0.5/0.7: 55.47/39.72/24.56 | |ds|/D: 0.1816 | |de|/D: 0.2337 | W_ratio: 3.244
+Refusal | ECE: 0.0248 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8873/0.9021/0.5000/0.5000/0.8408 | Fix/Break: 251/167
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 39.26%/29.61% | TrueTailRecall(forced/acc): 72.43%/51.90% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 119, Step 278222 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.55	Rank@1, IoU_ans=0.5: 58.52	Rank@1, IoU_ans=0.7: 52.33	mean IoU_ans: 59.00
+Noanswer Accuracy Rate: 83.82	Hasanswer Accuracy Rate: 79.70	ACC Rate: 81.76	0.5(mIoU+Acc): 70.38
+mIoU Contrib (NoAns/HasAns): 41.91/17.09 | PosHit@0.5/0.7: 33.23%/20.85%
+PureLoc | PosOnly-mIoU: 40.92 | R1@0.3/0.5/0.7: 56.54/39.81/24.70 | |ds|/D: 0.1817 | |de|/D: 0.2370 | W_ratio: 3.833
+Refusal | ECE: 0.0247 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9038/0.8901/0.9025/0.5000/0.5000/0.8413 | Fix/Break: 334/224
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 43.33%/33.25% | TrueTailRecall(forced/acc): 74.69%/56.57% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 120, Step 280560 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.32	Rank@1, IoU_ans=0.5: 58.71	Rank@1, IoU_ans=0.7: 52.21	mean IoU_ans: 58.85
+Noanswer Accuracy Rate: 83.77	Hasanswer Accuracy Rate: 80.04	ACC Rate: 81.91	0.5(mIoU+Acc): 70.38
+mIoU Contrib (NoAns/HasAns): 41.89/16.97 | PosHit@0.5/0.7: 33.64%/20.64%
+PureLoc | PosOnly-mIoU: 40.23 | R1@0.3/0.5/0.7: 55.60/39.63/24.13 | |ds|/D: 0.1823 | |de|/D: 0.2359 | W_ratio: 3.504
+Refusal | ECE: 0.0247 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8887/0.9019/0.5000/0.5000/0.8412 | Fix/Break: 328/207
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 39.61%/30.92% | TrueTailRecall(forced/acc): 72.38%/56.82% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 121, Step 282898 [v2-B2 @thr=0.32]:
+Rank@1, IoU_ans=0.3: 65.26	Rank@1, IoU_ans=0.5: 58.89	Rank@1, IoU_ans=0.7: 52.60	mean IoU_ans: 59.15
+Noanswer Accuracy Rate: 85.48	Hasanswer Accuracy Rate: 77.50	ACC Rate: 81.49	0.5(mIoU+Acc): 70.32
+mIoU Contrib (NoAns/HasAns): 42.74/16.41 | PosHit@0.5/0.7: 32.30%/19.72%
+PureLoc | PosOnly-mIoU: 40.26 | R1@0.3/0.5/0.7: 55.21/39.50/23.95 | |ds|/D: 0.1840 | |de|/D: 0.2371 | W_ratio: 3.553
+Refusal | ECE: 0.0269 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9016/0.8850/0.8996/0.5000/0.5000/0.8393 | Fix/Break: 209/157
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 35.24%/26.26% | TrueTailRecall(forced/acc): 67.75%/49.04% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 122, Step 285236 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 64.87	Rank@1, IoU_ans=0.5: 58.44	Rank@1, IoU_ans=0.7: 52.18	mean IoU_ans: 58.62
+Noanswer Accuracy Rate: 84.34	Hasanswer Accuracy Rate: 79.06	ACC Rate: 81.70	0.5(mIoU+Acc): 70.16
+mIoU Contrib (NoAns/HasAns): 42.17/16.45 | PosHit@0.5/0.7: 32.54%/20.01%
+PureLoc | PosOnly-mIoU: 39.63 | R1@0.3/0.5/0.7: 54.52/39.06/23.87 | |ds|/D: 0.1797 | |de|/D: 0.2381 | W_ratio: 3.160
+Refusal | ECE: 0.0227 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9026/0.8851/0.9003/0.5000/0.5000/0.8469 | Fix/Break: 378/243
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 31.91%/24.75% | TrueTailRecall(forced/acc): 64.11%/48.89% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 123, Step 287574 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.11	Rank@1, IoU_ans=0.5: 58.51	Rank@1, IoU_ans=0.7: 52.12	mean IoU_ans: 58.71
+Noanswer Accuracy Rate: 83.35	Hasanswer Accuracy Rate: 81.09	ACC Rate: 82.22	0.5(mIoU+Acc): 70.46
+mIoU Contrib (NoAns/HasAns): 41.67/17.04 | PosHit@0.5/0.7: 33.67%/20.90%
+PureLoc | PosOnly-mIoU: 40.09 | R1@0.3/0.5/0.7: 55.20/39.45/24.28 | |ds|/D: 0.1816 | |de|/D: 0.2400 | W_ratio: 3.536
+Refusal | ECE: 0.0205 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9034/0.8890/0.9014/0.5000/0.5000/0.8423 | Fix/Break: 454/269
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 39.31%/31.41% | TrueTailRecall(forced/acc): 71.29%/55.83% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 124, Step 289912 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.04	Rank@1, IoU_ans=0.5: 58.68	Rank@1, IoU_ans=0.7: 52.12	mean IoU_ans: 58.78
+Noanswer Accuracy Rate: 83.92	Hasanswer Accuracy Rate: 79.64	ACC Rate: 81.78	0.5(mIoU+Acc): 70.28
+mIoU Contrib (NoAns/HasAns): 41.96/16.82 | PosHit@0.5/0.7: 33.44%/20.31%
+PureLoc | PosOnly-mIoU: 40.07 | R1@0.3/0.5/0.7: 55.05/39.79/23.90 | |ds|/D: 0.1819 | |de|/D: 0.2368 | W_ratio: 3.345
+Refusal | ECE: 0.0230 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9012/0.8846/0.8991/0.5000/0.5000/0.8383 | Fix/Break: 352/202
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 37.60%/29.38% | TrueTailRecall(forced/acc): 69.57%/54.55% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 125, Step 292250 [v2-B2 @thr=0.36]:
+Rank@1, IoU_ans=0.3: 65.49	Rank@1, IoU_ans=0.5: 58.95	Rank@1, IoU_ans=0.7: 52.94	mean IoU_ans: 59.30
+Noanswer Accuracy Rate: 85.54	Hasanswer Accuracy Rate: 77.08	ACC Rate: 81.31	0.5(mIoU+Acc): 70.30
+mIoU Contrib (NoAns/HasAns): 42.77/16.53 | PosHit@0.5/0.7: 32.37%/20.35%
+PureLoc | PosOnly-mIoU: 40.18 | R1@0.3/0.5/0.7: 55.25/39.21/24.33 | |ds|/D: 0.1802 | |de|/D: 0.2392 | W_ratio: 3.588
+Refusal | ECE: 0.0189 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9006/0.8758/0.8991/0.5000/0.5000/0.8419 | Fix/Break: 384/216
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 37.83%/28.29% | TrueTailRecall(forced/acc): 69.47%/51.30% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 126, Step 294588 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 64.97	Rank@1, IoU_ans=0.5: 58.37	Rank@1, IoU_ans=0.7: 51.74	mean IoU_ans: 58.47
+Noanswer Accuracy Rate: 83.20	Hasanswer Accuracy Rate: 80.88	ACC Rate: 82.04	0.5(mIoU+Acc): 70.26
+mIoU Contrib (NoAns/HasAns): 41.60/16.87 | PosHit@0.5/0.7: 33.55%/20.28%
+PureLoc | PosOnly-mIoU: 39.36 | R1@0.3/0.5/0.7: 54.58/38.96/23.33 | |ds|/D: 0.1814 | |de|/D: 0.2338 | W_ratio: 3.007
+Refusal | ECE: 0.0228 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9036/0.8821/0.9020/0.5000/0.5000/0.8390 | Fix/Break: 430/261
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 30.94%/24.00% | TrueTailRecall(forced/acc): 63.02%/48.79% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 127, Step 296926 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.15	Rank@1, IoU_ans=0.5: 58.54	Rank@1, IoU_ans=0.7: 52.10	mean IoU_ans: 58.80
+Noanswer Accuracy Rate: 84.16	Hasanswer Accuracy Rate: 79.71	ACC Rate: 81.94	0.5(mIoU+Acc): 70.37
+mIoU Contrib (NoAns/HasAns): 42.08/16.72 | PosHit@0.5/0.7: 32.92%/20.04%
+PureLoc | PosOnly-mIoU: 39.81 | R1@0.3/0.5/0.7: 54.94/38.94/23.70 | |ds|/D: 0.1793 | |de|/D: 0.2366 | W_ratio: 3.311
+Refusal | ECE: 0.0210 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.8809/0.9008/0.5000/0.5000/0.8480 | Fix/Break: 433/233
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 35.83%/27.89% | TrueTailRecall(forced/acc): 66.72%/51.16% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 128, Step 299264 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 64.98	Rank@1, IoU_ans=0.5: 58.73	Rank@1, IoU_ans=0.7: 52.32	mean IoU_ans: 58.79
+Noanswer Accuracy Rate: 84.02	Hasanswer Accuracy Rate: 79.41	ACC Rate: 81.72	0.5(mIoU+Acc): 70.25
+mIoU Contrib (NoAns/HasAns): 42.01/16.78 | PosHit@0.5/0.7: 33.44%/20.61%
+PureLoc | PosOnly-mIoU: 39.82 | R1@0.3/0.5/0.7: 54.47/39.51/24.09 | |ds|/D: 0.1815 | |de|/D: 0.2388 | W_ratio: 3.339
+Refusal | ECE: 0.0220 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9025/0.8796/0.9010/0.5000/0.5000/0.8433 | Fix/Break: 521/313
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 36.84%/28.33% | TrueTailRecall(forced/acc): 69.18%/53.23% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 129, Step 301602 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 64.94	Rank@1, IoU_ans=0.5: 58.41	Rank@1, IoU_ans=0.7: 51.96	mean IoU_ans: 58.59
+Noanswer Accuracy Rate: 83.48	Hasanswer Accuracy Rate: 80.48	ACC Rate: 81.98	0.5(mIoU+Acc): 70.29
+mIoU Contrib (NoAns/HasAns): 41.74/16.85 | PosHit@0.5/0.7: 33.34%/20.43%
+PureLoc | PosOnly-mIoU: 39.80 | R1@0.3/0.5/0.7: 54.89/39.18/23.84 | |ds|/D: 0.1785 | |de|/D: 0.2345 | W_ratio: 3.276
+Refusal | ECE: 0.0210 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9020/0.8841/0.8997/0.5000/0.5000/0.8392 | Fix/Break: 423/259
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 34.26%/26.66% | TrueTailRecall(forced/acc): 65.29%/50.47% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 130, Step 303940 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.08	Rank@1, IoU_ans=0.5: 58.58	Rank@1, IoU_ans=0.7: 52.23	mean IoU_ans: 58.83
+Noanswer Accuracy Rate: 84.61	Hasanswer Accuracy Rate: 79.03	ACC Rate: 81.82	0.5(mIoU+Acc): 70.32
+mIoU Contrib (NoAns/HasAns): 42.30/16.52 | PosHit@0.5/0.7: 32.56%/19.84%
+PureLoc | PosOnly-mIoU: 39.26 | R1@0.3/0.5/0.7: 54.17/38.48/23.39 | |ds|/D: 0.1811 | |de|/D: 0.2428 | W_ratio: 3.130
+Refusal | ECE: 0.0208 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9027/0.8806/0.9009/0.5000/0.5000/0.8435 | Fix/Break: 504/278
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 31.25%/24.24% | TrueTailRecall(forced/acc): 62.83%/48.40% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 131, Step 306278 [v2-B2 @thr=0.46]:
+Rank@1, IoU_ans=0.3: 64.89	Rank@1, IoU_ans=0.5: 58.16	Rank@1, IoU_ans=0.7: 51.68	mean IoU_ans: 58.40
+Noanswer Accuracy Rate: 82.42	Hasanswer Accuracy Rate: 82.43	ACC Rate: 82.42	0.5(mIoU+Acc): 70.41
+mIoU Contrib (NoAns/HasAns): 41.21/17.19 | PosHit@0.5/0.7: 33.90%/20.94%
+PureLoc | PosOnly-mIoU: 39.74 | R1@0.3/0.5/0.7: 54.78/39.08/23.94 | |ds|/D: 0.1815 | |de|/D: 0.2363 | W_ratio: 3.294
+Refusal | ECE: 0.0208 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9026/0.8830/0.9007/0.5000/0.5000/0.8421 | Fix/Break: 423/278
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 34.39%/27.69% | TrueTailRecall(forced/acc): 66.27%/52.88% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 132, Step 308616 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.40	Rank@1, IoU_ans=0.5: 58.76	Rank@1, IoU_ans=0.7: 52.48	mean IoU_ans: 59.04
+Noanswer Accuracy Rate: 84.76	Hasanswer Accuracy Rate: 79.32	ACC Rate: 82.04	0.5(mIoU+Acc): 70.54
+mIoU Contrib (NoAns/HasAns): 42.38/16.66 | PosHit@0.5/0.7: 32.76%/20.20%
+PureLoc | PosOnly-mIoU: 39.69 | R1@0.3/0.5/0.7: 54.87/38.88/23.81 | |ds|/D: 0.1820 | |de|/D: 0.2438 | W_ratio: 3.386
+Refusal | ECE: 0.0195 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8808/0.9015/0.5000/0.5000/0.8439 | Fix/Break: 315/195
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 36.17%/28.17% | TrueTailRecall(forced/acc): 67.31%/51.65% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 133, Step 310954 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.20	Rank@1, IoU_ans=0.5: 58.77	Rank@1, IoU_ans=0.7: 52.46	mean IoU_ans: 58.97
+Noanswer Accuracy Rate: 84.96	Hasanswer Accuracy Rate: 79.00	ACC Rate: 81.98	0.5(mIoU+Acc): 70.48
+mIoU Contrib (NoAns/HasAns): 42.48/16.49 | PosHit@0.5/0.7: 32.57%/19.96%
+PureLoc | PosOnly-mIoU: 39.40 | R1@0.3/0.5/0.7: 54.28/38.70/23.63 | |ds|/D: 0.1813 | |de|/D: 0.2386 | W_ratio: 3.130
+Refusal | ECE: 0.0171 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.8791/0.9009/0.5000/0.5000/0.8449 | Fix/Break: 397/226
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 31.32%/24.03% | TrueTailRecall(forced/acc): 62.43%/46.87% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 134, Step 313292 [v2-B2 @thr=0.34]:
+Rank@1, IoU_ans=0.3: 65.35	Rank@1, IoU_ans=0.5: 58.95	Rank@1, IoU_ans=0.7: 52.90	mean IoU_ans: 59.22
+Noanswer Accuracy Rate: 86.25	Hasanswer Accuracy Rate: 77.10	ACC Rate: 81.67	0.5(mIoU+Acc): 70.45
+mIoU Contrib (NoAns/HasAns): 43.12/16.09 | PosHit@0.5/0.7: 31.64%/19.55%
+PureLoc | PosOnly-mIoU: 38.93 | R1@0.3/0.5/0.7: 53.69/38.08/23.36 | |ds|/D: 0.1830 | |de|/D: 0.2449 | W_ratio: 3.038
+Refusal | ECE: 0.0188 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9031/0.8776/0.9009/0.5000/0.5000/0.8426 | Fix/Break: 417/209
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 32.86%/25.07% | TrueTailRecall(forced/acc): 64.80%/48.50% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 135, Step 315630 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.28	Rank@1, IoU_ans=0.5: 58.84	Rank@1, IoU_ans=0.7: 52.64	mean IoU_ans: 58.97
+Noanswer Accuracy Rate: 85.11	Hasanswer Accuracy Rate: 78.38	ACC Rate: 81.75	0.5(mIoU+Acc): 70.36
+mIoU Contrib (NoAns/HasAns): 42.56/16.41 | PosHit@0.5/0.7: 32.56%/20.17%
+PureLoc | PosOnly-mIoU: 39.32 | R1@0.3/0.5/0.7: 54.35/38.79/23.88 | |ds|/D: 0.1803 | |de|/D: 0.2412 | W_ratio: 3.142
+Refusal | ECE: 0.0204 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9028/0.8770/0.9007/0.5000/0.5000/0.8433 | Fix/Break: 477/271
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 30.20%/23.47% | TrueTailRecall(forced/acc): 61.99%/46.58% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 136, Step 317968 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.01	Rank@1, IoU_ans=0.5: 58.48	Rank@1, IoU_ans=0.7: 52.37	mean IoU_ans: 58.79
+Noanswer Accuracy Rate: 85.00	Hasanswer Accuracy Rate: 78.72	ACC Rate: 81.86	0.5(mIoU+Acc): 70.33
+mIoU Contrib (NoAns/HasAns): 42.50/16.29 | PosHit@0.5/0.7: 31.96%/19.75%
+PureLoc | PosOnly-mIoU: 38.84 | R1@0.3/0.5/0.7: 53.69/37.96/23.29 | |ds|/D: 0.1833 | |de|/D: 0.2447 | W_ratio: 3.298
+Refusal | ECE: 0.0184 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9033/0.8760/0.9013/0.5000/0.5000/0.8442 | Fix/Break: 506/290
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 35.59%/27.75% | TrueTailRecall(forced/acc): 67.55%/51.26% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 137, Step 320306 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 64.94	Rank@1, IoU_ans=0.5: 58.38	Rank@1, IoU_ans=0.7: 52.08	mean IoU_ans: 58.62
+Noanswer Accuracy Rate: 84.55	Hasanswer Accuracy Rate: 79.32	ACC Rate: 81.94	0.5(mIoU+Acc): 70.28
+mIoU Contrib (NoAns/HasAns): 42.28/16.34 | PosHit@0.5/0.7: 32.21%/19.60%
+PureLoc | PosOnly-mIoU: 38.69 | R1@0.3/0.5/0.7: 53.56/37.97/23.06 | |ds|/D: 0.1834 | |de|/D: 0.2443 | W_ratio: 3.223
+Refusal | ECE: 0.0184 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9028/0.8748/0.9003/0.5000/0.5000/0.8442 | Fix/Break: 492/286
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 31.89%/25.09% | TrueTailRecall(forced/acc): 63.22%/48.40% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 138, Step 322644 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 65.35	Rank@1, IoU_ans=0.5: 58.75	Rank@1, IoU_ans=0.7: 52.38	mean IoU_ans: 58.96
+Noanswer Accuracy Rate: 84.76	Hasanswer Accuracy Rate: 79.41	ACC Rate: 82.09	0.5(mIoU+Acc): 70.52
+mIoU Contrib (NoAns/HasAns): 42.38/16.58 | PosHit@0.5/0.7: 32.74%/20.00%
+PureLoc | PosOnly-mIoU: 39.23 | R1@0.3/0.5/0.7: 54.40/38.74/23.43 | |ds|/D: 0.1831 | |de|/D: 0.2444 | W_ratio: 3.177
+Refusal | ECE: 0.0203 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9038/0.8727/0.9020/0.5000/0.5000/0.8450 | Fix/Break: 458/257
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.65%/23.49% | TrueTailRecall(forced/acc): 60.17%/45.64% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 139, Step 324982 [v2-B2 @thr=0.44]:
+Rank@1, IoU_ans=0.3: 65.28	Rank@1, IoU_ans=0.5: 58.51	Rank@1, IoU_ans=0.7: 52.09	mean IoU_ans: 58.76
+Noanswer Accuracy Rate: 83.53	Hasanswer Accuracy Rate: 81.12	ACC Rate: 82.33	0.5(mIoU+Acc): 70.54
+mIoU Contrib (NoAns/HasAns): 41.77/17.00 | PosHit@0.5/0.7: 33.49%/20.64%
+PureLoc | PosOnly-mIoU: 39.37 | R1@0.3/0.5/0.7: 54.57/38.70/23.74 | |ds|/D: 0.1811 | |de|/D: 0.2430 | W_ratio: 3.145
+Refusal | ECE: 0.0196 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9035/0.8737/0.9009/0.5000/0.5000/0.8450 | Fix/Break: 569/340
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 30.70%/24.85% | TrueTailRecall(forced/acc): 62.48%/48.94% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 140, Step 327320 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.01	Rank@1, IoU_ans=0.5: 58.25	Rank@1, IoU_ans=0.7: 52.01	mean IoU_ans: 58.61
+Noanswer Accuracy Rate: 84.37	Hasanswer Accuracy Rate: 79.85	ACC Rate: 82.11	0.5(mIoU+Acc): 70.36
+mIoU Contrib (NoAns/HasAns): 42.18/16.42 | PosHit@0.5/0.7: 32.13%/19.66%
+PureLoc | PosOnly-mIoU: 38.63 | R1@0.3/0.5/0.7: 53.57/37.83/23.00 | |ds|/D: 0.1811 | |de|/D: 0.2459 | W_ratio: 3.061
+Refusal | ECE: 0.0167 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9036/0.8678/0.9016/0.5000/0.5000/0.8459 | Fix/Break: 602/350
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 28.65%/23.09% | TrueTailRecall(forced/acc): 60.66%/46.58% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 141, Step 329658 [v2-B2 @thr=0.38]:
+Rank@1, IoU_ans=0.3: 65.12	Rank@1, IoU_ans=0.5: 58.50	Rank@1, IoU_ans=0.7: 52.38	mean IoU_ans: 58.84
+Noanswer Accuracy Rate: 85.46	Hasanswer Accuracy Rate: 78.14	ACC Rate: 81.80	0.5(mIoU+Acc): 70.32
+mIoU Contrib (NoAns/HasAns): 42.73/16.11 | PosHit@0.5/0.7: 31.55%/19.30%
+PureLoc | PosOnly-mIoU: 38.55 | R1@0.3/0.5/0.7: 53.45/37.70/23.04 | |ds|/D: 0.1855 | |de|/D: 0.2491 | W_ratio: 3.159
+Refusal | ECE: 0.0167 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9030/0.8667/0.9009/0.5000/0.5000/0.8487 | Fix/Break: 635/314
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 33.40%/26.53% | TrueTailRecall(forced/acc): 64.40%/48.70% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 142, Step 331996 [v2-B2 @thr=0.40]:
+Rank@1, IoU_ans=0.3: 64.99	Rank@1, IoU_ans=0.5: 58.40	Rank@1, IoU_ans=0.7: 52.30	mean IoU_ans: 58.71
+Noanswer Accuracy Rate: 85.00	Hasanswer Accuracy Rate: 78.80	ACC Rate: 81.90	0.5(mIoU+Acc): 70.31
+mIoU Contrib (NoAns/HasAns): 42.50/16.21 | PosHit@0.5/0.7: 31.80%/19.60%
+PureLoc | PosOnly-mIoU: 38.51 | R1@0.3/0.5/0.7: 53.29/37.81/23.08 | |ds|/D: 0.1823 | |de|/D: 0.2465 | W_ratio: 2.972
+Refusal | ECE: 0.0161 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9030/0.8672/0.9014/0.5000/0.5000/0.8454 | Fix/Break: 509/279
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 28.44%/22.32% | TrueTailRecall(forced/acc): 57.90%/43.92% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 143, Step 334334 [v2-B2 @thr=0.50]:
+Rank@1, IoU_ans=0.3: 64.87	Rank@1, IoU_ans=0.5: 57.92	Rank@1, IoU_ans=0.7: 51.42	mean IoU_ans: 58.21
+Noanswer Accuracy Rate: 82.39	Hasanswer Accuracy Rate: 82.36	ACC Rate: 82.38	0.5(mIoU+Acc): 70.30
+mIoU Contrib (NoAns/HasAns): 41.20/17.02 | PosHit@0.5/0.7: 33.44%/20.45%
+PureLoc | PosOnly-mIoU: 38.91 | R1@0.3/0.5/0.7: 54.04/38.12/23.24 | |ds|/D: 0.1816 | |de|/D: 0.2442 | W_ratio: 3.082
+Refusal | ECE: 0.0192 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9026/0.8665/0.9003/0.5000/0.5000/0.8444 | Fix/Break: 730/456
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 30.25%/24.88% | TrueTailRecall(forced/acc): 61.15%/49.09% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 144, Step 336672 [v2-B2 @thr=0.44]:
+Rank@1, IoU_ans=0.3: 65.11	Rank@1, IoU_ans=0.5: 58.37	Rank@1, IoU_ans=0.7: 52.02	mean IoU_ans: 58.67
+Noanswer Accuracy Rate: 84.42	Hasanswer Accuracy Rate: 79.68	ACC Rate: 82.05	0.5(mIoU+Acc): 70.36
+mIoU Contrib (NoAns/HasAns): 42.21/16.46 | PosHit@0.5/0.7: 32.31%/19.61%
+PureLoc | PosOnly-mIoU: 38.72 | R1@0.3/0.5/0.7: 53.76/37.86/22.93 | |ds|/D: 0.1825 | |de|/D: 0.2435 | W_ratio: 3.060
+Refusal | ECE: 0.0183 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9029/0.8618/0.9009/0.5000/0.5000/0.8452 | Fix/Break: 645/335
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.34%/23.18% | TrueTailRecall(forced/acc): 59.92%/46.18% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 145, Step 339010 [v2-B2 @thr=0.44]:
+Rank@1, IoU_ans=0.3: 65.10	Rank@1, IoU_ans=0.5: 58.42	Rank@1, IoU_ans=0.7: 52.12	mean IoU_ans: 58.68
+Noanswer Accuracy Rate: 84.08	Hasanswer Accuracy Rate: 80.19	ACC Rate: 82.14	0.5(mIoU+Acc): 70.41
+mIoU Contrib (NoAns/HasAns): 42.04/16.64 | PosHit@0.5/0.7: 32.76%/20.16%
+PureLoc | PosOnly-mIoU: 38.87 | R1@0.3/0.5/0.7: 53.64/38.19/23.44 | |ds|/D: 0.1819 | |de|/D: 0.2423 | W_ratio: 3.056
+Refusal | ECE: 0.0180 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9031/0.8654/0.9007/0.5000/0.5000/0.8445 | Fix/Break: 612/341
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.28%/23.25% | TrueTailRecall(forced/acc): 60.76%/47.22% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 146, Step 341348 [v2-B2 @thr=0.46]:
+Rank@1, IoU_ans=0.3: 65.04	Rank@1, IoU_ans=0.5: 58.29	Rank@1, IoU_ans=0.7: 51.86	mean IoU_ans: 58.57
+Noanswer Accuracy Rate: 83.93	Hasanswer Accuracy Rate: 80.40	ACC Rate: 82.17	0.5(mIoU+Acc): 70.37
+mIoU Contrib (NoAns/HasAns): 41.97/16.60 | PosHit@0.5/0.7: 32.65%/19.80%
+PureLoc | PosOnly-mIoU: 38.69 | R1@0.3/0.5/0.7: 53.62/38.00/22.97 | |ds|/D: 0.1825 | |de|/D: 0.2448 | W_ratio: 2.967
+Refusal | ECE: 0.0197 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9030/0.8628/0.9008/0.5000/0.5000/0.8444 | Fix/Break: 728/379
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.50%/23.76% | TrueTailRecall(forced/acc): 59.63%/45.99% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 147, Step 343686 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.21	Rank@1, IoU_ans=0.5: 58.43	Rank@1, IoU_ans=0.7: 52.20	mean IoU_ans: 58.76
+Noanswer Accuracy Rate: 84.85	Hasanswer Accuracy Rate: 79.10	ACC Rate: 81.98	0.5(mIoU+Acc): 70.37
+mIoU Contrib (NoAns/HasAns): 42.42/16.34 | PosHit@0.5/0.7: 32.01%/19.55%
+PureLoc | PosOnly-mIoU: 38.57 | R1@0.3/0.5/0.7: 53.64/37.73/22.94 | |ds|/D: 0.1825 | |de|/D: 0.2448 | W_ratio: 2.895
+Refusal | ECE: 0.0188 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9035/0.8644/0.9013/0.5000/0.5000/0.8432 | Fix/Break: 580/302
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 28.56%/22.49% | TrueTailRecall(forced/acc): 59.38%/44.85% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 148, Step 346024 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.19	Rank@1, IoU_ans=0.5: 58.58	Rank@1, IoU_ans=0.7: 52.28	mean IoU_ans: 58.79
+Noanswer Accuracy Rate: 84.76	Hasanswer Accuracy Rate: 79.07	ACC Rate: 81.91	0.5(mIoU+Acc): 70.35
+mIoU Contrib (NoAns/HasAns): 42.38/16.41 | PosHit@0.5/0.7: 32.41%/19.81%
+PureLoc | PosOnly-mIoU: 38.71 | R1@0.3/0.5/0.7: 53.72/38.02/23.18 | |ds|/D: 0.1826 | |de|/D: 0.2445 | W_ratio: 2.989
+Refusal | ECE: 0.0191 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9034/0.8634/0.9011/0.5000/0.5000/0.8443 | Fix/Break: 613/333
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.14%/23.00% | TrueTailRecall(forced/acc): 59.82%/45.54% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 149, Step 348362 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.24	Rank@1, IoU_ans=0.5: 58.63	Rank@1, IoU_ans=0.7: 52.43	mean IoU_ans: 58.87
+Noanswer Accuracy Rate: 84.98	Hasanswer Accuracy Rate: 78.99	ACC Rate: 81.98	0.5(mIoU+Acc): 70.43
+mIoU Contrib (NoAns/HasAns): 42.49/16.39 | PosHit@0.5/0.7: 32.29%/19.89%
+PureLoc | PosOnly-mIoU: 38.69 | R1@0.3/0.5/0.7: 53.54/37.94/23.36 | |ds|/D: 0.1836 | |de|/D: 0.2452 | W_ratio: 2.981
+Refusal | ECE: 0.0179 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9037/0.8629/0.9014/0.5000/0.5000/0.8440 | Fix/Break: 629/323
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 29.53%/23.22% | TrueTailRecall(forced/acc): 60.17%/45.64% | R_chg/fix/brk: 0.00%/0.00%/0.00%
+Epoch 150, Step 350700 [v2-B2 @thr=0.42]:
+Rank@1, IoU_ans=0.3: 65.26	Rank@1, IoU_ans=0.5: 58.71	Rank@1, IoU_ans=0.7: 52.43	mean IoU_ans: 58.87
+Noanswer Accuracy Rate: 84.98	Hasanswer Accuracy Rate: 78.93	ACC Rate: 81.95	0.5(mIoU+Acc): 70.41
+mIoU Contrib (NoAns/HasAns): 42.49/16.38 | PosHit@0.5/0.7: 32.45%/19.88%
+PureLoc | PosOnly-mIoU: 38.74 | R1@0.3/0.5/0.7: 53.65/38.16/23.37 | |ds|/D: 0.1825 | |de|/D: 0.2448 | W_ratio: 2.972
+Refusal | ECE: 0.0165 | AUROC(p_no/z_rel/ell0/ell_sup/1-D/smax): 0.9036/0.8622/0.9013/0.5000/0.5000/0.8445 | Fix/Break: 644/334
+Mech | D(Pos/Neg): 0.000/0.000 | C_V(Pos/Neg): 0.000/0.000 | E_video(Pos/Neg): 0.000/0.000 | OverRate(Pos/Neg): 0.000/0.000 | L1Shift: 0.000
+Tail | FalseTail(forced/acc): 28.98%/22.79% | TrueTailRecall(forced/acc): 59.58%/45.00% | R_chg/fix/brk: 0.00%/0.00%/0.00%

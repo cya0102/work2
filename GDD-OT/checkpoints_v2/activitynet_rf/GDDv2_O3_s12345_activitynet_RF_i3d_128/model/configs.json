@@ -1,0 +1,7 @@
+{
+  "model_name": "GDDv2_O3_s12345",
+  "v2_variant": "O3",
+  "task": "activitynet_RF",
+  "delegated_to": "GDDv2_O2_s12345",
+  "note": "O3 shares bit-identical training weights with O2 and only sets calibrator_mode=three_way; three_way eval already completed in logs_v2/an_O2.log."
+}
