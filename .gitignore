@@ -53,3 +53,20 @@ temp/
 *.t7
 
 *.tfevents.*
+
+# ========== CausalVTG / Checkpoints & Features ==========
+CausalVTG-main/work_dirs/
+CausalVTG-main/official_ckpts/
+CausalVTG-main/downloads/
+CausalVTG-main/features
+*.pth
+*.pt
+*.ckpt
+*.npz
+*.tar.gz
+*.ckpt3
+*.safetensors
+*.bin
+
+# ========== Pure Official RaTSG Baseline ==========
+RaTSG_official/
