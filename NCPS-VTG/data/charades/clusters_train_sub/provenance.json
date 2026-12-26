@@ -1,0 +1,17 @@
+{
+  "train_split": "data/charades/charades_sta_train_sub.jsonl",
+  "train_split_sha256": "8d86f9cc30eb03bf",
+  "video_feature_dir": "features/Charades/internvideo2_videoclip_6b_w1s",
+  "query_feature_dir": "features/Charades/internvideo2_llama_text_feature",
+  "n_train_videos": 4802,
+  "n_train_queries": 11160,
+  "overlap_dev_videos": 0,
+  "overlap_test_videos": 0,
+  "n_clusters": 256,
+  "kmeans_seed": 42,
+  "method": "Exact GPU k-means++ & Lloyd KMeans on L2-normalized train_sub features",
+  "outputs": {
+    "data/charades/clusters_train_sub/cluster_videoclip_256.npz": "5d2e17d1efa681d7",
+    "data/charades/clusters_train_sub/cluster_llama_text_256.npz": "6118c1e0c37a4753"
+  }
+}

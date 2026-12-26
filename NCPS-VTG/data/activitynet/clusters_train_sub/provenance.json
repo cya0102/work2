@@ -1,0 +1,25 @@
+{
+  "dataset": "activitynet",
+  "method": "fixed-seed k-means++ initialization + Lloyd iterations (50 max iters, seed=42)",
+  "n_train_sub_videos": 9001,
+  "n_train_sub_queries": 33699,
+  "n_train_sub_unique_qids": 33699,
+  "n_dev_rf_videos": 1000,
+  "n_dev_rf_rows": 7372,
+  "train_split_sha256": "4a688bae2f56f99487520bd46569d32adfb66ae2e215b0021efb6c28337e8f05",
+  "dev_split_sha256": "1dd7086913e5bbf0146d5193bcb00f891e70fa6e1ac0f7229905546493ff93f8",
+  "video_cluster_shape": [
+    256,
+    768
+  ],
+  "query_cluster_shape": [
+    256,
+    4096
+  ],
+  "cluster_videoclip_256_sha256": "d3568a746169481dd267d1c2ab6358ba342467996fe6ef65864e2dce177faca6",
+  "cluster_llama_text_256_sha256": "9a390178e8507d87c5d124cfeb45c7dacf2467da38187233688e493908856fc2",
+  "npz_keys": [
+    "mean_pool_c",
+    "max_pool_c"
+  ]
+}

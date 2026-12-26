@@ -70,3 +70,7 @@ CausalVTG-main/features
 
 # ========== Pure Official RaTSG Baseline ==========
 RaTSG_official/
+HE-VTG/
+hycoclip-main/
+WGV-VTG/
+NCPS-VTG/work_dirs/
