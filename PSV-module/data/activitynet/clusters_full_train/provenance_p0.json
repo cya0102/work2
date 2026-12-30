@@ -1,0 +1,43 @@
+{
+  "dataset": "activitynet",
+  "split": "data/activitynet/activitynet_train_format.jsonl",
+  "split_sha256": "643ddd91fe45efe5",
+  "n_videos": 9979,
+  "n_queries": 37322,
+  "overlap_test_videos": 0,
+  "clusters": [
+    64,
+    256
+  ],
+  "seed": 42,
+  "outputs": {
+    "data/activitynet/clusters_full_train/cluster_videoclip_64.npz": {
+      "shape": [
+        64,
+        768
+      ],
+      "sha256": "c3e933670944b79a"
+    },
+    "data/activitynet/clusters_full_train/cluster_llama_text_64.npz": {
+      "shape": [
+        64,
+        4096
+      ],
+      "sha256": "f6f77d876662e8b5"
+    },
+    "data/activitynet/clusters_full_train/cluster_videoclip_256.npz": {
+      "shape": [
+        256,
+        768
+      ],
+      "sha256": "a9763466018baa93"
+    },
+    "data/activitynet/clusters_full_train/cluster_llama_text_256.npz": {
+      "shape": [
+        256,
+        4096
+      ],
+      "sha256": "4b00738808bb0e8b"
+    }
+  }
+}

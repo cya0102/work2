@@ -73,4 +73,8 @@ RaTSG_official/
 HE-VTG/
 hycoclip-main/
 WGV-VTG/
-NCPS-VTG/work_dirs/
+module1_drafts_archive/
+
+# Ignore generated experiment data
+PSV-module/work_dirs/
+neg_trace.jsonl

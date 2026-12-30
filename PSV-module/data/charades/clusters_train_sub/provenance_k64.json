@@ -1,0 +1,27 @@
+{
+  "dataset": "charades",
+  "split": "data/charades/charades_sta_train_sub.jsonl",
+  "split_sha256": "8d86f9cc30eb03bf",
+  "n_videos": 4802,
+  "n_queries": 11160,
+  "overlap_dev_videos": 0,
+  "overlap_test_videos": 0,
+  "n_clusters": 64,
+  "seed": 42,
+  "outputs": {
+    "data/charades/clusters_train_sub/cluster_videoclip_64.npz": {
+      "shape": [
+        64,
+        768
+      ],
+      "sha256": "ece4bfc625b449d5"
+    },
+    "data/charades/clusters_train_sub/cluster_llama_text_64.npz": {
+      "shape": [
+        64,
+        4096
+      ],
+      "sha256": "8809df9233265572"
+    }
+  }
+}

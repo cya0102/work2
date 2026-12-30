@@ -1,0 +1,27 @@
+{
+  "dataset": "activitynet",
+  "split": "data/activitynet/activitynet_train_sub.jsonl",
+  "split_sha256": "4a688bae2f56f994",
+  "n_videos": 8981,
+  "n_queries": 33641,
+  "overlap_dev_videos": 0,
+  "overlap_test_videos": 0,
+  "n_clusters": 64,
+  "seed": 42,
+  "outputs": {
+    "data/activitynet/clusters_train_sub/cluster_videoclip_64.npz": {
+      "shape": [
+        64,
+        768
+      ],
+      "sha256": "6a7ce987e55f5935"
+    },
+    "data/activitynet/clusters_train_sub/cluster_llama_text_64.npz": {
+      "shape": [
+        64,
+        4096
+      ],
+      "sha256": "ebfbb300f9b061a7"
+    }
+  }
+}

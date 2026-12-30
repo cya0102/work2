@@ -1,0 +1,43 @@
+{
+  "dataset": "charades",
+  "split": "data/charades/charades_sta_train_tvr_format.jsonl",
+  "split_sha256": "bcb0deddbb552354",
+  "n_videos": 5336,
+  "n_queries": 12404,
+  "overlap_test_videos": 0,
+  "clusters": [
+    64,
+    256
+  ],
+  "seed": 42,
+  "outputs": {
+    "data/charades/clusters_full_train/cluster_videoclip_64.npz": {
+      "shape": [
+        64,
+        768
+      ],
+      "sha256": "32a53cc6af3270de"
+    },
+    "data/charades/clusters_full_train/cluster_llama_text_64.npz": {
+      "shape": [
+        64,
+        4096
+      ],
+      "sha256": "a5b4f422cf58ee65"
+    },
+    "data/charades/clusters_full_train/cluster_videoclip_256.npz": {
+      "shape": [
+        256,
+        768
+      ],
+      "sha256": "e8a5cb19fb7542ab"
+    },
+    "data/charades/clusters_full_train/cluster_llama_text_256.npz": {
+      "shape": [
+        256,
+        4096
+      ],
+      "sha256": "caee1bcb7c3a16f0"
+    }
+  }
+}
